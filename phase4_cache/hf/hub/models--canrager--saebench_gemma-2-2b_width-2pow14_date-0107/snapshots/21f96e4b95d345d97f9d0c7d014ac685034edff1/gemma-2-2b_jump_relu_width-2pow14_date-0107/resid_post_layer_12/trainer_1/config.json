@@ -1,0 +1,29 @@
+{
+    "trainer": {
+        "trainer_class": "JumpReluTrainer",
+        "dict_class": "JumpReluAutoEncoder",
+        "lr": 0.0003,
+        "steps": 244140,
+        "seed": 0,
+        "activation_dim": 2304,
+        "dict_size": 16384,
+        "device": "cuda:7",
+        "layer": 12,
+        "lm_name": "google/gemma-2-2b",
+        "wandb_name": "JumpReluTrainer-google/gemma-2-2b-resid_post_layer_12_trainer_1",
+        "submodule_name": "resid_post_layer_12",
+        "bandwidth": 0.001,
+        "sparsity_penalty": 1.0,
+        "sparsity_warmup_steps": 5000,
+        "target_l0": 40
+    },
+    "buffer": {
+        "d_submodule": 2304,
+        "io": "out",
+        "n_ctxs": 244,
+        "ctx_len": 1024,
+        "refresh_batch_size": 128,
+        "out_batch_size": 2048,
+        "device": "cuda:7"
+    }
+}

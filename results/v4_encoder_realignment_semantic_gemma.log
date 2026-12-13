@@ -1,0 +1,11 @@
+<root>/experiments/confirmatory_p2_saebench.py:101: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/Context.cpp:916.)
+  return torch.sparse_coo_tensor(np.vstack([coo.row, coo.col]), torch.from_numpy(coo.data).float(), coo.shape).coalesce()
+  SEM gemma 65536/BatchTopK beta=0.00 L0 38.0 FVE 0.811 | fixed abs 0.729 full 0.512 F1 0.367 FPR 0.0076 restore nan | red abs 0.729 full 0.512 F1 0.367 | 18s
+  SEM gemma 65536/BatchTopK beta=0.50 L0 38.0 FVE -0.714 | fixed abs 0.746 full 0.669 F1 0.333 FPR 0.0164 restore 0.042 | red abs 0.845 full 0.714 F1 0.313 | 39s
+  SEM gemma 65536/BatchTopK beta=1.00 L0 38.0 FVE -1.226 | fixed abs 0.758 full 0.680 F1 0.303 FPR 0.0163 restore 0.055 | red abs 0.774 full 0.605 F1 0.403 | 41s
+  SEM gemma 65536/JumpRelu beta=0.00 L0 38.5 FVE 0.805 | fixed abs 0.734 full 0.475 F1 0.382 FPR 0.0051 restore nan | red abs 0.734 full 0.475 F1 0.382 | 17s
+  SEM gemma 65536/JumpRelu beta=0.50 L0 38.5 FVE -0.324 | fixed abs 0.688 full 0.548 F1 0.423 FPR 0.0242 restore 0.107 | red abs 0.733 full 0.521 F1 0.455 | 40s
+  SEM gemma 65536/JumpRelu beta=1.00 L0 38.5 FVE -0.750 | fixed abs 0.700 full 0.556 F1 0.387 FPR 0.0266 restore 0.120 | red abs 0.746 full 0.540 F1 0.423 | 39s
+  SEM gemma 65536/MatryoshkaBatchTopK beta=0.00 L0 39.2 FVE 0.798 | fixed abs 0.356 full 0.212 F1 0.637 FPR 0.0319 restore nan | red abs 0.356 full 0.212 F1 0.637 | 17s
+  SEM gemma 65536/MatryoshkaBatchTopK beta=0.50 L0 39.2 FVE 0.657 | fixed abs 0.347 full 0.212 F1 0.582 FPR 0.0651 restore 0.079 | red abs 0.491 full 0.283 F1 0.538 | 37s
+  SEM gemma 65536/MatryoshkaBatchTopK beta=1.00 L0 39.2 FVE 0.568 | fixed abs 0.360 full 0.215 F1 0.571 FPR 0.0563 restore 0.079 | red abs 0.520 full 0.304 F1 0.490 | 35s

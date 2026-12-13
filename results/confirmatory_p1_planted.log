@@ -1,0 +1,125 @@
+threshold clean done 12
+threshold C1 done 31
+threshold C2 done 50
+threshold C2clean done 63
+threshold C3 done 83
+topk clean done 96
+topk C1 done 116
+topk C2 done 130
+topk C2clean done 142
+topk C3 done 154
+{
+"threshold/clean": [
+null,
+null,
+null,
+0
+],
+"threshold/C1": [
+{
+"mean": 1.0,
+"ci": [
+1.0,
+1.0
+],
+"pooled": 1.0
+},
+0.0,
+true,
+40062
+],
+"threshold/C2": [
+{
+"mean": 1.0,
+"ci": [
+1.0,
+1.0
+],
+"pooled": 1.0
+},
+0.0,
+true,
+6974
+],
+"threshold/C2clean": [
+null,
+null,
+null,
+0
+],
+"threshold/C3": [
+{
+"mean": 0.9966483516483515,
+"ci": [
+0.9918681318681319,
+1.0
+],
+"pooled": 0.9964726631393298
+},
+0.001763668430335097,
+true,
+567
+],
+"topk/clean": [
+null,
+null,
+null,
+0
+],
+"topk/C1": [
+{
+"mean": 1.0,
+"ci": [
+1.0,
+1.0
+],
+"pooled": 1.0
+},
+0.0,
+true,
+40062
+],
+"topk/C2": [
+{
+"mean": 0.9946305384479508,
+"ci": [
+0.993161920142968,
+0.9962664762391872
+],
+"pooled": 0.9946391752577319
+},
+0.0053608247422680414,
+true,
+4850
+],
+"topk/C2clean": [
+null,
+null,
+null,
+0
+],
+"topk/C3": [
+{
+"mean": 0.9635885542154741,
+"ci": [
+0.9402213724236688,
+0.9834758341953278
+],
+"pooled": 0.9574266792809839
+},
+0.039735099337748346,
+true,
+1057
+],
+"not_evaluable": [
+"threshold/C2clean",
+"topk/C2clean"
+],
+"PASS_ALL_EVALUABLE": true,
+"clean_control_full_prompts": [
+null,
+null,
+null,
+null
+]
+}

@@ -1,0 +1,20 @@
+<root>/experiments/confirmatory_p2_saebench.py:101: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/Context.cpp:916.)
+  return torch.sparse_coo_tensor(np.vstack([coo.row, coo.col]), torch.from_numpy(coo.data).float(), coo.shape).coalesce()
+  gemma 16384/BatchTopK baseline   lam=None L0 39.3 (base 41.5) FVE 0.776 | fixed abs 0.401 full 0.368 restore nan | red abs 0.301 full 0.268 jac 0.59 | 11s
+  gemma 16384/BatchTopK semi_fista lam=12.4 L0 39.8 (base 41.5) FVE 0.716 | fixed abs 0.435 full 0.353 restore 0.008 | red abs 0.331 full 0.242 jac 0.53 | 160s
+  gemma 16384/BatchTopK mp_zero    lam=None L0 39.3 (base 41.5) FVE 0.753 | fixed abs 0.493 full 0.487 restore 0.029 | red abs 0.375 full 0.369 jac 0.50 | 119s
+  gemma 16384/JumpRelu baseline   lam=None L0 40.6 (base 42.1) FVE 0.769 | fixed abs 0.357 full 0.333 restore nan | red abs 0.252 full 0.227 jac 0.55 | 9s
+  gemma 16384/JumpRelu semi_fista lam=11.8 L0 41.0 (base 42.1) FVE 0.697 | fixed abs 0.385 full 0.315 restore 0.020 | red abs 0.287 full 0.219 jac 0.56 | 128s
+  gemma 16384/JumpRelu mp_zero    lam=None L0 40.6 (base 42.1) FVE 0.746 | fixed abs 0.448 full 0.446 restore 0.047 | red abs 0.345 full 0.340 jac 0.54 | 102s
+  gemma 16384/MatryoshkaBatchTopK baseline   lam=None L0 40.1 (base 40.9) FVE 0.756 | fixed abs 0.069 full 0.067 restore nan | red abs 0.049 full 0.043 jac 0.88 | 9s
+  gemma 16384/MatryoshkaBatchTopK semi_fista lam=8.06 L0 40.9 (base 40.9) FVE 0.666 | fixed abs 0.086 full 0.064 restore 0.122 | red abs 0.065 full 0.037 jac 0.86 | 120s
+  gemma 16384/MatryoshkaBatchTopK mp_zero    lam=None L0 40.1 (base 40.9) FVE 0.751 | fixed abs 0.111 full 0.119 restore 0.076 | red abs 0.087 full 0.090 jac 0.86 | 91s
+  gemma 65536/BatchTopK baseline   lam=None L0 38.9 (base 41.4) FVE 0.810 | fixed abs 0.610 full 0.571 restore nan | red abs 0.547 full 0.492 jac 0.57 | 23s
+  gemma 65536/BatchTopK semi_fista lam=10 L0 39.5 (base 41.4) FVE 0.806 | fixed abs 0.620 full 0.556 restore 0.017 | red abs 0.558 full 0.476 jac 0.58 | 395s
+  gemma 65536/BatchTopK mp_zero    lam=None L0 38.9 (base 41.4) FVE 0.785 | fixed abs 0.704 full 0.704 restore 0.024 | red abs 0.662 full 0.660 jac 0.55 | 356s
+  gemma 65536/JumpRelu baseline   lam=None L0 39.5 (base 41.0) FVE 0.804 | fixed abs 0.613 full 0.584 restore nan | red abs 0.544 full 0.492 jac 0.43 | 45s
+  gemma 65536/JumpRelu semi_fista lam=10 L0 40.1 (base 41.0) FVE 0.796 | fixed abs 0.624 full 0.559 restore 0.032 | red abs 0.577 full 0.508 jac 0.40 | 425s
+  gemma 65536/JumpRelu mp_zero    lam=None L0 39.5 (base 41.0) FVE 0.779 | fixed abs 0.700 full 0.695 restore 0.035 | red abs 0.649 full 0.639 jac 0.42 | 415s
+  gemma 65536/MatryoshkaBatchTopK baseline   lam=None L0 39.9 (base 41.4) FVE 0.797 | fixed abs 0.086 full 0.061 restore nan | red abs 0.041 full 0.033 jac 0.88 | 26s
+  gemma 65536/MatryoshkaBatchTopK semi_fista lam=10 L0 40.1 (base 41.4) FVE 0.788 | fixed abs 0.094 full 0.060 restore 0.042 | red abs 0.049 full 0.033 jac 0.88 | 412s
+  gemma 65536/MatryoshkaBatchTopK mp_zero    lam=None L0 39.9 (base 41.4) FVE 0.786 | fixed abs 0.147 full 0.155 restore 0.059 | red abs 0.084 full 0.098 jac 0.87 | 2342s

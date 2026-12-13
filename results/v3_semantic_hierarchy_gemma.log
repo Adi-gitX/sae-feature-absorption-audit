@@ -1,0 +1,10 @@
+Loading weights:   0%|          | 0/288 [00:00<?, ?it/s]Loading weights:  84%|████████▍ | 242/288 [00:00<00:00, 2058.36it/s]Loading weights: 100%|██████████| 288/288 [00:00<00:00, 2127.65it/s]
+gemma probe mean F1 0.943 min 0.841 | AUROC mean 0.9987 min 0.9947 | n_ab 1496
+<root>/experiments/confirmatory_p2_saebench.py:101: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/Context.cpp:916.)
+  return torch.sparse_coo_tensor(np.vstack([coo.row, coo.col]), torch.from_numpy(coo.data).float(), coo.shape).coalesce()
+gemma 16384/BatchTopK abs 0.442 full 0.227 nfull 293 | C1/C2/C3 [0.01, 0.294, 0.696] | rest_full 0.000 probe 0.300 chance 0.100 | FPRm-C2 1.000 wrong 0.014 FPR 0.0156 | 27s
+gemma 16384/JumpRelu abs 0.389 full 0.086 nfull 110 | C1/C2/C3 [0.055, 0.345, 0.6] | rest_full 0.018 probe 0.400 chance 0.089 | FPRm-C2 0.945 wrong 0.027 FPR 0.0228 | 29s
+gemma 16384/MatryoshkaBatchTopK abs 0.243 full 0.098 nfull 140 | C1/C2/C3 [0.043, 0.357, 0.6] | rest_full 0.000 probe 0.364 chance 0.080 | FPRm-C2 1.000 wrong 0.029 FPR 0.0510 | 21s
+gemma 65536/BatchTopK abs 0.729 full 0.512 nfull 673 | C1/C2/C3 [0.019, 0.141, 0.84] | rest_full 0.000 probe 0.158 chance 0.081 | FPRm-C2 0.878 wrong 0.000 FPR 0.0076 | 73s
+gemma 65536/JumpRelu abs 0.734 full 0.475 nfull 635 | C1/C2/C3 [0.005, 0.083, 0.912] | rest_full 0.000 probe 0.088 chance 0.090 | FPRm-C2 0.824 wrong 0.000 FPR 0.0051 | 77s
+gemma 65536/MatryoshkaBatchTopK abs 0.356 full 0.212 nfull 241 | C1/C2/C3 [0.004, 0.631, 0.365] | rest_full 0.000 probe 0.635 chance 0.075 | FPRm-C2 0.913 wrong 0.008 FPR 0.0319 | 59s

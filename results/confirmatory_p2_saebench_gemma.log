@@ -1,0 +1,11 @@
+<root>/experiments/confirmatory_p2_saebench.py:101: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/Context.cpp:916.)
+  return torch.sparse_coo_tensor(np.vstack([coo.row, coo.col]), torch.from_numpy(coo.data).float(), coo.shape).coalesce()
+16384/BatchTopK L0 38.6 FVE 0.778 abs 0.4008 full 0.3680 nfull 1323 C1/C2/C3 [0.001, 0.615, 0.385] rest_full 0.000 rest_orth 0.001 probe 0.615 chance 0.252  17s
+16384/TopK L0 40.0 FVE 0.775 abs 0.4317 full 0.4067 nfull 1229 C1/C2/C3 [0.003, 0.683, 0.314] rest_full 0.000 rest_orth 0.003 probe 0.685 chance 0.239  15s
+16384/JumpRelu L0 39.9 FVE 0.772 abs 0.3566 full 0.3327 nfull 1053 C1/C2/C3 [0.001, 0.77, 0.229] rest_full 0.001 rest_orth 0.001 probe 0.771 chance 0.241  14s
+16384/MatryoshkaBatchTopK L0 39.6 FVE 0.759 abs 0.0691 full 0.0671 nfull 131 C1/C2/C3 [0.008, 0.656, 0.336] rest_full 0.000 rest_orth 0.008 probe 0.664 chance 0.325  10s
+65536/BatchTopK L0 38.1 FVE 0.811 abs 0.6098 full 0.5713 nfull 1863 C1/C2/C3 [0.001, 0.699, 0.3] rest_full 0.000 rest_orth 0.001 probe 0.700 chance 0.202  56s
+65536/TopK L0 39.9 FVE 0.809 abs 0.6697 full 0.6446 nfull 1987 C1/C2/C3 [0.002, 0.627, 0.372] rest_full 0.000 rest_orth 0.002 probe 0.628 chance 0.198  62s
+65536/JumpRelu L0 38.4 FVE 0.806 abs 0.6134 full 0.5836 nfull 1762 C1/C2/C3 [0.002, 0.778, 0.22] rest_full 0.001 rest_orth 0.002 probe 0.779 chance 0.204  57s
+65536/MatryoshkaBatchTopK L0 39.2 FVE 0.798 abs 0.0861 full 0.0612 nfull 119 C1/C2/C3 [0.008, 0.529, 0.462] rest_full 0.000 rest_orth 0.008 probe 0.538 chance 0.341  33s
+P2 done

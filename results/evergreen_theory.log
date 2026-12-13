@@ -1,0 +1,167 @@
+<root>/scripts/evergreen_theory_check.py:87: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  out.append(dict(A=A, lam=lam, mode=mode, t_gd_deg=math.degrees(float(th)), t_formula_deg=math.degrees(t_star(A, lam, w))))
+{
+ "constants": {
+  "pi_c": 0.016,
+  "mu1": 1.0,
+  "mu2": 1.0833333333333333,
+  "m": 128
+ },
+ "closure_r_eq_1_minus_A": {
+  "n_pairs": 1168,
+  "pearson_r_vs_1mA": 0.2202761629727491,
+  "mean_abs_err": 0.2355212460922664,
+  "note": "non-collision parent/child pairs, EMA r at end of training vs 1 - per-pair absorption, all 45 runs"
+ },
+ "per_pair_stationarity": {
+  "BatchTopK@0.0": {
+   "n_pairs": 129,
+   "mean_obs_deg": 26.421213666103224,
+   "mean_pred_deg": 43.255813953488364,
+   "median_obs_deg": 31.928280219888702,
+   "median_pred_deg": 45.0,
+   "spearman": 0.23726888977400845,
+   "mean_A": 0.2888808869576269,
+   "mean_contamination": 0.4001840961187385,
+   "frac_collision_pairs": 0.2833333333333333
+  },
+  "CoDI@0.1": {
+   "n_pairs": 132,
+   "mean_obs_deg": 22.870434325954133,
+   "mean_pred_deg": 27.356431807473598,
+   "median_obs_deg": 22.62675137375715,
+   "median_pred_deg": 35.027904799901215,
+   "spearman": 0.8256162210785899,
+   "mean_A": 0.2228441107453722,
+   "mean_contamination": 0.35023089678901614,
+   "frac_collision_pairs": 0.26666666666666666
+  },
+  "CoDI@0.3": {
+   "n_pairs": 132,
+   "mean_obs_deg": 16.733682760230852,
+   "mean_pred_deg": 13.617210250745226,
+   "median_obs_deg": 16.117653665276066,
+   "median_pred_deg": 7.452972776960926,
+   "spearman": 0.7182996627526341,
+   "mean_A": 0.10044519151702072,
+   "mean_contamination": 0.25585926508982526,
+   "frac_collision_pairs": 0.26666666666666666
+  },
+  "CoDI@1.0": {
+   "n_pairs": 128,
+   "mean_obs_deg": 16.116190803908456,
+   "mean_pred_deg": 5.109215250054677,
+   "median_obs_deg": 15.605699755250798,
+   "median_pred_deg": 2.1127129126052977,
+   "spearman": 0.4461422257906938,
+   "mean_A": 0.07401645416393876,
+   "mean_contamination": 0.2388731215032749,
+   "frac_collision_pairs": 0.28888888888888886
+  },
+  "CoDI@3.0": {
+   "n_pairs": 126,
+   "mean_obs_deg": 15.14473962601432,
+   "mean_pred_deg": 1.6160429980988555,
+   "median_obs_deg": 13.732892618521168,
+   "median_pred_deg": 0.5262248859437252,
+   "spearman": 0.18032292683629392,
+   "mean_A": 0.052916709392789814,
+   "mean_contamination": 0.21170193795114756,
+   "frac_collision_pairs": 0.3
+  },
+  "UniDI@0.1": {
+   "n_pairs": 128,
+   "mean_obs_deg": 20.163460704843253,
+   "mean_pred_deg": 21.07206281214085,
+   "median_obs_deg": 19.64668170420958,
+   "median_pred_deg": 15.828715168143976,
+   "spearman": 0.7930387233730932,
+   "mean_A": 0.15184610383585095,
+   "mean_contamination": 0.30139625766605604,
+   "frac_collision_pairs": 0.28888888888888886
+  },
+  "UniDI@0.3": {
+   "n_pairs": 128,
+   "mean_obs_deg": 14.95569138300871,
+   "mean_pred_deg": 9.288791617617894,
+   "median_obs_deg": 12.765194840496218,
+   "median_pred_deg": 3.4389287131453687,
+   "spearman": 0.46401972588748325,
+   "mean_A": 0.07926610019057989,
+   "mean_contamination": 0.2093376514967531,
+   "frac_collision_pairs": 0.28888888888888886
+  },
+  "UniDI@1.0": {
+   "n_pairs": 135,
+   "mean_obs_deg": 10.790499705167207,
+   "mean_pred_deg": 1.9850886961264835,
+   "median_obs_deg": 8.945863424555819,
+   "median_pred_deg": 0.6092493081483751,
+   "spearman": 0.3392108883653265,
+   "mean_A": 0.03594052217624805,
+   "mean_contamination": 0.13297406862041464,
+   "frac_collision_pairs": 0.25
+  },
+  "UniDI@3.0": {
+   "n_pairs": 130,
+   "mean_obs_deg": 10.666640745383335,
+   "mean_pred_deg": 0.6050542793736603,
+   "median_obs_deg": 8.881649951039922,
+   "median_pred_deg": 0.2178449559899263,
+   "spearman": 0.18245061275164304,
+   "mean_A": 0.031222942242255577,
+   "mean_contamination": 0.12220649066596077,
+   "frac_collision_pairs": 0.2777777777777778
+  }
+ },
+ "trained_codi_full_absorption_pairs": {
+  "n": 0,
+  "mean_r": null,
+  "mean_contamination_deg": null
+ },
+ "lambda_star_vs_v2_sweep": {
+  "A0_btk_absorption": 0.20213235368331275,
+  "CoDI": {
+   "lambdas": [
+    0.1,
+    0.3,
+    1.0,
+    3.0
+   ],
+   "mean_absorption": [
+    0.1494201940794786,
+    0.07314381301403046,
+    0.047054454187552136,
+    0.03312999655803045
+   ],
+   "plateau": 0.03312999655803045,
+   "midpoint": 0.1176311751206716,
+   "empirical_lambda_half": 0.1580685681939977,
+   "predicted_lambda_star": 0.5188417681234238,
+   "ratio_pred_over_emp": 3.282384183341553
+  },
+  "UniDI": {
+   "lambdas": [
+    0.1,
+    0.3,
+    1.0,
+    3.0
+   ],
+   "mean_absorption": [
+    0.10887234831849732,
+    0.05452045152584711,
+    0.024583010375499724,
+    0.026068779826164245
+   ],
+   "plateau": 0.024583010375499724,
+   "midpoint": 0.11335768202940624,
+   "empirical_lambda_half": 0.09519050669859695,
+   "predicted_lambda_star": 0.4139670603434245,
+   "ratio_pred_over_emp": 4.348827154100295
+  },
+  "note": "lam* defined by halving the contamination angle (t*=22.5 deg) at the BatchTopK absorption level A0; empirical lam_half = log-interpolated lambda at which mean absorption is midway between BatchTopK and the lowest swept value. These are different (if related) operationalisations; treat agreement as order-of-magnitude."
+ },
+ "seconds": 216.3306839466095
+}
+autograd max err 1.734723475976807e-18 zero at r=0 True lrec err 0.0005405462266354633 gd err deg 2.2026824808563106e-13

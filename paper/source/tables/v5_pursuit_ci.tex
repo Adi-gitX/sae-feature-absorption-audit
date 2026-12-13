@@ -1,0 +1,21 @@
+\begin{tabular}{@{}lll|rr|rr@{}}
+\toprule
+SAE & & rule & $\Delta$full (pts) & 95\% CI & full ratio & 95\% CI \\
+\midrule
+Pythia BatchTopK & 65k & fista-zero & $-$44.1 & [$-$52.2, $-$36.1] & 0.00 & [0.00, 0.00] \\
+Pythia BatchTopK & 65k & mp-zero & +26.2 & [22.0, 31.5] & 1.59 & [1.44, 1.83] \\
+Pythia BatchTopK & 65k & semi-fista & $-$0.6 & [$-$1.0, $-$0.4] & 0.99 & [0.98, 0.99] \\
+Pythia JumpReLU & 65k & fista-zero & $-$32.9 & [$-$40.5, $-$25.5] & 0.01 & [0.00, 0.01] \\
+Pythia JumpReLU & 65k & mp-zero & +24.7 & [21.7, 28.1] & 1.75 & [1.58, 1.99] \\
+Pythia JumpReLU & 65k & semi-fista & $-$1.6 & [$-$2.2, $-$1.0] & 0.95 & [0.94, 0.97] \\
+Pythia Matryoshka & 65k & mp-zero & +15.8 & [13.5, 18.0] & 2.78 & [2.46, 3.25] \\
+Pythia Matryoshka & 65k & semi-fista & $-$0.5 & [$-$0.9, $-$0.3] & 0.94 & [0.91, 0.97] \\
+\midrule
+Gemma BatchTopK & 65k & mp-zero & +13.2 & [9.9, 16.7] & 1.23 & [1.16, 1.35] \\
+Gemma BatchTopK & 65k & semi-fista & $-$1.5 & [$-$2.2, $-$0.9] & 0.97 & [0.96, 0.98] \\
+Gemma JumpReLU & 65k & mp-zero & +11.2 & [8.4, 14.2] & 1.19 & [1.14, 1.27] \\
+Gemma JumpReLU & 65k & semi-fista & $-$2.4 & [$-$3.3, $-$1.6] & 0.96 & [0.94, 0.97] \\
+Gemma Matryoshka & 65k & mp-zero & +9.4 & [5.1, 14.7] & 2.53 & [1.91, 3.88] \\
+Gemma Matryoshka & 65k & semi-fista & $-$0.1 & [$-$0.3, $-$0.0] & 0.98 & [0.92, 1.00] \\
+\bottomrule
+\end{tabular}

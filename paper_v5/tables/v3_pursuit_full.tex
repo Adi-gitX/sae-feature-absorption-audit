@@ -1,0 +1,57 @@
+\begin{tabular}{@{}lllrrrrrrr@{}}
+\toprule
+SAE & $m$ & Inference rule & $L_0$ & FVE & full abs. & absorption & $R_{\text{main}}$\,\% & full abs.\ (re-disc.) & $L_0^{\text{abs}}$ \\
+\midrule
+Pythia BatchTopK & 4k & baseline & 38.0 & 0.949 & 0.072 & 0.049 & -- & 0.075 & 57.4 \\
+ &  & semi-amort.\ FISTA & 38.2 & 0.924 & 0.073 & 0.065 & 2.3 & 0.076 & 64.8 \\
+ &  & zero-init FISTA & 37.5 & 0.902 & 0.065 & 0.059 & 1.2 & 0.068 & 45.7 \\
+ &  & matching pursuit & 37.8 & 0.897 & 0.153 & 0.096 & 1.4 & 0.157 & 57.4 \\
+\addlinespace[1pt]
+Pythia JumpReLU & 4k & baseline & 38.4 & 0.948 & 0.066 & 0.041 & -- & 0.068 & 60.1 \\
+ &  & semi-amort.\ FISTA & 38.3 & 0.922 & 0.066 & 0.044 & 5.3 & 0.067 & 66.7 \\
+ &  & zero-init FISTA & 38.0 & 0.894 & 0.071 & 0.042 & 1.2 & 0.072 & 40.8 \\
+ &  & matching pursuit & 38.4 & 0.946 & 0.125 & 0.068 & 3.5 & 0.126 & 59.9 \\
+\addlinespace[1pt]
+Pythia ReLU & 4k & baseline & 43.8 & 0.925 & 0.057 & 0.076 & -- & 0.057 & 58.5 \\
+ &  & semi-amort.\ FISTA & 42.1 & 0.918 & 0.063 & 0.077 & 0.4 & 0.060 & 57.0 \\
+ &  & zero-init FISTA & 42.3 & 0.788 & 0.002 & 0.001 & 3.6 & 0.002 & 22.1 \\
+ &  & matching pursuit & 43.7 & 0.941 & 0.219 & 0.189 & 2.2 & 0.210 & 58.5 \\
+\addlinespace[1pt]
+Pythia Matryoshka & 4k & baseline & 37.4 & 0.944 & 0.086 & 0.067 & -- & 0.087 & 57.3 \\
+ &  & semi-amort.\ FISTA & 38.3 & 0.917 & 0.081 & 0.069 & 1.4 & 0.071 & 72.0 \\
+ &  & zero-init FISTA & 36.9 & 0.916 & 0.088 & 0.070 & 0.4 & 0.077 & 61.1 \\
+ &  & matching pursuit & 37.2 & 0.906 & 0.147 & 0.107 & 1.7 & 0.130 & 57.3 \\
+\addlinespace[1pt]
+Pythia BatchTopK & 16k & baseline & 39.0 & 0.957 & 0.260 & 0.277 & -- & 0.270 & 49.5 \\
+ &  & semi-amort.\ FISTA & 39.2 & 0.946 & 0.246 & 0.303 & 0.0 & 0.256 & 50.6 \\
+ &  & zero-init FISTA & 39.8 & 0.752 & 0.033 & 0.047 & 2.0 & 0.033 & 18.2 \\
+ &  & matching pursuit & 38.9 & 0.954 & 0.481 & 0.446 & 0.9 & 0.493 & 49.5 \\
+\addlinespace[1pt]
+Pythia JumpReLU & 16k & baseline & 39.7 & 0.954 & 0.166 & 0.173 & -- & 0.153 & 57.8 \\
+ &  & semi-amort.\ FISTA & 39.8 & 0.935 & 0.145 & 0.179 & 1.2 & 0.137 & 65.5 \\
+ &  & zero-init FISTA & 40.3 & 0.787 & 0.070 & 0.073 & 0.9 & 0.070 & 17.2 \\
+ &  & matching pursuit & 39.4 & 0.923 & 0.301 & 0.256 & 1.5 & 0.298 & 57.7 \\
+\addlinespace[1pt]
+Pythia ReLU & 16k & baseline & 54.5 & 0.937 & 0.233 & 0.336 & -- & 0.233 & 68.1 \\
+ &  & semi-amort.\ FISTA & 54.0 & 0.933 & 0.237 & 0.334 & 0.9 & 0.237 & 79.0 \\
+ &  & zero-init FISTA$^{\ddagger}$ & 43.8 & 0.734 & 0.000 & 0.000 & 0.0 & 0.000 & 3.2 \\
+ &  & matching pursuit & 54.5 & 0.960 & 0.583 & 0.555 & 1.0 & 0.553 & 68.1 \\
+\addlinespace[1pt]
+Pythia Matryoshka & 16k & baseline & 37.7 & 0.953 & 0.106 & 0.103 & -- & 0.106 & 54.3 \\
+ &  & semi-amort.\ FISTA & 37.8 & 0.934 & 0.092 & 0.115 & 0.1 & 0.076 & 61.2 \\
+ &  & zero-init FISTA & 38.3 & 0.800 & 0.057 & 0.043 & 0.6 & 0.055 & 21.8 \\
+ &  & matching pursuit & 37.5 & 0.947 & 0.241 & 0.196 & 0.7 & 0.233 & 54.3 \\
+\addlinespace[1pt]
+Gemma BatchTopK & 16k & baseline & 39.3 & 0.776 & 0.368 & 0.401 & -- & 0.268 & 51.3 \\
+ &  & semi-amort.\ FISTA & 39.8 & 0.716 & 0.353 & 0.435 & 0.8 & 0.242 & 55.2 \\
+ &  & matching pursuit & 39.3 & 0.753 & 0.487 & 0.493 & 2.9 & 0.369 & 51.3 \\
+\addlinespace[1pt]
+Gemma JumpReLU & 16k & baseline & 40.6 & 0.769 & 0.333 & 0.357 & -- & 0.227 & 52.2 \\
+ &  & semi-amort.\ FISTA & 41.0 & 0.697 & 0.315 & 0.385 & 2.0 & 0.219 & 56.0 \\
+ &  & matching pursuit & 40.6 & 0.746 & 0.446 & 0.448 & 4.7 & 0.340 & 52.2 \\
+\addlinespace[1pt]
+Gemma Matryoshka & 16k & baseline & 40.1 & 0.756 & 0.067 & 0.069 & -- & 0.043 & 47.8 \\
+ &  & semi-amort.\ FISTA & 40.9 & 0.666 & 0.064 & 0.086 & 12.2 & 0.037 & 58.3 \\
+ &  & matching pursuit & 40.1 & 0.751 & 0.119 & 0.111 & 7.6 & 0.090 & 47.8 \\
+\bottomrule
+\end{tabular}

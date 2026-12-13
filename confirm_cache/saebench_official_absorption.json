@@ -1,0 +1,4184 @@
+{
+ "4096/BatchTopK": {
+  "metrics": {
+   "mean_absorption_fraction_score": 0.1254730438435823,
+   "mean_full_absorption_score": 0.06852430326250754,
+   "mean_num_split_features": 1.0384615384615385,
+   "std_dev_absorption_fraction_score": 0.09380988735691492,
+   "std_dev_full_absorption_score": 0.06838608026906831,
+   "std_dev_num_split_features": 0.19611613513818404
+  },
+  "config": {
+   "model_name": "pythia-160m-deduped",
+   "random_seed": 42,
+   "f1_jump_threshold": 0.03,
+   "max_k_value": 10,
+   "prompt_template": "{word} has the first letter:",
+   "prompt_token_pos": -6,
+   "llm_batch_size": 256,
+   "llm_dtype": "float32",
+   "k_sparse_probe_l1_decay": 0.01,
+   "k_sparse_probe_batch_size": 4096,
+   "k_sparse_probe_num_epochs": 50
+  },
+  "n_details": 26,
+  "details": [
+   {
+    "first_letter": "a",
+    "mean_absorption_fraction": 0.032384306606756896,
+    "full_absorption_rate": 0.0493046776232617,
+    "num_full_absorption": 39,
+    "num_probe_true_positives": 791,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "b",
+    "mean_absorption_fraction": 0.058158633036138045,
+    "full_absorption_rate": 0.07142857142857142,
+    "num_full_absorption": 24,
+    "num_probe_true_positives": 336,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "c",
+    "mean_absorption_fraction": 0.056028490482245674,
+    "full_absorption_rate": 0.019580419580419582,
+    "num_full_absorption": 14,
+    "num_probe_true_positives": 715,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "d",
+    "mean_absorption_fraction": 0.05646916235058838,
+    "full_absorption_rate": 0.037383177570093455,
+    "num_full_absorption": 16,
+    "num_probe_true_positives": 428,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "e",
+    "mean_absorption_fraction": 0.07662711954516475,
+    "full_absorption_rate": 0.08144796380090498,
+    "num_full_absorption": 36,
+    "num_probe_true_positives": 442,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "f",
+    "mean_absorption_fraction": 0.111087406211554,
+    "full_absorption_rate": 0.09121621621621621,
+    "num_full_absorption": 27,
+    "num_probe_true_positives": 296,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "g",
+    "mean_absorption_fraction": 0.043663489680766145,
+    "full_absorption_rate": 0.009478672985781991,
+    "num_full_absorption": 2,
+    "num_probe_true_positives": 211,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "h",
+    "mean_absorption_fraction": 0.14200992588319472,
+    "full_absorption_rate": 0.06299212598425197,
+    "num_full_absorption": 16,
+    "num_probe_true_positives": 254,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "i",
+    "mean_absorption_fraction": 0.060735166830849376,
+    "full_absorption_rate": 0.045112781954887216,
+    "num_full_absorption": 24,
+    "num_probe_true_positives": 532,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "j",
+    "mean_absorption_fraction": 0.10618583771442262,
+    "full_absorption_rate": 0.014492753623188406,
+    "num_full_absorption": 1,
+    "num_probe_true_positives": 69,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "k",
+    "mean_absorption_fraction": 0.03304475681004898,
+    "full_absorption_rate": 0.010416666666666666,
+    "num_full_absorption": 1,
+    "num_probe_true_positives": 96,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "l",
+    "mean_absorption_fraction": 0.08093773663171794,
+    "full_absorption_rate": 0.03529411764705882,
+    "num_full_absorption": 9,
+    "num_probe_true_positives": 255,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "m",
+    "mean_absorption_fraction": 0.023847525714954982,
+    "full_absorption_rate": 0.00963855421686747,
+    "num_full_absorption": 4,
+    "num_probe_true_positives": 415,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "n",
+    "mean_absorption_fraction": 0.17344401865076736,
+    "full_absorption_rate": 0.08888888888888889,
+    "num_full_absorption": 16,
+    "num_probe_true_positives": 180,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "o",
+    "mean_absorption_fraction": 0.2041858785578569,
+    "full_absorption_rate": 0.09090909090909091,
+    "num_full_absorption": 35,
+    "num_probe_true_positives": 385,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "p",
+    "mean_absorption_fraction": 0.1923706871002741,
+    "full_absorption_rate": 0.09390444810543658,
+    "num_full_absorption": 57,
+    "num_probe_true_positives": 607,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "q",
+    "mean_absorption_fraction": 0.3308893852335974,
+    "full_absorption_rate": 0.06382978723404255,
+    "num_full_absorption": 3,
+    "num_probe_true_positives": 47,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "r",
+    "mean_absorption_fraction": 0.2083245482933718,
+    "full_absorption_rate": 0.11513859275053305,
+    "num_full_absorption": 54,
+    "num_probe_true_positives": 469,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "s",
+    "mean_absorption_fraction": 0.06372237562994329,
+    "full_absorption_rate": 0.05006765899864682,
+    "num_full_absorption": 37,
+    "num_probe_true_positives": 739,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "t",
+    "mean_absorption_fraction": 0.130216215770389,
+    "full_absorption_rate": 0.10511363636363637,
+    "num_full_absorption": 37,
+    "num_probe_true_positives": 352,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "u",
+    "mean_absorption_fraction": 0.22673337955889644,
+    "full_absorption_rate": 0.105,
+    "num_full_absorption": 21,
+    "num_probe_true_positives": 200,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "v",
+    "mean_absorption_fraction": 0.05111067870798986,
+    "full_absorption_rate": 0.030120481927710843,
+    "num_full_absorption": 5,
+    "num_probe_true_positives": 166,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "w",
+    "mean_absorption_fraction": 0.2628186537148112,
+    "full_absorption_rate": 0.16753926701570682,
+    "num_full_absorption": 32,
+    "num_probe_true_positives": 191,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "x",
+    "mean_absorption_fraction": 0.16862986084577633,
+    "full_absorption_rate": 0.0,
+    "num_full_absorption": 0,
+    "num_probe_true_positives": 14,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "y",
+    "mean_absorption_fraction": 0.34703685759457903,
+    "full_absorption_rate": 0.3333333333333333,
+    "num_full_absorption": 12,
+    "num_probe_true_positives": 36,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "z",
+    "mean_absorption_fraction": 0.02163704277648414,
+    "full_absorption_rate": 0.0,
+    "num_full_absorption": 0,
+    "num_probe_true_positives": 25,
+    "num_split_features": 1
+   }
+  ]
+ },
+ "4096/TopK": {
+  "metrics": {
+   "mean_absorption_fraction_score": 0.1016976446763676,
+   "mean_full_absorption_score": 0.062217591605988824,
+   "mean_num_split_features": 1.0,
+   "std_dev_absorption_fraction_score": 0.07086571017756947,
+   "std_dev_full_absorption_score": 0.04708620652246675,
+   "std_dev_num_split_features": 0.0
+  },
+  "config": {
+   "model_name": "pythia-160m-deduped",
+   "random_seed": 42,
+   "f1_jump_threshold": 0.03,
+   "max_k_value": 10,
+   "prompt_template": "{word} has the first letter:",
+   "prompt_token_pos": -6,
+   "llm_batch_size": 256,
+   "llm_dtype": "float32",
+   "k_sparse_probe_l1_decay": 0.01,
+   "k_sparse_probe_batch_size": 4096,
+   "k_sparse_probe_num_epochs": 50
+  },
+  "n_details": 26,
+  "details": [
+   {
+    "first_letter": "a",
+    "mean_absorption_fraction": 0.018421197937055545,
+    "full_absorption_rate": 0.04298356510745891,
+    "num_full_absorption": 34,
+    "num_probe_true_positives": 791,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "b",
+    "mean_absorption_fraction": 0.050657999282403825,
+    "full_absorption_rate": 0.05357142857142857,
+    "num_full_absorption": 18,
+    "num_probe_true_positives": 336,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "c",
+    "mean_absorption_fraction": 0.06250004286602673,
+    "full_absorption_rate": 0.023776223776223775,
+    "num_full_absorption": 17,
+    "num_probe_true_positives": 715,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "d",
+    "mean_absorption_fraction": 0.052889798003854405,
+    "full_absorption_rate": 0.04205607476635514,
+    "num_full_absorption": 18,
+    "num_probe_true_positives": 428,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "e",
+    "mean_absorption_fraction": 0.038395415035879746,
+    "full_absorption_rate": 0.06561085972850679,
+    "num_full_absorption": 29,
+    "num_probe_true_positives": 442,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "f",
+    "mean_absorption_fraction": 0.1051965106168485,
+    "full_absorption_rate": 0.10472972972972973,
+    "num_full_absorption": 31,
+    "num_probe_true_positives": 296,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "g",
+    "mean_absorption_fraction": 0.04338676069012541,
+    "full_absorption_rate": 0.023696682464454975,
+    "num_full_absorption": 5,
+    "num_probe_true_positives": 211,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "h",
+    "mean_absorption_fraction": 0.16412811713883763,
+    "full_absorption_rate": 0.09055118110236221,
+    "num_full_absorption": 23,
+    "num_probe_true_positives": 254,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "i",
+    "mean_absorption_fraction": 0.024095587463231188,
+    "full_absorption_rate": 0.043233082706766915,
+    "num_full_absorption": 23,
+    "num_probe_true_positives": 532,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "j",
+    "mean_absorption_fraction": 0.079990342023885,
+    "full_absorption_rate": 0.0,
+    "num_full_absorption": 0,
+    "num_probe_true_positives": 69,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "k",
+    "mean_absorption_fraction": 0.08104974560198173,
+    "full_absorption_rate": 0.03125,
+    "num_full_absorption": 3,
+    "num_probe_true_positives": 96,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "l",
+    "mean_absorption_fraction": 0.07082757383803132,
+    "full_absorption_rate": 0.043137254901960784,
+    "num_full_absorption": 11,
+    "num_probe_true_positives": 255,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "m",
+    "mean_absorption_fraction": 0.0245069809315502,
+    "full_absorption_rate": 0.01927710843373494,
+    "num_full_absorption": 8,
+    "num_probe_true_positives": 415,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "n",
+    "mean_absorption_fraction": 0.1312015374984384,
+    "full_absorption_rate": 0.1,
+    "num_full_absorption": 18,
+    "num_probe_true_positives": 180,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "o",
+    "mean_absorption_fraction": 0.08827395809157022,
+    "full_absorption_rate": 0.09610389610389611,
+    "num_full_absorption": 37,
+    "num_probe_true_positives": 385,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "p",
+    "mean_absorption_fraction": 0.2224234117185569,
+    "full_absorption_rate": 0.11367380560131796,
+    "num_full_absorption": 69,
+    "num_probe_true_positives": 607,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "q",
+    "mean_absorption_fraction": 0.1972442003312643,
+    "full_absorption_rate": 0.02127659574468085,
+    "num_full_absorption": 1,
+    "num_probe_true_positives": 47,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "r",
+    "mean_absorption_fraction": 0.20347635406069808,
+    "full_absorption_rate": 0.13219616204690832,
+    "num_full_absorption": 62,
+    "num_probe_true_positives": 469,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "s",
+    "mean_absorption_fraction": 0.055334435481028586,
+    "full_absorption_rate": 0.04059539918809202,
+    "num_full_absorption": 30,
+    "num_probe_true_positives": 739,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "t",
+    "mean_absorption_fraction": 0.11682139140817017,
+    "full_absorption_rate": 0.09090909090909091,
+    "num_full_absorption": 32,
+    "num_probe_true_positives": 352,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "u",
+    "mean_absorption_fraction": 0.1428807007369754,
+    "full_absorption_rate": 0.125,
+    "num_full_absorption": 25,
+    "num_probe_true_positives": 200,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "v",
+    "mean_absorption_fraction": 0.04119609890224044,
+    "full_absorption_rate": 0.018072289156626505,
+    "num_full_absorption": 3,
+    "num_probe_true_positives": 166,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "w",
+    "mean_absorption_fraction": 0.27160961059034616,
+    "full_absorption_rate": 0.15706806282722513,
+    "num_full_absorption": 30,
+    "num_probe_true_positives": 191,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "x",
+    "mean_absorption_fraction": 0.09921348549192824,
+    "full_absorption_rate": 0.0,
+    "num_full_absorption": 0,
+    "num_probe_true_positives": 14,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "y",
+    "mean_absorption_fraction": 0.21198487139232958,
+    "full_absorption_rate": 0.1388888888888889,
+    "num_full_absorption": 5,
+    "num_probe_true_positives": 36,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "z",
+    "mean_absorption_fraction": 0.046432634452300156,
+    "full_absorption_rate": 0.0,
+    "num_full_absorption": 0,
+    "num_probe_true_positives": 25,
+    "num_split_features": 1
+   }
+  ]
+ },
+ "4096/JumpRelu": {
+  "metrics": {
+   "mean_absorption_fraction_score": 0.10906545694243416,
+   "mean_full_absorption_score": 0.060731373014275315,
+   "mean_num_split_features": 1.0769230769230769,
+   "std_dev_absorption_fraction_score": 0.07906150800316158,
+   "std_dev_full_absorption_score": 0.05407413644940202,
+   "std_dev_num_split_features": 0.3922322702763681
+  },
+  "config": {
+   "model_name": "pythia-160m-deduped",
+   "random_seed": 42,
+   "f1_jump_threshold": 0.03,
+   "max_k_value": 10,
+   "prompt_template": "{word} has the first letter:",
+   "prompt_token_pos": -6,
+   "llm_batch_size": 256,
+   "llm_dtype": "float32",
+   "k_sparse_probe_l1_decay": 0.01,
+   "k_sparse_probe_batch_size": 4096,
+   "k_sparse_probe_num_epochs": 50
+  },
+  "n_details": 26,
+  "details": [
+   {
+    "first_letter": "a",
+    "mean_absorption_fraction": 0.020093290126235498,
+    "full_absorption_rate": 0.039190897597977246,
+    "num_full_absorption": 31,
+    "num_probe_true_positives": 791,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "b",
+    "mean_absorption_fraction": 0.050930813521400047,
+    "full_absorption_rate": 0.050595238095238096,
+    "num_full_absorption": 17,
+    "num_probe_true_positives": 336,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "c",
+    "mean_absorption_fraction": 0.0385344658566993,
+    "full_absorption_rate": 0.01818181818181818,
+    "num_full_absorption": 13,
+    "num_probe_true_positives": 715,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "d",
+    "mean_absorption_fraction": 0.03749447297082149,
+    "full_absorption_rate": 0.028037383177570093,
+    "num_full_absorption": 12,
+    "num_probe_true_positives": 428,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "e",
+    "mean_absorption_fraction": 0.03955610119921145,
+    "full_absorption_rate": 0.0746606334841629,
+    "num_full_absorption": 33,
+    "num_probe_true_positives": 442,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "f",
+    "mean_absorption_fraction": 0.12015514613279046,
+    "full_absorption_rate": 0.0945945945945946,
+    "num_full_absorption": 28,
+    "num_probe_true_positives": 296,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "g",
+    "mean_absorption_fraction": 0.037506899590281695,
+    "full_absorption_rate": 0.014218009478672985,
+    "num_full_absorption": 3,
+    "num_probe_true_positives": 211,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "h",
+    "mean_absorption_fraction": 0.14356784606867723,
+    "full_absorption_rate": 0.07086614173228346,
+    "num_full_absorption": 18,
+    "num_probe_true_positives": 254,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "i",
+    "mean_absorption_fraction": 0.056853461212948694,
+    "full_absorption_rate": 0.05263157894736842,
+    "num_full_absorption": 28,
+    "num_probe_true_positives": 532,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "j",
+    "mean_absorption_fraction": 0.2658510383631062,
+    "full_absorption_rate": 0.0,
+    "num_full_absorption": 0,
+    "num_probe_true_positives": 69,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "k",
+    "mean_absorption_fraction": 0.047682459051000214,
+    "full_absorption_rate": 0.010416666666666666,
+    "num_full_absorption": 1,
+    "num_probe_true_positives": 96,
+    "num_split_features": 3
+   },
+   {
+    "first_letter": "l",
+    "mean_absorption_fraction": 0.06258168837456929,
+    "full_absorption_rate": 0.0392156862745098,
+    "num_full_absorption": 10,
+    "num_probe_true_positives": 255,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "m",
+    "mean_absorption_fraction": 0.014030221234183609,
+    "full_absorption_rate": 0.012048192771084338,
+    "num_full_absorption": 5,
+    "num_probe_true_positives": 415,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "n",
+    "mean_absorption_fraction": 0.17871030388508397,
+    "full_absorption_rate": 0.12777777777777777,
+    "num_full_absorption": 23,
+    "num_probe_true_positives": 180,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "o",
+    "mean_absorption_fraction": 0.1357241811531283,
+    "full_absorption_rate": 0.09350649350649351,
+    "num_full_absorption": 36,
+    "num_probe_true_positives": 385,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "p",
+    "mean_absorption_fraction": 0.16345434342006832,
+    "full_absorption_rate": 0.06919275123558484,
+    "num_full_absorption": 42,
+    "num_probe_true_positives": 607,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "q",
+    "mean_absorption_fraction": 0.15544862863916586,
+    "full_absorption_rate": 0.02127659574468085,
+    "num_full_absorption": 1,
+    "num_probe_true_positives": 47,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "r",
+    "mean_absorption_fraction": 0.21957156041694284,
+    "full_absorption_rate": 0.11513859275053305,
+    "num_full_absorption": 54,
+    "num_probe_true_positives": 469,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "s",
+    "mean_absorption_fraction": 0.04484161339540714,
+    "full_absorption_rate": 0.03924221921515562,
+    "num_full_absorption": 29,
+    "num_probe_true_positives": 739,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "t",
+    "mean_absorption_fraction": 0.09272093681491779,
+    "full_absorption_rate": 0.08522727272727272,
+    "num_full_absorption": 30,
+    "num_probe_true_positives": 352,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "u",
+    "mean_absorption_fraction": 0.24383498544634288,
+    "full_absorption_rate": 0.145,
+    "num_full_absorption": 29,
+    "num_probe_true_positives": 200,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "v",
+    "mean_absorption_fraction": 0.04330194163689629,
+    "full_absorption_rate": 0.030120481927710843,
+    "num_full_absorption": 5,
+    "num_probe_true_positives": 166,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "w",
+    "mean_absorption_fraction": 0.2149189338769339,
+    "full_absorption_rate": 0.1256544502617801,
+    "num_full_absorption": 24,
+    "num_probe_true_positives": 191,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "x",
+    "mean_absorption_fraction": 0.12201298242601573,
+    "full_absorption_rate": 0.0,
+    "num_full_absorption": 0,
+    "num_probe_true_positives": 14,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "y",
+    "mean_absorption_fraction": 0.23771911920059688,
+    "full_absorption_rate": 0.2222222222222222,
+    "num_full_absorption": 8,
+    "num_probe_true_positives": 36,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "z",
+    "mean_absorption_fraction": 0.04860444648986336,
+    "full_absorption_rate": 0.0,
+    "num_full_absorption": 0,
+    "num_probe_true_positives": 25,
+    "num_split_features": 1
+   }
+  ]
+ },
+ "4096/MatryoshkaBatchTopK": {
+  "metrics": {
+   "mean_absorption_fraction_score": 0.134111136801441,
+   "mean_full_absorption_score": 0.0835379472330447,
+   "mean_num_split_features": 1.0384615384615385,
+   "std_dev_absorption_fraction_score": 0.11116020805325766,
+   "std_dev_full_absorption_score": 0.08106509586035597,
+   "std_dev_num_split_features": 0.19611613513818404
+  },
+  "config": {
+   "model_name": "pythia-160m-deduped",
+   "random_seed": 42,
+   "f1_jump_threshold": 0.03,
+   "max_k_value": 10,
+   "prompt_template": "{word} has the first letter:",
+   "prompt_token_pos": -6,
+   "llm_batch_size": 256,
+   "llm_dtype": "float32",
+   "k_sparse_probe_l1_decay": 0.01,
+   "k_sparse_probe_batch_size": 4096,
+   "k_sparse_probe_num_epochs": 50
+  },
+  "n_details": 26,
+  "details": [
+   {
+    "first_letter": "a",
+    "mean_absorption_fraction": 0.04237443948362874,
+    "full_absorption_rate": 0.04217687074829932,
+    "num_full_absorption": 31,
+    "num_probe_true_positives": 735,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "b",
+    "mean_absorption_fraction": 0.3560656849921138,
+    "full_absorption_rate": 0.09116809116809117,
+    "num_full_absorption": 32,
+    "num_probe_true_positives": 351,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "c",
+    "mean_absorption_fraction": 0.0676089451461396,
+    "full_absorption_rate": 0.041237113402061855,
+    "num_full_absorption": 32,
+    "num_probe_true_positives": 776,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "d",
+    "mean_absorption_fraction": 0.01804932136817542,
+    "full_absorption_rate": 0.014669926650366748,
+    "num_full_absorption": 6,
+    "num_probe_true_positives": 409,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "e",
+    "mean_absorption_fraction": 0.3904977965836106,
+    "full_absorption_rate": 0.360381861575179,
+    "num_full_absorption": 151,
+    "num_probe_true_positives": 419,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "f",
+    "mean_absorption_fraction": 0.14073580178405656,
+    "full_absorption_rate": 0.08496732026143791,
+    "num_full_absorption": 26,
+    "num_probe_true_positives": 306,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "g",
+    "mean_absorption_fraction": 0.05175544121694968,
+    "full_absorption_rate": 0.041666666666666664,
+    "num_full_absorption": 9,
+    "num_probe_true_positives": 216,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "h",
+    "mean_absorption_fraction": 0.08276410620475322,
+    "full_absorption_rate": 0.05263157894736842,
+    "num_full_absorption": 13,
+    "num_probe_true_positives": 247,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "i",
+    "mean_absorption_fraction": 0.1625604473917489,
+    "full_absorption_rate": 0.12014134275618374,
+    "num_full_absorption": 68,
+    "num_probe_true_positives": 566,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "j",
+    "mean_absorption_fraction": 0.0910057482294028,
+    "full_absorption_rate": 0.015873015873015872,
+    "num_full_absorption": 1,
+    "num_probe_true_positives": 63,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "k",
+    "mean_absorption_fraction": 0.058990789785859934,
+    "full_absorption_rate": 0.012048192771084338,
+    "num_full_absorption": 1,
+    "num_probe_true_positives": 83,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "l",
+    "mean_absorption_fraction": 0.09834260451785651,
+    "full_absorption_rate": 0.03859649122807018,
+    "num_full_absorption": 11,
+    "num_probe_true_positives": 285,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "m",
+    "mean_absorption_fraction": 0.0361749943005734,
+    "full_absorption_rate": 0.01909307875894988,
+    "num_full_absorption": 8,
+    "num_probe_true_positives": 419,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "n",
+    "mean_absorption_fraction": 0.10623801610870369,
+    "full_absorption_rate": 0.1111111111111111,
+    "num_full_absorption": 22,
+    "num_probe_true_positives": 198,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "o",
+    "mean_absorption_fraction": 0.3863140742723636,
+    "full_absorption_rate": 0.2641025641025641,
+    "num_full_absorption": 103,
+    "num_probe_true_positives": 390,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "p",
+    "mean_absorption_fraction": 0.23378318731363257,
+    "full_absorption_rate": 0.10261194029850747,
+    "num_full_absorption": 55,
+    "num_probe_true_positives": 536,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "q",
+    "mean_absorption_fraction": 0.19437818945512123,
+    "full_absorption_rate": 0.10526315789473684,
+    "num_full_absorption": 4,
+    "num_probe_true_positives": 38,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "r",
+    "mean_absorption_fraction": 0.11134193789377454,
+    "full_absorption_rate": 0.06779661016949153,
+    "num_full_absorption": 32,
+    "num_probe_true_positives": 472,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "s",
+    "mean_absorption_fraction": 0.033664606762892395,
+    "full_absorption_rate": 0.023943661971830985,
+    "num_full_absorption": 17,
+    "num_probe_true_positives": 710,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "t",
+    "mean_absorption_fraction": 0.14192593727357472,
+    "full_absorption_rate": 0.12129380053908356,
+    "num_full_absorption": 45,
+    "num_probe_true_positives": 371,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "u",
+    "mean_absorption_fraction": 0.22495070211651175,
+    "full_absorption_rate": 0.14150943396226415,
+    "num_full_absorption": 30,
+    "num_probe_true_positives": 212,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "v",
+    "mean_absorption_fraction": 0.010964709679916099,
+    "full_absorption_rate": 0.015384615384615385,
+    "num_full_absorption": 2,
+    "num_probe_true_positives": 130,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "w",
+    "mean_absorption_fraction": 0.20348345640437931,
+    "full_absorption_rate": 0.13068181818181818,
+    "num_full_absorption": 23,
+    "num_probe_true_positives": 176,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "x",
+    "mean_absorption_fraction": 0.04897901744516545,
+    "full_absorption_rate": 0.0,
+    "num_full_absorption": 0,
+    "num_probe_true_positives": 16,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "y",
+    "mean_absorption_fraction": 0.17478174954491038,
+    "full_absorption_rate": 0.11363636363636363,
+    "num_full_absorption": 5,
+    "num_probe_true_positives": 44,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "z",
+    "mean_absorption_fraction": 0.019157851561650868,
+    "full_absorption_rate": 0.04,
+    "num_full_absorption": 1,
+    "num_probe_true_positives": 25,
+    "num_split_features": 1
+   }
+  ]
+ },
+ "4096/Standard": {
+  "metrics": {
+   "mean_absorption_fraction_score": 0.16661619238855277,
+   "mean_full_absorption_score": 0.05984473134115914,
+   "mean_num_split_features": 1.0,
+   "std_dev_absorption_fraction_score": 0.09712798395900488,
+   "std_dev_full_absorption_score": 0.040595828657647395,
+   "std_dev_num_split_features": 0.0
+  },
+  "config": {
+   "model_name": "pythia-160m-deduped",
+   "random_seed": 42,
+   "f1_jump_threshold": 0.03,
+   "max_k_value": 10,
+   "prompt_template": "{word} has the first letter:",
+   "prompt_token_pos": -6,
+   "llm_batch_size": 256,
+   "llm_dtype": "float32",
+   "k_sparse_probe_l1_decay": 0.01,
+   "k_sparse_probe_batch_size": 4096,
+   "k_sparse_probe_num_epochs": 50
+  },
+  "n_details": 26,
+  "details": [
+   {
+    "first_letter": "a",
+    "mean_absorption_fraction": 0.11257017024615702,
+    "full_absorption_rate": 0.03792667509481669,
+    "num_full_absorption": 30,
+    "num_probe_true_positives": 791,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "b",
+    "mean_absorption_fraction": 0.07088197590675596,
+    "full_absorption_rate": 0.047619047619047616,
+    "num_full_absorption": 16,
+    "num_probe_true_positives": 336,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "c",
+    "mean_absorption_fraction": 0.23959304825823402,
+    "full_absorption_rate": 0.02937062937062937,
+    "num_full_absorption": 21,
+    "num_probe_true_positives": 715,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "d",
+    "mean_absorption_fraction": 0.07663394099576519,
+    "full_absorption_rate": 0.011682242990654205,
+    "num_full_absorption": 5,
+    "num_probe_true_positives": 428,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "e",
+    "mean_absorption_fraction": 0.09747342655536331,
+    "full_absorption_rate": 0.07239819004524888,
+    "num_full_absorption": 32,
+    "num_probe_true_positives": 442,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "f",
+    "mean_absorption_fraction": 0.09137233363532568,
+    "full_absorption_rate": 0.057432432432432436,
+    "num_full_absorption": 17,
+    "num_probe_true_positives": 296,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "g",
+    "mean_absorption_fraction": 0.0834554899914407,
+    "full_absorption_rate": 0.02843601895734597,
+    "num_full_absorption": 6,
+    "num_probe_true_positives": 211,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "h",
+    "mean_absorption_fraction": 0.2682546539333632,
+    "full_absorption_rate": 0.06299212598425197,
+    "num_full_absorption": 16,
+    "num_probe_true_positives": 254,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "i",
+    "mean_absorption_fraction": 0.0929628360030681,
+    "full_absorption_rate": 0.02631578947368421,
+    "num_full_absorption": 14,
+    "num_probe_true_positives": 532,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "j",
+    "mean_absorption_fraction": 0.3436400256534143,
+    "full_absorption_rate": 0.057971014492753624,
+    "num_full_absorption": 4,
+    "num_probe_true_positives": 69,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "k",
+    "mean_absorption_fraction": 0.23680717668112436,
+    "full_absorption_rate": 0.09375,
+    "num_full_absorption": 9,
+    "num_probe_true_positives": 96,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "l",
+    "mean_absorption_fraction": 0.10395998096268624,
+    "full_absorption_rate": 0.03529411764705882,
+    "num_full_absorption": 9,
+    "num_probe_true_positives": 255,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "m",
+    "mean_absorption_fraction": 0.128996392136666,
+    "full_absorption_rate": 0.02650602409638554,
+    "num_full_absorption": 11,
+    "num_probe_true_positives": 415,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "n",
+    "mean_absorption_fraction": 0.15374350273737417,
+    "full_absorption_rate": 0.08333333333333333,
+    "num_full_absorption": 15,
+    "num_probe_true_positives": 180,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "o",
+    "mean_absorption_fraction": 0.11169238994594832,
+    "full_absorption_rate": 0.06493506493506493,
+    "num_full_absorption": 25,
+    "num_probe_true_positives": 385,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "p",
+    "mean_absorption_fraction": 0.24183505518026885,
+    "full_absorption_rate": 0.057660626029654036,
+    "num_full_absorption": 35,
+    "num_probe_true_positives": 607,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "q",
+    "mean_absorption_fraction": 0.3414160543937322,
+    "full_absorption_rate": 0.0,
+    "num_full_absorption": 0,
+    "num_probe_true_positives": 47,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "r",
+    "mean_absorption_fraction": 0.23980000162007034,
+    "full_absorption_rate": 0.10874200426439233,
+    "num_full_absorption": 51,
+    "num_probe_true_positives": 469,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "s",
+    "mean_absorption_fraction": 0.14029312946639574,
+    "full_absorption_rate": 0.04871447902571042,
+    "num_full_absorption": 36,
+    "num_probe_true_positives": 739,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "t",
+    "mean_absorption_fraction": 0.1608710126436563,
+    "full_absorption_rate": 0.10227272727272728,
+    "num_full_absorption": 36,
+    "num_probe_true_positives": 352,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "u",
+    "mean_absorption_fraction": 0.21716309517422175,
+    "full_absorption_rate": 0.12,
+    "num_full_absorption": 24,
+    "num_probe_true_positives": 200,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "v",
+    "mean_absorption_fraction": 0.06860624792222036,
+    "full_absorption_rate": 0.024096385542168676,
+    "num_full_absorption": 4,
+    "num_probe_true_positives": 166,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "w",
+    "mean_absorption_fraction": 0.24510266219863927,
+    "full_absorption_rate": 0.12041884816753927,
+    "num_full_absorption": 23,
+    "num_probe_true_positives": 191,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "x",
+    "mean_absorption_fraction": 0.36921895958682216,
+    "full_absorption_rate": 0.07142857142857142,
+    "num_full_absorption": 1,
+    "num_probe_true_positives": 14,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "y",
+    "mean_absorption_fraction": 0.08359534023713777,
+    "full_absorption_rate": 0.16666666666666666,
+    "num_full_absorption": 6,
+    "num_probe_true_positives": 36,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "z",
+    "mean_absorption_fraction": 0.012082100036520398,
+    "full_absorption_rate": 0.0,
+    "num_full_absorption": 0,
+    "num_probe_true_positives": 25,
+    "num_split_features": 1
+   }
+  ]
+ },
+ "4096/GatedSAE": {
+  "metrics": {
+   "mean_absorption_fraction_score": 0.19467430368006378,
+   "mean_full_absorption_score": 0.09171618121949623,
+   "mean_num_split_features": 1.0,
+   "std_dev_absorption_fraction_score": 0.13182293632550607,
+   "std_dev_full_absorption_score": 0.07262865213710917,
+   "std_dev_num_split_features": 0.0
+  },
+  "config": {
+   "model_name": "pythia-160m-deduped",
+   "random_seed": 42,
+   "f1_jump_threshold": 0.03,
+   "max_k_value": 10,
+   "prompt_template": "{word} has the first letter:",
+   "prompt_token_pos": -6,
+   "llm_batch_size": 256,
+   "llm_dtype": "float32",
+   "k_sparse_probe_l1_decay": 0.01,
+   "k_sparse_probe_batch_size": 4096,
+   "k_sparse_probe_num_epochs": 50
+  },
+  "n_details": 26,
+  "details": [
+   {
+    "first_letter": "a",
+    "mean_absorption_fraction": 0.0629391022615777,
+    "full_absorption_rate": 0.04424778761061947,
+    "num_full_absorption": 35,
+    "num_probe_true_positives": 791,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "b",
+    "mean_absorption_fraction": 0.06390534064366486,
+    "full_absorption_rate": 0.0744047619047619,
+    "num_full_absorption": 25,
+    "num_probe_true_positives": 336,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "c",
+    "mean_absorption_fraction": 0.15263284331606355,
+    "full_absorption_rate": 0.06013986013986014,
+    "num_full_absorption": 43,
+    "num_probe_true_positives": 715,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "d",
+    "mean_absorption_fraction": 0.11804171367997227,
+    "full_absorption_rate": 0.06775700934579439,
+    "num_full_absorption": 29,
+    "num_probe_true_positives": 428,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "e",
+    "mean_absorption_fraction": 0.11906690307490009,
+    "full_absorption_rate": 0.09276018099547512,
+    "num_full_absorption": 41,
+    "num_probe_true_positives": 442,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "f",
+    "mean_absorption_fraction": 0.14456508718944586,
+    "full_absorption_rate": 0.0945945945945946,
+    "num_full_absorption": 28,
+    "num_probe_true_positives": 296,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "g",
+    "mean_absorption_fraction": 0.05766936420842583,
+    "full_absorption_rate": 0.02843601895734597,
+    "num_full_absorption": 6,
+    "num_probe_true_positives": 211,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "h",
+    "mean_absorption_fraction": 0.19853033009126786,
+    "full_absorption_rate": 0.0984251968503937,
+    "num_full_absorption": 25,
+    "num_probe_true_positives": 254,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "i",
+    "mean_absorption_fraction": 0.06160707647613845,
+    "full_absorption_rate": 0.05263157894736842,
+    "num_full_absorption": 28,
+    "num_probe_true_positives": 532,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "j",
+    "mean_absorption_fraction": 0.25255828217470444,
+    "full_absorption_rate": 0.043478260869565216,
+    "num_full_absorption": 3,
+    "num_probe_true_positives": 69,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "k",
+    "mean_absorption_fraction": 0.4682913497164431,
+    "full_absorption_rate": 0.11458333333333333,
+    "num_full_absorption": 11,
+    "num_probe_true_positives": 96,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "l",
+    "mean_absorption_fraction": 0.11933220335896688,
+    "full_absorption_rate": 0.06666666666666667,
+    "num_full_absorption": 17,
+    "num_probe_true_positives": 255,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "m",
+    "mean_absorption_fraction": 0.05323725219331804,
+    "full_absorption_rate": 0.021686746987951807,
+    "num_full_absorption": 9,
+    "num_probe_true_positives": 415,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "n",
+    "mean_absorption_fraction": 0.20355775483673558,
+    "full_absorption_rate": 0.1,
+    "num_full_absorption": 18,
+    "num_probe_true_positives": 180,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "o",
+    "mean_absorption_fraction": 0.28347434691446033,
+    "full_absorption_rate": 0.16883116883116883,
+    "num_full_absorption": 65,
+    "num_probe_true_positives": 385,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "p",
+    "mean_absorption_fraction": 0.26357165364847784,
+    "full_absorption_rate": 0.1416803953871499,
+    "num_full_absorption": 86,
+    "num_probe_true_positives": 607,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "q",
+    "mean_absorption_fraction": 0.24900000632723535,
+    "full_absorption_rate": 0.0,
+    "num_full_absorption": 0,
+    "num_probe_true_positives": 47,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "r",
+    "mean_absorption_fraction": 0.25951598456772834,
+    "full_absorption_rate": 0.13219616204690832,
+    "num_full_absorption": 62,
+    "num_probe_true_positives": 469,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "s",
+    "mean_absorption_fraction": 0.1212217821914794,
+    "full_absorption_rate": 0.08389715832205684,
+    "num_full_absorption": 62,
+    "num_probe_true_positives": 739,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "t",
+    "mean_absorption_fraction": 0.16659743771066857,
+    "full_absorption_rate": 0.11647727272727272,
+    "num_full_absorption": 41,
+    "num_probe_true_positives": 352,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "u",
+    "mean_absorption_fraction": 0.35710291312724185,
+    "full_absorption_rate": 0.2,
+    "num_full_absorption": 40,
+    "num_probe_true_positives": 200,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "v",
+    "mean_absorption_fraction": 0.06946340522152902,
+    "full_absorption_rate": 0.04216867469879518,
+    "num_full_absorption": 7,
+    "num_probe_true_positives": 166,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "w",
+    "mean_absorption_fraction": 0.56428769058671,
+    "full_absorption_rate": 0.2617801047120419,
+    "num_full_absorption": 50,
+    "num_probe_true_positives": 191,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "x",
+    "mean_absorption_fraction": 0.18517471047480955,
+    "full_absorption_rate": 0.0,
+    "num_full_absorption": 0,
+    "num_probe_true_positives": 14,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "y",
+    "mean_absorption_fraction": 0.36716916226414115,
+    "full_absorption_rate": 0.2777777777777778,
+    "num_full_absorption": 10,
+    "num_probe_true_positives": 36,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "z",
+    "mean_absorption_fraction": 0.0990181994255524,
+    "full_absorption_rate": 0.0,
+    "num_full_absorption": 0,
+    "num_probe_true_positives": 25,
+    "num_split_features": 1
+   }
+  ]
+ },
+ "16384/BatchTopK": {
+  "metrics": {
+   "mean_absorption_fraction_score": 0.39934039589667675,
+   "mean_full_absorption_score": 0.2603460063821629,
+   "mean_num_split_features": 1.2307692307692308
+  },
+  "config": {
+   "model_name": "pythia-160m-deduped",
+   "random_seed": 42,
+   "f1_jump_threshold": 0.03,
+   "max_k_value": 10,
+   "prompt_template": "{word} has the first letter:",
+   "prompt_token_pos": -6,
+   "llm_batch_size": 256,
+   "llm_dtype": "float32",
+   "k_sparse_probe_l1_decay": 0.01,
+   "k_sparse_probe_batch_size": 4096,
+   "k_sparse_probe_num_epochs": 50
+  },
+  "n_details": 26,
+  "details": [
+   {
+    "first_letter": "a",
+    "mean_absorption_fraction": 0.39178367159210276,
+    "full_absorption_rate": 0.23404255319148937,
+    "num_full_absorption": 176,
+    "num_probe_true_positives": 752,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "b",
+    "mean_absorption_fraction": 0.2618574850463347,
+    "full_absorption_rate": 0.12857142857142856,
+    "num_full_absorption": 45,
+    "num_probe_true_positives": 350,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "c",
+    "mean_absorption_fraction": 0.3767276158136441,
+    "full_absorption_rate": 0.22015915119363394,
+    "num_full_absorption": 166,
+    "num_probe_true_positives": 754,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "d",
+    "mean_absorption_fraction": 0.26718830679757394,
+    "full_absorption_rate": 0.12631578947368421,
+    "num_full_absorption": 48,
+    "num_probe_true_positives": 380,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "e",
+    "mean_absorption_fraction": 0.5495274435469473,
+    "full_absorption_rate": 0.38144329896907214,
+    "num_full_absorption": 185,
+    "num_probe_true_positives": 485,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "f",
+    "mean_absorption_fraction": 0.3547858739944978,
+    "full_absorption_rate": 0.2347266881028939,
+    "num_full_absorption": 73,
+    "num_probe_true_positives": 311,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "g",
+    "mean_absorption_fraction": 0.14799321316228572,
+    "full_absorption_rate": 0.05641025641025641,
+    "num_full_absorption": 11,
+    "num_probe_true_positives": 195,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "h",
+    "mean_absorption_fraction": 0.3060940243999504,
+    "full_absorption_rate": 0.1867704280155642,
+    "num_full_absorption": 48,
+    "num_probe_true_positives": 257,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "i",
+    "mean_absorption_fraction": 0.2651712537649466,
+    "full_absorption_rate": 0.11666666666666667,
+    "num_full_absorption": 63,
+    "num_probe_true_positives": 540,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "j",
+    "mean_absorption_fraction": 0.16081159159178884,
+    "full_absorption_rate": 0.12987012987012986,
+    "num_full_absorption": 10,
+    "num_probe_true_positives": 77,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "k",
+    "mean_absorption_fraction": 0.1553835254477397,
+    "full_absorption_rate": 0.08433734939759036,
+    "num_full_absorption": 7,
+    "num_probe_true_positives": 83,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "l",
+    "mean_absorption_fraction": 0.4205168391642819,
+    "full_absorption_rate": 0.29347826086956524,
+    "num_full_absorption": 81,
+    "num_probe_true_positives": 276,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "m",
+    "mean_absorption_fraction": 0.22327866880637856,
+    "full_absorption_rate": 0.0891566265060241,
+    "num_full_absorption": 37,
+    "num_probe_true_positives": 415,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "n",
+    "mean_absorption_fraction": 0.5787993746053085,
+    "full_absorption_rate": 0.40853658536585363,
+    "num_full_absorption": 67,
+    "num_probe_true_positives": 164,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "o",
+    "mean_absorption_fraction": 0.6855844290526625,
+    "full_absorption_rate": 0.38461538461538464,
+    "num_full_absorption": 140,
+    "num_probe_true_positives": 364,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "p",
+    "mean_absorption_fraction": 0.8205630641348532,
+    "full_absorption_rate": 0.6921768707482994,
+    "num_full_absorption": 407,
+    "num_probe_true_positives": 588,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "q",
+    "mean_absorption_fraction": 0.5241882907613984,
+    "full_absorption_rate": 0.36363636363636365,
+    "num_full_absorption": 16,
+    "num_probe_true_positives": 44,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "r",
+    "mean_absorption_fraction": 0.6906507648347905,
+    "full_absorption_rate": 0.5068181818181818,
+    "num_full_absorption": 223,
+    "num_probe_true_positives": 440,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "s",
+    "mean_absorption_fraction": 0.3906265032828085,
+    "full_absorption_rate": 0.25874125874125875,
+    "num_full_absorption": 185,
+    "num_probe_true_positives": 715,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "t",
+    "mean_absorption_fraction": 0.33867472281059063,
+    "full_absorption_rate": 0.22666666666666666,
+    "num_full_absorption": 85,
+    "num_probe_true_positives": 375,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "u",
+    "mean_absorption_fraction": 0.5688343701549092,
+    "full_absorption_rate": 0.4330357142857143,
+    "num_full_absorption": 97,
+    "num_probe_true_positives": 224,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "v",
+    "mean_absorption_fraction": 0.11618308476171049,
+    "full_absorption_rate": 0.03333333333333333,
+    "num_full_absorption": 5,
+    "num_probe_true_positives": 150,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "w",
+    "mean_absorption_fraction": 0.6498194106202644,
+    "full_absorption_rate": 0.5604395604395604,
+    "num_full_absorption": 102,
+    "num_probe_true_positives": 182,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "x",
+    "mean_absorption_fraction": 0.21442622329444377,
+    "full_absorption_rate": 0.0,
+    "num_full_absorption": 0,
+    "num_probe_true_positives": 19,
+    "num_split_features": 3
+   },
+   {
+    "first_letter": "y",
+    "mean_absorption_fraction": 0.8158481150285727,
+    "full_absorption_rate": 0.6190476190476191,
+    "num_full_absorption": 26,
+    "num_probe_true_positives": 42,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "z",
+    "mean_absorption_fraction": 0.1075324268428099,
+    "full_absorption_rate": 0.0,
+    "num_full_absorption": 0,
+    "num_probe_true_positives": 21,
+    "num_split_features": 1
+   }
+  ]
+ },
+ "16384/TopK": {
+  "metrics": {
+   "mean_absorption_fraction_score": 0.42984635977145136,
+   "mean_full_absorption_score": 0.29136535231392563,
+   "mean_num_split_features": 1.1153846153846154
+  },
+  "config": {
+   "model_name": "pythia-160m-deduped",
+   "random_seed": 42,
+   "f1_jump_threshold": 0.03,
+   "max_k_value": 10,
+   "prompt_template": "{word} has the first letter:",
+   "prompt_token_pos": -6,
+   "llm_batch_size": 256,
+   "llm_dtype": "float32",
+   "k_sparse_probe_l1_decay": 0.01,
+   "k_sparse_probe_batch_size": 4096,
+   "k_sparse_probe_num_epochs": 50
+  },
+  "n_details": 26,
+  "details": [
+   {
+    "first_letter": "a",
+    "mean_absorption_fraction": 0.412003704286885,
+    "full_absorption_rate": 0.2779255319148936,
+    "num_full_absorption": 209,
+    "num_probe_true_positives": 752,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "b",
+    "mean_absorption_fraction": 0.2881318871785496,
+    "full_absorption_rate": 0.17714285714285713,
+    "num_full_absorption": 62,
+    "num_probe_true_positives": 350,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "c",
+    "mean_absorption_fraction": 0.7607450296296965,
+    "full_absorption_rate": 0.6047745358090185,
+    "num_full_absorption": 456,
+    "num_probe_true_positives": 754,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "d",
+    "mean_absorption_fraction": 0.25383399111930544,
+    "full_absorption_rate": 0.11842105263157894,
+    "num_full_absorption": 45,
+    "num_probe_true_positives": 380,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "e",
+    "mean_absorption_fraction": 0.6304922127363769,
+    "full_absorption_rate": 0.488659793814433,
+    "num_full_absorption": 237,
+    "num_probe_true_positives": 485,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "f",
+    "mean_absorption_fraction": 0.3414839794163482,
+    "full_absorption_rate": 0.24437299035369775,
+    "num_full_absorption": 76,
+    "num_probe_true_positives": 311,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "g",
+    "mean_absorption_fraction": 0.13519360818997153,
+    "full_absorption_rate": 0.06153846153846154,
+    "num_full_absorption": 12,
+    "num_probe_true_positives": 195,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "h",
+    "mean_absorption_fraction": 0.3083160181304194,
+    "full_absorption_rate": 0.22178988326848248,
+    "num_full_absorption": 57,
+    "num_probe_true_positives": 257,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "i",
+    "mean_absorption_fraction": 0.3480505121216701,
+    "full_absorption_rate": 0.21851851851851853,
+    "num_full_absorption": 118,
+    "num_probe_true_positives": 540,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "j",
+    "mean_absorption_fraction": 0.1398253440121237,
+    "full_absorption_rate": 0.12987012987012986,
+    "num_full_absorption": 10,
+    "num_probe_true_positives": 77,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "k",
+    "mean_absorption_fraction": 0.16929945983108233,
+    "full_absorption_rate": 0.0963855421686747,
+    "num_full_absorption": 8,
+    "num_probe_true_positives": 83,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "l",
+    "mean_absorption_fraction": 0.4355062197994276,
+    "full_absorption_rate": 0.322463768115942,
+    "num_full_absorption": 89,
+    "num_probe_true_positives": 276,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "m",
+    "mean_absorption_fraction": 0.25435371434422877,
+    "full_absorption_rate": 0.1108433734939759,
+    "num_full_absorption": 46,
+    "num_probe_true_positives": 415,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "n",
+    "mean_absorption_fraction": 0.5400635329998139,
+    "full_absorption_rate": 0.4329268292682927,
+    "num_full_absorption": 71,
+    "num_probe_true_positives": 164,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "o",
+    "mean_absorption_fraction": 0.6398771218184713,
+    "full_absorption_rate": 0.46703296703296704,
+    "num_full_absorption": 170,
+    "num_probe_true_positives": 364,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "p",
+    "mean_absorption_fraction": 0.7398477814121917,
+    "full_absorption_rate": 0.6326530612244898,
+    "num_full_absorption": 372,
+    "num_probe_true_positives": 588,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "q",
+    "mean_absorption_fraction": 0.6645443940724084,
+    "full_absorption_rate": 0.36363636363636365,
+    "num_full_absorption": 16,
+    "num_probe_true_positives": 44,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "r",
+    "mean_absorption_fraction": 0.679969224920884,
+    "full_absorption_rate": 0.5545454545454546,
+    "num_full_absorption": 244,
+    "num_probe_true_positives": 440,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "s",
+    "mean_absorption_fraction": 0.3767789227607127,
+    "full_absorption_rate": 0.24195804195804196,
+    "num_full_absorption": 173,
+    "num_probe_true_positives": 715,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "t",
+    "mean_absorption_fraction": 0.5527175229767021,
+    "full_absorption_rate": 0.48,
+    "num_full_absorption": 180,
+    "num_probe_true_positives": 375,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "u",
+    "mean_absorption_fraction": 0.5161420590369574,
+    "full_absorption_rate": 0.38392857142857145,
+    "num_full_absorption": 86,
+    "num_probe_true_positives": 224,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "v",
+    "mean_absorption_fraction": 0.1112863910342944,
+    "full_absorption_rate": 0.04,
+    "num_full_absorption": 6,
+    "num_probe_true_positives": 150,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "w",
+    "mean_absorption_fraction": 0.6195425427048061,
+    "full_absorption_rate": 0.5439560439560439,
+    "num_full_absorption": 99,
+    "num_probe_true_positives": 182,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "x",
+    "mean_absorption_fraction": 0.4737729395397281,
+    "full_absorption_rate": 0.05263157894736842,
+    "num_full_absorption": 1,
+    "num_probe_true_positives": 19,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "y",
+    "mean_absorption_fraction": 0.7529990345322256,
+    "full_absorption_rate": 0.30952380952380953,
+    "num_full_absorption": 13,
+    "num_probe_true_positives": 42,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "z",
+    "mean_absorption_fraction": 0.03122820545245515,
+    "full_absorption_rate": 0.0,
+    "num_full_absorption": 0,
+    "num_probe_true_positives": 21,
+    "num_split_features": 1
+   }
+  ]
+ },
+ "16384/JumpRelu": {
+  "metrics": {
+   "mean_absorption_fraction_score": 0.2581101106661622,
+   "mean_full_absorption_score": 0.16076759149303252,
+   "mean_num_split_features": 1.0384615384615385
+  },
+  "config": {
+   "model_name": "pythia-160m-deduped",
+   "random_seed": 42,
+   "f1_jump_threshold": 0.03,
+   "max_k_value": 10,
+   "prompt_template": "{word} has the first letter:",
+   "prompt_token_pos": -6,
+   "llm_batch_size": 256,
+   "llm_dtype": "float32",
+   "k_sparse_probe_l1_decay": 0.01,
+   "k_sparse_probe_batch_size": 4096,
+   "k_sparse_probe_num_epochs": 50
+  },
+  "n_details": 26,
+  "details": [
+   {
+    "first_letter": "a",
+    "mean_absorption_fraction": 0.11643685755750505,
+    "full_absorption_rate": 0.07579787234042554,
+    "num_full_absorption": 57,
+    "num_probe_true_positives": 752,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "b",
+    "mean_absorption_fraction": 0.12541397268537932,
+    "full_absorption_rate": 0.07142857142857142,
+    "num_full_absorption": 25,
+    "num_probe_true_positives": 350,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "c",
+    "mean_absorption_fraction": 0.2193919679603825,
+    "full_absorption_rate": 0.1312997347480106,
+    "num_full_absorption": 99,
+    "num_probe_true_positives": 754,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "d",
+    "mean_absorption_fraction": 0.16258066038218508,
+    "full_absorption_rate": 0.09210526315789473,
+    "num_full_absorption": 35,
+    "num_probe_true_positives": 380,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "e",
+    "mean_absorption_fraction": 0.2013142568531579,
+    "full_absorption_rate": 0.15670103092783505,
+    "num_full_absorption": 76,
+    "num_probe_true_positives": 485,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "f",
+    "mean_absorption_fraction": 0.22770199653383885,
+    "full_absorption_rate": 0.1414790996784566,
+    "num_full_absorption": 44,
+    "num_probe_true_positives": 311,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "g",
+    "mean_absorption_fraction": 0.055483667655137216,
+    "full_absorption_rate": 0.020512820512820513,
+    "num_full_absorption": 4,
+    "num_probe_true_positives": 195,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "h",
+    "mean_absorption_fraction": 0.19571605431438205,
+    "full_absorption_rate": 0.10894941634241245,
+    "num_full_absorption": 28,
+    "num_probe_true_positives": 257,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "i",
+    "mean_absorption_fraction": 0.11626972881729823,
+    "full_absorption_rate": 0.05925925925925926,
+    "num_full_absorption": 32,
+    "num_probe_true_positives": 540,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "j",
+    "mean_absorption_fraction": 0.10179387582614279,
+    "full_absorption_rate": 0.07792207792207792,
+    "num_full_absorption": 6,
+    "num_probe_true_positives": 77,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "k",
+    "mean_absorption_fraction": 0.11201449697145391,
+    "full_absorption_rate": 0.07228915662650602,
+    "num_full_absorption": 6,
+    "num_probe_true_positives": 83,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "l",
+    "mean_absorption_fraction": 0.22405879585317523,
+    "full_absorption_rate": 0.15217391304347827,
+    "num_full_absorption": 42,
+    "num_probe_true_positives": 276,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "m",
+    "mean_absorption_fraction": 0.08415069450954109,
+    "full_absorption_rate": 0.03855421686746988,
+    "num_full_absorption": 16,
+    "num_probe_true_positives": 415,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "n",
+    "mean_absorption_fraction": 0.2624121429544783,
+    "full_absorption_rate": 0.18292682926829268,
+    "num_full_absorption": 30,
+    "num_probe_true_positives": 164,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "o",
+    "mean_absorption_fraction": 0.40526822615000513,
+    "full_absorption_rate": 0.2664835164835165,
+    "num_full_absorption": 97,
+    "num_probe_true_positives": 364,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "p",
+    "mean_absorption_fraction": 0.51434248861953,
+    "full_absorption_rate": 0.3469387755102041,
+    "num_full_absorption": 204,
+    "num_probe_true_positives": 588,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "q",
+    "mean_absorption_fraction": 0.6399521275844294,
+    "full_absorption_rate": 0.4318181818181818,
+    "num_full_absorption": 19,
+    "num_probe_true_positives": 44,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "r",
+    "mean_absorption_fraction": 0.5543182954172869,
+    "full_absorption_rate": 0.3795454545454545,
+    "num_full_absorption": 167,
+    "num_probe_true_positives": 440,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "s",
+    "mean_absorption_fraction": 0.19338173196833258,
+    "full_absorption_rate": 0.1258741258741259,
+    "num_full_absorption": 90,
+    "num_probe_true_positives": 715,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "t",
+    "mean_absorption_fraction": 0.19976033165540438,
+    "full_absorption_rate": 0.15466666666666667,
+    "num_full_absorption": 58,
+    "num_probe_true_positives": 375,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "u",
+    "mean_absorption_fraction": 0.3593708999683702,
+    "full_absorption_rate": 0.27232142857142855,
+    "num_full_absorption": 61,
+    "num_probe_true_positives": 224,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "v",
+    "mean_absorption_fraction": 0.08223783166161588,
+    "full_absorption_rate": 0.04666666666666667,
+    "num_full_absorption": 7,
+    "num_probe_true_positives": 150,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "w",
+    "mean_absorption_fraction": 0.5121902245802352,
+    "full_absorption_rate": 0.41208791208791207,
+    "num_full_absorption": 75,
+    "num_probe_true_positives": 182,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "x",
+    "mean_absorption_fraction": 0.33522669829688906,
+    "full_absorption_rate": 0.05263157894736842,
+    "num_full_absorption": 1,
+    "num_probe_true_positives": 19,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "y",
+    "mean_absorption_fraction": 0.6450023710410162,
+    "full_absorption_rate": 0.30952380952380953,
+    "num_full_absorption": 13,
+    "num_probe_true_positives": 42,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "z",
+    "mean_absorption_fraction": 0.06507248150304415,
+    "full_absorption_rate": 0.0,
+    "num_full_absorption": 0,
+    "num_probe_true_positives": 21,
+    "num_split_features": 1
+   }
+  ]
+ },
+ "16384/MatryoshkaBatchTopK": {
+  "metrics": {
+   "mean_absorption_fraction_score": 0.17511987143164273,
+   "mean_full_absorption_score": 0.09545969883142974,
+   "mean_num_split_features": 1.0,
+   "std_dev_absorption_fraction_score": 0.13717676896029424,
+   "std_dev_full_absorption_score": 0.0953579693299432,
+   "std_dev_num_split_features": 0.0
+  },
+  "config": {
+   "model_name": "pythia-160m-deduped",
+   "random_seed": 42,
+   "f1_jump_threshold": 0.03,
+   "max_k_value": 10,
+   "prompt_template": "{word} has the first letter:",
+   "prompt_token_pos": -6,
+   "llm_batch_size": 256,
+   "llm_dtype": "float32",
+   "k_sparse_probe_l1_decay": 0.01,
+   "k_sparse_probe_batch_size": 4096,
+   "k_sparse_probe_num_epochs": 50
+  },
+  "n_details": 26,
+  "details": [
+   {
+    "first_letter": "a",
+    "mean_absorption_fraction": 0.0573189977368511,
+    "full_absorption_rate": 0.02266666666666667,
+    "num_full_absorption": 17,
+    "num_probe_true_positives": 750,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "b",
+    "mean_absorption_fraction": 0.12581284714402108,
+    "full_absorption_rate": 0.06609195402298851,
+    "num_full_absorption": 23,
+    "num_probe_true_positives": 348,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "c",
+    "mean_absorption_fraction": 0.11628877606603326,
+    "full_absorption_rate": 0.04648074369189907,
+    "num_full_absorption": 35,
+    "num_probe_true_positives": 753,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "d",
+    "mean_absorption_fraction": 0.04878047812825631,
+    "full_absorption_rate": 0.02702702702702703,
+    "num_full_absorption": 11,
+    "num_probe_true_positives": 407,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "e",
+    "mean_absorption_fraction": 0.42710009770061597,
+    "full_absorption_rate": 0.36941176470588233,
+    "num_full_absorption": 157,
+    "num_probe_true_positives": 425,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "f",
+    "mean_absorption_fraction": 0.1870422396482594,
+    "full_absorption_rate": 0.07278481012658228,
+    "num_full_absorption": 23,
+    "num_probe_true_positives": 316,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "g",
+    "mean_absorption_fraction": 0.05531122643794081,
+    "full_absorption_rate": 0.03153153153153153,
+    "num_full_absorption": 7,
+    "num_probe_true_positives": 222,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "h",
+    "mean_absorption_fraction": 0.16231975946973257,
+    "full_absorption_rate": 0.06808510638297872,
+    "num_full_absorption": 16,
+    "num_probe_true_positives": 235,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "i",
+    "mean_absorption_fraction": 0.1619363062476098,
+    "full_absorption_rate": 0.11466165413533834,
+    "num_full_absorption": 61,
+    "num_probe_true_positives": 532,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "j",
+    "mean_absorption_fraction": 0.28130295211738476,
+    "full_absorption_rate": 0.11538461538461539,
+    "num_full_absorption": 9,
+    "num_probe_true_positives": 78,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "k",
+    "mean_absorption_fraction": 0.15542037394827987,
+    "full_absorption_rate": 0.047619047619047616,
+    "num_full_absorption": 4,
+    "num_probe_true_positives": 84,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "l",
+    "mean_absorption_fraction": 0.09847064756557734,
+    "full_absorption_rate": 0.025089605734767026,
+    "num_full_absorption": 7,
+    "num_probe_true_positives": 279,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "m",
+    "mean_absorption_fraction": 0.024876695614477536,
+    "full_absorption_rate": 0.01038961038961039,
+    "num_full_absorption": 4,
+    "num_probe_true_positives": 385,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "n",
+    "mean_absorption_fraction": 0.1666923034143914,
+    "full_absorption_rate": 0.09036144578313253,
+    "num_full_absorption": 15,
+    "num_probe_true_positives": 166,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "o",
+    "mean_absorption_fraction": 0.5232695479221325,
+    "full_absorption_rate": 0.3226744186046512,
+    "num_full_absorption": 111,
+    "num_probe_true_positives": 344,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "p",
+    "mean_absorption_fraction": 0.46268809450536424,
+    "full_absorption_rate": 0.23509369676320271,
+    "num_full_absorption": 138,
+    "num_probe_true_positives": 587,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "q",
+    "mean_absorption_fraction": 0.04026202097964932,
+    "full_absorption_rate": 0.041666666666666664,
+    "num_full_absorption": 2,
+    "num_probe_true_positives": 48,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "r",
+    "mean_absorption_fraction": 0.1994363653524612,
+    "full_absorption_rate": 0.12842105263157894,
+    "num_full_absorption": 61,
+    "num_probe_true_positives": 475,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "s",
+    "mean_absorption_fraction": 0.05246088354759598,
+    "full_absorption_rate": 0.047182175622542594,
+    "num_full_absorption": 36,
+    "num_probe_true_positives": 763,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "t",
+    "mean_absorption_fraction": 0.250499567391562,
+    "full_absorption_rate": 0.14360313315926893,
+    "num_full_absorption": 55,
+    "num_probe_true_positives": 383,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "u",
+    "mean_absorption_fraction": 0.2832985741343075,
+    "full_absorption_rate": 0.16972477064220184,
+    "num_full_absorption": 37,
+    "num_probe_true_positives": 218,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "v",
+    "mean_absorption_fraction": 0.03374176635320414,
+    "full_absorption_rate": 0.007633587786259542,
+    "num_full_absorption": 1,
+    "num_probe_true_positives": 131,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "w",
+    "mean_absorption_fraction": 0.3085780108236645,
+    "full_absorption_rate": 0.18032786885245902,
+    "num_full_absorption": 33,
+    "num_probe_true_positives": 183,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "x",
+    "mean_absorption_fraction": 0.08342511357866177,
+    "full_absorption_rate": 0.0,
+    "num_full_absorption": 0,
+    "num_probe_true_positives": 18,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "y",
+    "mean_absorption_fraction": 0.19240489792216456,
+    "full_absorption_rate": 0.09803921568627451,
+    "num_full_absorption": 5,
+    "num_probe_true_positives": 51,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "z",
+    "mean_absorption_fraction": 0.05437811347251188,
+    "full_absorption_rate": 0.0,
+    "num_full_absorption": 0,
+    "num_probe_true_positives": 29,
+    "num_split_features": 1
+   }
+  ]
+ },
+ "16384/Standard": {
+  "metrics": {
+   "mean_absorption_fraction_score": 0.4708669150079413,
+   "mean_full_absorption_score": 0.23452279468427228,
+   "mean_num_split_features": 1.0769230769230769
+  },
+  "config": {
+   "model_name": "pythia-160m-deduped",
+   "random_seed": 42,
+   "f1_jump_threshold": 0.03,
+   "max_k_value": 10,
+   "prompt_template": "{word} has the first letter:",
+   "prompt_token_pos": -6,
+   "llm_batch_size": 256,
+   "llm_dtype": "float32",
+   "k_sparse_probe_l1_decay": 0.01,
+   "k_sparse_probe_batch_size": 4096,
+   "k_sparse_probe_num_epochs": 50
+  },
+  "n_details": 26,
+  "details": [
+   {
+    "first_letter": "a",
+    "mean_absorption_fraction": 0.43430153111548697,
+    "full_absorption_rate": 0.17819148936170212,
+    "num_full_absorption": 134,
+    "num_probe_true_positives": 752,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "b",
+    "mean_absorption_fraction": 0.493070722221299,
+    "full_absorption_rate": 0.2342857142857143,
+    "num_full_absorption": 82,
+    "num_probe_true_positives": 350,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "c",
+    "mean_absorption_fraction": 0.6957561652678177,
+    "full_absorption_rate": 0.3395225464190981,
+    "num_full_absorption": 256,
+    "num_probe_true_positives": 754,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "d",
+    "mean_absorption_fraction": 0.5335036331909891,
+    "full_absorption_rate": 0.20789473684210527,
+    "num_full_absorption": 79,
+    "num_probe_true_positives": 380,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "e",
+    "mean_absorption_fraction": 0.5503694208746717,
+    "full_absorption_rate": 0.3134020618556701,
+    "num_full_absorption": 152,
+    "num_probe_true_positives": 485,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "f",
+    "mean_absorption_fraction": 0.42117171956033744,
+    "full_absorption_rate": 0.2347266881028939,
+    "num_full_absorption": 73,
+    "num_probe_true_positives": 311,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "g",
+    "mean_absorption_fraction": 0.34239276715182787,
+    "full_absorption_rate": 0.14871794871794872,
+    "num_full_absorption": 29,
+    "num_probe_true_positives": 195,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "h",
+    "mean_absorption_fraction": 0.4419576469068353,
+    "full_absorption_rate": 0.17898832684824903,
+    "num_full_absorption": 46,
+    "num_probe_true_positives": 257,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "i",
+    "mean_absorption_fraction": 0.5126879734013712,
+    "full_absorption_rate": 0.1962962962962963,
+    "num_full_absorption": 106,
+    "num_probe_true_positives": 540,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "j",
+    "mean_absorption_fraction": 0.25427196380831757,
+    "full_absorption_rate": 0.11688311688311688,
+    "num_full_absorption": 9,
+    "num_probe_true_positives": 77,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "k",
+    "mean_absorption_fraction": 0.24973515377381497,
+    "full_absorption_rate": 0.1566265060240964,
+    "num_full_absorption": 13,
+    "num_probe_true_positives": 83,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "l",
+    "mean_absorption_fraction": 0.42928764416474613,
+    "full_absorption_rate": 0.2572463768115942,
+    "num_full_absorption": 71,
+    "num_probe_true_positives": 276,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "m",
+    "mean_absorption_fraction": 0.7392403567578787,
+    "full_absorption_rate": 0.3614457831325301,
+    "num_full_absorption": 150,
+    "num_probe_true_positives": 415,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "n",
+    "mean_absorption_fraction": 0.40541681923359313,
+    "full_absorption_rate": 0.17682926829268292,
+    "num_full_absorption": 29,
+    "num_probe_true_positives": 164,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "o",
+    "mean_absorption_fraction": 0.29077339195982727,
+    "full_absorption_rate": 0.1401098901098901,
+    "num_full_absorption": 51,
+    "num_probe_true_positives": 364,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "p",
+    "mean_absorption_fraction": 0.6182186412612948,
+    "full_absorption_rate": 0.38095238095238093,
+    "num_full_absorption": 224,
+    "num_probe_true_positives": 588,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "q",
+    "mean_absorption_fraction": 0.5103494939181685,
+    "full_absorption_rate": 0.18181818181818182,
+    "num_full_absorption": 8,
+    "num_probe_true_positives": 44,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "r",
+    "mean_absorption_fraction": 0.5921948562137166,
+    "full_absorption_rate": 0.34545454545454546,
+    "num_full_absorption": 152,
+    "num_probe_true_positives": 440,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "s",
+    "mean_absorption_fraction": 0.6351876690106996,
+    "full_absorption_rate": 0.36363636363636365,
+    "num_full_absorption": 260,
+    "num_probe_true_positives": 715,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "t",
+    "mean_absorption_fraction": 0.4874011193797283,
+    "full_absorption_rate": 0.296,
+    "num_full_absorption": 111,
+    "num_probe_true_positives": 375,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "u",
+    "mean_absorption_fraction": 0.29719231515474875,
+    "full_absorption_rate": 0.20982142857142858,
+    "num_full_absorption": 47,
+    "num_probe_true_positives": 224,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "v",
+    "mean_absorption_fraction": 0.29022615228248966,
+    "full_absorption_rate": 0.12,
+    "num_full_absorption": 18,
+    "num_probe_true_positives": 150,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "w",
+    "mean_absorption_fraction": 0.5537869908091768,
+    "full_absorption_rate": 0.32967032967032966,
+    "num_full_absorption": 60,
+    "num_probe_true_positives": 182,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "x",
+    "mean_absorption_fraction": 0.4816183278885038,
+    "full_absorption_rate": 0.10526315789473684,
+    "num_full_absorption": 2,
+    "num_probe_true_positives": 19,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "y",
+    "mean_absorption_fraction": 0.7697563028635201,
+    "full_absorption_rate": 0.5238095238095238,
+    "num_full_absorption": 22,
+    "num_probe_true_positives": 42,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "z",
+    "mean_absorption_fraction": 0.21267101203561303,
+    "full_absorption_rate": 0.0,
+    "num_full_absorption": 0,
+    "num_probe_true_positives": 21,
+    "num_split_features": 1
+   }
+  ]
+ },
+ "16384/GatedSAE": {
+  "metrics": {
+   "mean_absorption_fraction_score": 0.6418948449995686,
+   "mean_full_absorption_score": 0.41706318100014084,
+   "mean_num_split_features": 1.3076923076923077
+  },
+  "config": {
+   "model_name": "pythia-160m-deduped",
+   "random_seed": 42,
+   "f1_jump_threshold": 0.03,
+   "max_k_value": 10,
+   "prompt_template": "{word} has the first letter:",
+   "prompt_token_pos": -6,
+   "llm_batch_size": 256,
+   "llm_dtype": "float32",
+   "k_sparse_probe_l1_decay": 0.01,
+   "k_sparse_probe_batch_size": 4096,
+   "k_sparse_probe_num_epochs": 50
+  },
+  "n_details": 26,
+  "details": [
+   {
+    "first_letter": "a",
+    "mean_absorption_fraction": 0.6463161964951694,
+    "full_absorption_rate": 0.4175531914893617,
+    "num_full_absorption": 314,
+    "num_probe_true_positives": 752,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "b",
+    "mean_absorption_fraction": 0.6919199923317888,
+    "full_absorption_rate": 0.49142857142857144,
+    "num_full_absorption": 172,
+    "num_probe_true_positives": 350,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "c",
+    "mean_absorption_fraction": 0.8745461884903092,
+    "full_absorption_rate": 0.629973474801061,
+    "num_full_absorption": 475,
+    "num_probe_true_positives": 754,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "d",
+    "mean_absorption_fraction": 0.741108512866972,
+    "full_absorption_rate": 0.5263157894736842,
+    "num_full_absorption": 200,
+    "num_probe_true_positives": 380,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "e",
+    "mean_absorption_fraction": 0.7995433688104101,
+    "full_absorption_rate": 0.5938144329896907,
+    "num_full_absorption": 288,
+    "num_probe_true_positives": 485,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "f",
+    "mean_absorption_fraction": 0.52496997409356,
+    "full_absorption_rate": 0.3858520900321543,
+    "num_full_absorption": 120,
+    "num_probe_true_positives": 311,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "g",
+    "mean_absorption_fraction": 0.27978548914670553,
+    "full_absorption_rate": 0.14358974358974358,
+    "num_full_absorption": 28,
+    "num_probe_true_positives": 195,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "h",
+    "mean_absorption_fraction": 0.5963087680917214,
+    "full_absorption_rate": 0.40077821011673154,
+    "num_full_absorption": 103,
+    "num_probe_true_positives": 257,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "i",
+    "mean_absorption_fraction": 0.8247651942680551,
+    "full_absorption_rate": 0.46111111111111114,
+    "num_full_absorption": 249,
+    "num_probe_true_positives": 540,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "j",
+    "mean_absorption_fraction": 0.5038485944809271,
+    "full_absorption_rate": 0.2857142857142857,
+    "num_full_absorption": 22,
+    "num_probe_true_positives": 77,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "k",
+    "mean_absorption_fraction": 0.4933525595591271,
+    "full_absorption_rate": 0.1927710843373494,
+    "num_full_absorption": 16,
+    "num_probe_true_positives": 83,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "l",
+    "mean_absorption_fraction": 0.5968910872321758,
+    "full_absorption_rate": 0.4384057971014493,
+    "num_full_absorption": 121,
+    "num_probe_true_positives": 276,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "m",
+    "mean_absorption_fraction": 0.7321812865913615,
+    "full_absorption_rate": 0.4891566265060241,
+    "num_full_absorption": 203,
+    "num_probe_true_positives": 415,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "n",
+    "mean_absorption_fraction": 0.7475714523009839,
+    "full_absorption_rate": 0.5182926829268293,
+    "num_full_absorption": 85,
+    "num_probe_true_positives": 164,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "o",
+    "mean_absorption_fraction": 0.6719202800477728,
+    "full_absorption_rate": 0.35714285714285715,
+    "num_full_absorption": 130,
+    "num_probe_true_positives": 364,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "p",
+    "mean_absorption_fraction": 0.9142097551492516,
+    "full_absorption_rate": 0.7023809523809523,
+    "num_full_absorption": 413,
+    "num_probe_true_positives": 588,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "q",
+    "mean_absorption_fraction": 0.7625863639304238,
+    "full_absorption_rate": 0.6136363636363636,
+    "num_full_absorption": 27,
+    "num_probe_true_positives": 44,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "r",
+    "mean_absorption_fraction": 0.7635863048888488,
+    "full_absorption_rate": 0.4863636363636364,
+    "num_full_absorption": 214,
+    "num_probe_true_positives": 440,
+    "num_split_features": 3
+   },
+   {
+    "first_letter": "s",
+    "mean_absorption_fraction": 0.7858910411924953,
+    "full_absorption_rate": 0.6363636363636364,
+    "num_full_absorption": 455,
+    "num_probe_true_positives": 715,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "t",
+    "mean_absorption_fraction": 0.6447544819386235,
+    "full_absorption_rate": 0.49866666666666665,
+    "num_full_absorption": 187,
+    "num_probe_true_positives": 375,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "u",
+    "mean_absorption_fraction": 0.6563939953737469,
+    "full_absorption_rate": 0.38392857142857145,
+    "num_full_absorption": 86,
+    "num_probe_true_positives": 224,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "v",
+    "mean_absorption_fraction": 0.18445304005383042,
+    "full_absorption_rate": 0.09333333333333334,
+    "num_full_absorption": 14,
+    "num_probe_true_positives": 150,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "w",
+    "mean_absorption_fraction": 0.7897868771965301,
+    "full_absorption_rate": 0.6208791208791209,
+    "num_full_absorption": 113,
+    "num_probe_true_positives": 182,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "x",
+    "mean_absorption_fraction": 0.4347812432794319,
+    "full_absorption_rate": 0.0,
+    "num_full_absorption": 0,
+    "num_probe_true_positives": 19,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "y",
+    "mean_absorption_fraction": 0.7720474329535973,
+    "full_absorption_rate": 0.42857142857142855,
+    "num_full_absorption": 18,
+    "num_probe_true_positives": 42,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "z",
+    "mean_absorption_fraction": 0.2557464892249656,
+    "full_absorption_rate": 0.047619047619047616,
+    "num_full_absorption": 1,
+    "num_probe_true_positives": 21,
+    "num_split_features": 1
+   }
+  ]
+ },
+ "65536/BatchTopK": {
+  "metrics": {
+   "mean_absorption_fraction_score": 0.6421940303864953,
+   "mean_full_absorption_score": 0.4511016229945902,
+   "mean_num_split_features": 1.1153846153846154
+  },
+  "config": {
+   "model_name": "pythia-160m-deduped",
+   "random_seed": 42,
+   "f1_jump_threshold": 0.03,
+   "max_k_value": 10,
+   "prompt_template": "{word} has the first letter:",
+   "prompt_token_pos": -6,
+   "llm_batch_size": 256,
+   "llm_dtype": "float32",
+   "k_sparse_probe_l1_decay": 0.01,
+   "k_sparse_probe_batch_size": 4096,
+   "k_sparse_probe_num_epochs": 50
+  },
+  "n_details": 26,
+  "details": [
+   {
+    "first_letter": "a",
+    "mean_absorption_fraction": 0.6815496966835769,
+    "full_absorption_rate": 0.4459279038718291,
+    "num_full_absorption": 334,
+    "num_probe_true_positives": 749,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "b",
+    "mean_absorption_fraction": 0.48044854709494705,
+    "full_absorption_rate": 0.2840909090909091,
+    "num_full_absorption": 100,
+    "num_probe_true_positives": 352,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "c",
+    "mean_absorption_fraction": 0.9118799200425229,
+    "full_absorption_rate": 0.707250341997264,
+    "num_full_absorption": 517,
+    "num_probe_true_positives": 731,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "d",
+    "mean_absorption_fraction": 0.49063434510059406,
+    "full_absorption_rate": 0.27923627684964203,
+    "num_full_absorption": 117,
+    "num_probe_true_positives": 419,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "e",
+    "mean_absorption_fraction": 0.6408139028165094,
+    "full_absorption_rate": 0.4593967517401392,
+    "num_full_absorption": 198,
+    "num_probe_true_positives": 431,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "f",
+    "mean_absorption_fraction": 0.5621478603134135,
+    "full_absorption_rate": 0.38688524590163936,
+    "num_full_absorption": 118,
+    "num_probe_true_positives": 305,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "g",
+    "mean_absorption_fraction": 0.32818550538483343,
+    "full_absorption_rate": 0.1652542372881356,
+    "num_full_absorption": 39,
+    "num_probe_true_positives": 236,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "h",
+    "mean_absorption_fraction": 0.8280492232703,
+    "full_absorption_rate": 0.6292134831460674,
+    "num_full_absorption": 168,
+    "num_probe_true_positives": 267,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "i",
+    "mean_absorption_fraction": 0.6358650275343756,
+    "full_absorption_rate": 0.5490909090909091,
+    "num_full_absorption": 302,
+    "num_probe_true_positives": 550,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "j",
+    "mean_absorption_fraction": 0.7567254067942301,
+    "full_absorption_rate": 0.5612244897959183,
+    "num_full_absorption": 55,
+    "num_probe_true_positives": 98,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "k",
+    "mean_absorption_fraction": 0.5261850035914092,
+    "full_absorption_rate": 0.23809523809523808,
+    "num_full_absorption": 20,
+    "num_probe_true_positives": 84,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "l",
+    "mean_absorption_fraction": 0.5634827058464524,
+    "full_absorption_rate": 0.396078431372549,
+    "num_full_absorption": 101,
+    "num_probe_true_positives": 255,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "m",
+    "mean_absorption_fraction": 0.4372086878159912,
+    "full_absorption_rate": 0.21105527638190955,
+    "num_full_absorption": 84,
+    "num_probe_true_positives": 398,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "n",
+    "mean_absorption_fraction": 0.9379283669079885,
+    "full_absorption_rate": 0.8383838383838383,
+    "num_full_absorption": 166,
+    "num_probe_true_positives": 198,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "o",
+    "mean_absorption_fraction": 0.8129370477955843,
+    "full_absorption_rate": 0.4753623188405797,
+    "num_full_absorption": 164,
+    "num_probe_true_positives": 345,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "p",
+    "mean_absorption_fraction": 0.9534033368861263,
+    "full_absorption_rate": 0.803030303030303,
+    "num_full_absorption": 477,
+    "num_probe_true_positives": 594,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "q",
+    "mean_absorption_fraction": 0.8606695518793107,
+    "full_absorption_rate": 0.7837837837837838,
+    "num_full_absorption": 29,
+    "num_probe_true_positives": 37,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "r",
+    "mean_absorption_fraction": 0.8883424976839935,
+    "full_absorption_rate": 0.49469214437367304,
+    "num_full_absorption": 233,
+    "num_probe_true_positives": 471,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "s",
+    "mean_absorption_fraction": 0.5691991956557557,
+    "full_absorption_rate": 0.40633608815426997,
+    "num_full_absorption": 295,
+    "num_probe_true_positives": 726,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "t",
+    "mean_absorption_fraction": 0.5742725618937868,
+    "full_absorption_rate": 0.3838120104438642,
+    "num_full_absorption": 147,
+    "num_probe_true_positives": 383,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "u",
+    "mean_absorption_fraction": 0.5660288616284501,
+    "full_absorption_rate": 0.4574468085106383,
+    "num_full_absorption": 86,
+    "num_probe_true_positives": 188,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "v",
+    "mean_absorption_fraction": 0.29966728863058867,
+    "full_absorption_rate": 0.15126050420168066,
+    "num_full_absorption": 18,
+    "num_probe_true_positives": 119,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "w",
+    "mean_absorption_fraction": 0.8402827439270144,
+    "full_absorption_rate": 0.7175141242937854,
+    "num_full_absorption": 127,
+    "num_probe_true_positives": 177,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "x",
+    "mean_absorption_fraction": 0.5111437843064947,
+    "full_absorption_rate": 0.14285714285714285,
+    "num_full_absorption": 3,
+    "num_probe_true_positives": 21,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "y",
+    "mean_absorption_fraction": 0.780299878337482,
+    "full_absorption_rate": 0.6363636363636364,
+    "num_full_absorption": 28,
+    "num_probe_true_positives": 44,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "z",
+    "mean_absorption_fraction": 0.25969384222714414,
+    "full_absorption_rate": 0.125,
+    "num_full_absorption": 3,
+    "num_probe_true_positives": 24,
+    "num_split_features": 1
+   }
+  ]
+ },
+ "65536/TopK": {
+  "metrics": {
+   "mean_absorption_fraction_score": 0.7327510070837505,
+   "mean_full_absorption_score": 0.5547123292937846,
+   "mean_num_split_features": 1.2692307692307692
+  },
+  "config": {
+   "model_name": "pythia-160m-deduped",
+   "random_seed": 42,
+   "f1_jump_threshold": 0.03,
+   "max_k_value": 10,
+   "prompt_template": "{word} has the first letter:",
+   "prompt_token_pos": -6,
+   "llm_batch_size": 256,
+   "llm_dtype": "float32",
+   "k_sparse_probe_l1_decay": 0.01,
+   "k_sparse_probe_batch_size": 4096,
+   "k_sparse_probe_num_epochs": 50
+  },
+  "n_details": 26,
+  "details": [
+   {
+    "first_letter": "a",
+    "mean_absorption_fraction": 0.8289271753373086,
+    "full_absorption_rate": 0.6955941255006676,
+    "num_full_absorption": 521,
+    "num_probe_true_positives": 749,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "b",
+    "mean_absorption_fraction": 0.6960914073745171,
+    "full_absorption_rate": 0.4772727272727273,
+    "num_full_absorption": 168,
+    "num_probe_true_positives": 352,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "c",
+    "mean_absorption_fraction": 0.9397426653773902,
+    "full_absorption_rate": 0.801641586867305,
+    "num_full_absorption": 586,
+    "num_probe_true_positives": 731,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "d",
+    "mean_absorption_fraction": 0.9141305585378331,
+    "full_absorption_rate": 0.7517899761336515,
+    "num_full_absorption": 315,
+    "num_probe_true_positives": 419,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "e",
+    "mean_absorption_fraction": 0.6538183661623148,
+    "full_absorption_rate": 0.4617169373549884,
+    "num_full_absorption": 199,
+    "num_probe_true_positives": 431,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "f",
+    "mean_absorption_fraction": 0.6311295846418589,
+    "full_absorption_rate": 0.4557377049180328,
+    "num_full_absorption": 139,
+    "num_probe_true_positives": 305,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "g",
+    "mean_absorption_fraction": 0.4834093114875621,
+    "full_absorption_rate": 0.3093220338983051,
+    "num_full_absorption": 73,
+    "num_probe_true_positives": 236,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "h",
+    "mean_absorption_fraction": 0.9265698691010913,
+    "full_absorption_rate": 0.7827715355805244,
+    "num_full_absorption": 209,
+    "num_probe_true_positives": 267,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "i",
+    "mean_absorption_fraction": 0.7134734331454106,
+    "full_absorption_rate": 0.6218181818181818,
+    "num_full_absorption": 342,
+    "num_probe_true_positives": 550,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "j",
+    "mean_absorption_fraction": 0.5726345772410029,
+    "full_absorption_rate": 0.3163265306122449,
+    "num_full_absorption": 31,
+    "num_probe_true_positives": 98,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "k",
+    "mean_absorption_fraction": 0.642796791170439,
+    "full_absorption_rate": 0.3333333333333333,
+    "num_full_absorption": 28,
+    "num_probe_true_positives": 84,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "l",
+    "mean_absorption_fraction": 0.7960709318662027,
+    "full_absorption_rate": 0.6705882352941176,
+    "num_full_absorption": 171,
+    "num_probe_true_positives": 255,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "m",
+    "mean_absorption_fraction": 0.642424575956948,
+    "full_absorption_rate": 0.40703517587939697,
+    "num_full_absorption": 162,
+    "num_probe_true_positives": 398,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "n",
+    "mean_absorption_fraction": 0.9050351089219509,
+    "full_absorption_rate": 0.8484848484848485,
+    "num_full_absorption": 168,
+    "num_probe_true_positives": 198,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "o",
+    "mean_absorption_fraction": 0.8380045524924252,
+    "full_absorption_rate": 0.5594202898550724,
+    "num_full_absorption": 193,
+    "num_probe_true_positives": 345,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "p",
+    "mean_absorption_fraction": 0.9423930151970895,
+    "full_absorption_rate": 0.7946127946127947,
+    "num_full_absorption": 472,
+    "num_probe_true_positives": 594,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "q",
+    "mean_absorption_fraction": 0.8578421332787332,
+    "full_absorption_rate": 0.7837837837837838,
+    "num_full_absorption": 29,
+    "num_probe_true_positives": 37,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "r",
+    "mean_absorption_fraction": 0.8830292057944823,
+    "full_absorption_rate": 0.6326963906581741,
+    "num_full_absorption": 298,
+    "num_probe_true_positives": 471,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "s",
+    "mean_absorption_fraction": 0.7568430316237668,
+    "full_absorption_rate": 0.6184573002754821,
+    "num_full_absorption": 449,
+    "num_probe_true_positives": 726,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "t",
+    "mean_absorption_fraction": 0.9350736972281414,
+    "full_absorption_rate": 0.8668407310704961,
+    "num_full_absorption": 332,
+    "num_probe_true_positives": 383,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "u",
+    "mean_absorption_fraction": 0.6595744680851063,
+    "full_absorption_rate": 0.44148936170212766,
+    "num_full_absorption": 83,
+    "num_probe_true_positives": 188,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "v",
+    "mean_absorption_fraction": 0.5090214720394285,
+    "full_absorption_rate": 0.36134453781512604,
+    "num_full_absorption": 43,
+    "num_probe_true_positives": 119,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "w",
+    "mean_absorption_fraction": 0.9098441496379144,
+    "full_absorption_rate": 0.8135593220338984,
+    "num_full_absorption": 144,
+    "num_probe_true_positives": 177,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "x",
+    "mean_absorption_fraction": 0.6406235545635587,
+    "full_absorption_rate": 0.23809523809523808,
+    "num_full_absorption": 5,
+    "num_probe_true_positives": 21,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "y",
+    "mean_absorption_fraction": 0.5142480064404661,
+    "full_absorption_rate": 0.29545454545454547,
+    "num_full_absorption": 13,
+    "num_probe_true_positives": 44,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "z",
+    "mean_absorption_fraction": 0.25877454147457074,
+    "full_absorption_rate": 0.08333333333333333,
+    "num_full_absorption": 2,
+    "num_probe_true_positives": 24,
+    "num_split_features": 1
+   }
+  ]
+ },
+ "65536/JumpRelu": {
+  "metrics": {
+   "mean_absorption_fraction_score": 0.4962882389138867,
+   "mean_full_absorption_score": 0.31365766078073926,
+   "mean_num_split_features": 1.3846153846153846
+  },
+  "config": {
+   "model_name": "pythia-160m-deduped",
+   "random_seed": 42,
+   "f1_jump_threshold": 0.03,
+   "max_k_value": 10,
+   "prompt_template": "{word} has the first letter:",
+   "prompt_token_pos": -6,
+   "llm_batch_size": 256,
+   "llm_dtype": "float32",
+   "k_sparse_probe_l1_decay": 0.01,
+   "k_sparse_probe_batch_size": 4096,
+   "k_sparse_probe_num_epochs": 50
+  },
+  "n_details": 26,
+  "details": [
+   {
+    "first_letter": "a",
+    "mean_absorption_fraction": 0.4680774223471876,
+    "full_absorption_rate": 0.2363150867823765,
+    "num_full_absorption": 177,
+    "num_probe_true_positives": 749,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "b",
+    "mean_absorption_fraction": 0.2763163546774436,
+    "full_absorption_rate": 0.1590909090909091,
+    "num_full_absorption": 56,
+    "num_probe_true_positives": 352,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "c",
+    "mean_absorption_fraction": 0.7106878997721711,
+    "full_absorption_rate": 0.4993160054719562,
+    "num_full_absorption": 365,
+    "num_probe_true_positives": 731,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "d",
+    "mean_absorption_fraction": 0.30025803414046165,
+    "full_absorption_rate": 0.16706443914081145,
+    "num_full_absorption": 70,
+    "num_probe_true_positives": 419,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "e",
+    "mean_absorption_fraction": 0.6360913012768549,
+    "full_absorption_rate": 0.4547563805104408,
+    "num_full_absorption": 196,
+    "num_probe_true_positives": 431,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "f",
+    "mean_absorption_fraction": 0.38093418017151653,
+    "full_absorption_rate": 0.25245901639344265,
+    "num_full_absorption": 77,
+    "num_probe_true_positives": 305,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "g",
+    "mean_absorption_fraction": 0.20084709251230773,
+    "full_absorption_rate": 0.1016949152542373,
+    "num_full_absorption": 24,
+    "num_probe_true_positives": 236,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "h",
+    "mean_absorption_fraction": 0.3757771180086315,
+    "full_absorption_rate": 0.26217228464419473,
+    "num_full_absorption": 70,
+    "num_probe_true_positives": 267,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "i",
+    "mean_absorption_fraction": 0.4824342169219666,
+    "full_absorption_rate": 0.23272727272727273,
+    "num_full_absorption": 128,
+    "num_probe_true_positives": 550,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "j",
+    "mean_absorption_fraction": 0.3652485108000576,
+    "full_absorption_rate": 0.1836734693877551,
+    "num_full_absorption": 18,
+    "num_probe_true_positives": 98,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "k",
+    "mean_absorption_fraction": 0.30713487726716326,
+    "full_absorption_rate": 0.15476190476190477,
+    "num_full_absorption": 13,
+    "num_probe_true_positives": 84,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "l",
+    "mean_absorption_fraction": 0.43858192627968623,
+    "full_absorption_rate": 0.30980392156862746,
+    "num_full_absorption": 79,
+    "num_probe_true_positives": 255,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "m",
+    "mean_absorption_fraction": 0.2879052175181918,
+    "full_absorption_rate": 0.12562814070351758,
+    "num_full_absorption": 50,
+    "num_probe_true_positives": 398,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "n",
+    "mean_absorption_fraction": 0.7315195614355345,
+    "full_absorption_rate": 0.5,
+    "num_full_absorption": 99,
+    "num_probe_true_positives": 198,
+    "num_split_features": 3
+   },
+   {
+    "first_letter": "o",
+    "mean_absorption_fraction": 0.8395680305601431,
+    "full_absorption_rate": 0.4579710144927536,
+    "num_full_absorption": 158,
+    "num_probe_true_positives": 345,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "p",
+    "mean_absorption_fraction": 0.895994492063425,
+    "full_absorption_rate": 0.6986531986531986,
+    "num_full_absorption": 415,
+    "num_probe_true_positives": 594,
+    "num_split_features": 4
+   },
+   {
+    "first_letter": "q",
+    "mean_absorption_fraction": 0.8352182033940606,
+    "full_absorption_rate": 0.6756756756756757,
+    "num_full_absorption": 25,
+    "num_probe_true_positives": 37,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "r",
+    "mean_absorption_fraction": 0.7978581000654089,
+    "full_absorption_rate": 0.554140127388535,
+    "num_full_absorption": 261,
+    "num_probe_true_positives": 471,
+    "num_split_features": 3
+   },
+   {
+    "first_letter": "s",
+    "mean_absorption_fraction": 0.4022593186483651,
+    "full_absorption_rate": 0.2644628099173554,
+    "num_full_absorption": 192,
+    "num_probe_true_positives": 726,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "t",
+    "mean_absorption_fraction": 0.43660774372767097,
+    "full_absorption_rate": 0.2793733681462141,
+    "num_full_absorption": 107,
+    "num_probe_true_positives": 383,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "u",
+    "mean_absorption_fraction": 0.3464325810188133,
+    "full_absorption_rate": 0.2712765957446808,
+    "num_full_absorption": 51,
+    "num_probe_true_positives": 188,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "v",
+    "mean_absorption_fraction": 0.17587321568013092,
+    "full_absorption_rate": 0.1092436974789916,
+    "num_full_absorption": 13,
+    "num_probe_true_positives": 119,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "w",
+    "mean_absorption_fraction": 0.7106230841680148,
+    "full_absorption_rate": 0.519774011299435,
+    "num_full_absorption": 92,
+    "num_probe_true_positives": 177,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "x",
+    "mean_absorption_fraction": 0.5770504184916511,
+    "full_absorption_rate": 0.23809523809523808,
+    "num_full_absorption": 5,
+    "num_probe_true_positives": 21,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "y",
+    "mean_absorption_fraction": 0.7299697381899608,
+    "full_absorption_rate": 0.36363636363636365,
+    "num_full_absorption": 16,
+    "num_probe_true_positives": 44,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "z",
+    "mean_absorption_fraction": 0.19422557262423526,
+    "full_absorption_rate": 0.08333333333333333,
+    "num_full_absorption": 2,
+    "num_probe_true_positives": 24,
+    "num_split_features": 1
+   }
+  ]
+ },
+ "65536/MatryoshkaBatchTopK": {
+  "metrics": {
+   "mean_absorption_fraction_score": 0.12791970027083438,
+   "mean_full_absorption_score": 0.08673740695893313,
+   "mean_num_split_features": 1.0769230769230769,
+   "std_dev_absorption_fraction_score": 0.09754779363245739,
+   "std_dev_full_absorption_score": 0.0699937410595019,
+   "std_dev_num_split_features": 0.271746488194703
+  },
+  "config": {
+   "model_name": "pythia-160m-deduped",
+   "random_seed": 42,
+   "f1_jump_threshold": 0.03,
+   "max_k_value": 10,
+   "prompt_template": "{word} has the first letter:",
+   "prompt_token_pos": -6,
+   "llm_batch_size": 256,
+   "llm_dtype": "float32",
+   "k_sparse_probe_l1_decay": 0.01,
+   "k_sparse_probe_batch_size": 4096,
+   "k_sparse_probe_num_epochs": 50
+  },
+  "n_details": 26,
+  "details": [
+   {
+    "first_letter": "a",
+    "mean_absorption_fraction": 0.03840690593068349,
+    "full_absorption_rate": 0.06933333333333333,
+    "num_full_absorption": 52,
+    "num_probe_true_positives": 750,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "b",
+    "mean_absorption_fraction": 0.03947546393632143,
+    "full_absorption_rate": 0.04487179487179487,
+    "num_full_absorption": 14,
+    "num_probe_true_positives": 312,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "c",
+    "mean_absorption_fraction": 0.0823958812785955,
+    "full_absorption_rate": 0.04120879120879121,
+    "num_full_absorption": 30,
+    "num_probe_true_positives": 728,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "d",
+    "mean_absorption_fraction": 0.07468020042572834,
+    "full_absorption_rate": 0.050808314087759814,
+    "num_full_absorption": 22,
+    "num_probe_true_positives": 433,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "e",
+    "mean_absorption_fraction": 0.05694399399260612,
+    "full_absorption_rate": 0.08974358974358974,
+    "num_full_absorption": 42,
+    "num_probe_true_positives": 468,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "f",
+    "mean_absorption_fraction": 0.0940187155225705,
+    "full_absorption_rate": 0.10596026490066225,
+    "num_full_absorption": 32,
+    "num_probe_true_positives": 302,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "g",
+    "mean_absorption_fraction": 0.05081827172821371,
+    "full_absorption_rate": 0.04072398190045249,
+    "num_full_absorption": 9,
+    "num_probe_true_positives": 221,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "h",
+    "mean_absorption_fraction": 0.1850886913327764,
+    "full_absorption_rate": 0.08088235294117647,
+    "num_full_absorption": 22,
+    "num_probe_true_positives": 272,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "i",
+    "mean_absorption_fraction": 0.026929724061125735,
+    "full_absorption_rate": 0.05913978494623656,
+    "num_full_absorption": 33,
+    "num_probe_true_positives": 558,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "j",
+    "mean_absorption_fraction": 0.1518284178994818,
+    "full_absorption_rate": 0.10843373493975904,
+    "num_full_absorption": 9,
+    "num_probe_true_positives": 83,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "k",
+    "mean_absorption_fraction": 0.17262896568643513,
+    "full_absorption_rate": 0.05263157894736842,
+    "num_full_absorption": 4,
+    "num_probe_true_positives": 76,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "l",
+    "mean_absorption_fraction": 0.12819065959297726,
+    "full_absorption_rate": 0.015503875968992248,
+    "num_full_absorption": 4,
+    "num_probe_true_positives": 258,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "m",
+    "mean_absorption_fraction": 0.0359603314029228,
+    "full_absorption_rate": 0.02364066193853428,
+    "num_full_absorption": 10,
+    "num_probe_true_positives": 423,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "n",
+    "mean_absorption_fraction": 0.2821667138984312,
+    "full_absorption_rate": 0.1796116504854369,
+    "num_full_absorption": 37,
+    "num_probe_true_positives": 206,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "o",
+    "mean_absorption_fraction": 0.20167241568133856,
+    "full_absorption_rate": 0.23460410557184752,
+    "num_full_absorption": 80,
+    "num_probe_true_positives": 341,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "p",
+    "mean_absorption_fraction": 0.20099919979554096,
+    "full_absorption_rate": 0.1651376146788991,
+    "num_full_absorption": 90,
+    "num_probe_true_positives": 545,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "q",
+    "mean_absorption_fraction": 0.044295175117736806,
+    "full_absorption_rate": 0.05128205128205128,
+    "num_full_absorption": 2,
+    "num_probe_true_positives": 39,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "r",
+    "mean_absorption_fraction": 0.21781429216660775,
+    "full_absorption_rate": 0.19057377049180327,
+    "num_full_absorption": 93,
+    "num_probe_true_positives": 488,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "s",
+    "mean_absorption_fraction": 0.10547142804660044,
+    "full_absorption_rate": 0.07093184979137691,
+    "num_full_absorption": 51,
+    "num_probe_true_positives": 719,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "t",
+    "mean_absorption_fraction": 0.1457315738468628,
+    "full_absorption_rate": 0.08,
+    "num_full_absorption": 30,
+    "num_probe_true_positives": 375,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "u",
+    "mean_absorption_fraction": 0.3064533498364781,
+    "full_absorption_rate": 0.23923444976076555,
+    "num_full_absorption": 50,
+    "num_probe_true_positives": 209,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "v",
+    "mean_absorption_fraction": 0.05429311302460422,
+    "full_absorption_rate": 0.013793103448275862,
+    "num_full_absorption": 2,
+    "num_probe_true_positives": 145,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "w",
+    "mean_absorption_fraction": 0.3960737316953675,
+    "full_absorption_rate": 0.1858974358974359,
+    "num_full_absorption": 29,
+    "num_probe_true_positives": 156,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "x",
+    "mean_absorption_fraction": 0.07073798044109689,
+    "full_absorption_rate": 0.0,
+    "num_full_absorption": 0,
+    "num_probe_true_positives": 18,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "y",
+    "mean_absorption_fraction": 0.1628370107005907,
+    "full_absorption_rate": 0.061224489795918366,
+    "num_full_absorption": 3,
+    "num_probe_true_positives": 49,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "z",
+    "mean_absorption_fraction": 0.0,
+    "full_absorption_rate": 0.0,
+    "num_full_absorption": 0,
+    "num_probe_true_positives": 20,
+    "num_split_features": 2
+   }
+  ]
+ },
+ "65536/Standard": {
+  "metrics": {
+   "mean_absorption_fraction_score": 0.7859102572428989,
+   "mean_full_absorption_score": 0.5883310045757532,
+   "mean_num_split_features": 1.6153846153846154
+  },
+  "config": {
+   "model_name": "pythia-160m-deduped",
+   "random_seed": 42,
+   "f1_jump_threshold": 0.03,
+   "max_k_value": 10,
+   "prompt_template": "{word} has the first letter:",
+   "prompt_token_pos": -6,
+   "llm_batch_size": 256,
+   "llm_dtype": "float32",
+   "k_sparse_probe_l1_decay": 0.01,
+   "k_sparse_probe_batch_size": 4096,
+   "k_sparse_probe_num_epochs": 50
+  },
+  "n_details": 26,
+  "details": [
+   {
+    "first_letter": "a",
+    "mean_absorption_fraction": 0.7661654913895508,
+    "full_absorption_rate": 0.4753004005340454,
+    "num_full_absorption": 356,
+    "num_probe_true_positives": 749,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "b",
+    "mean_absorption_fraction": 0.8426035659933055,
+    "full_absorption_rate": 0.6477272727272727,
+    "num_full_absorption": 228,
+    "num_probe_true_positives": 352,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "c",
+    "mean_absorption_fraction": 0.9100703979920926,
+    "full_absorption_rate": 0.6415868673050615,
+    "num_full_absorption": 469,
+    "num_probe_true_positives": 731,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "d",
+    "mean_absorption_fraction": 0.8516589879675673,
+    "full_absorption_rate": 0.5608591885441527,
+    "num_full_absorption": 235,
+    "num_probe_true_positives": 419,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "e",
+    "mean_absorption_fraction": 0.7231426531712953,
+    "full_absorption_rate": 0.531322505800464,
+    "num_full_absorption": 229,
+    "num_probe_true_positives": 431,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "f",
+    "mean_absorption_fraction": 0.8069802081303916,
+    "full_absorption_rate": 0.6163934426229508,
+    "num_full_absorption": 188,
+    "num_probe_true_positives": 305,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "g",
+    "mean_absorption_fraction": 0.9014078202495256,
+    "full_absorption_rate": 0.7669491525423728,
+    "num_full_absorption": 181,
+    "num_probe_true_positives": 236,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "h",
+    "mean_absorption_fraction": 0.7571049973884976,
+    "full_absorption_rate": 0.5617977528089888,
+    "num_full_absorption": 150,
+    "num_probe_true_positives": 267,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "i",
+    "mean_absorption_fraction": 0.5928704400487554,
+    "full_absorption_rate": 0.4109090909090909,
+    "num_full_absorption": 226,
+    "num_probe_true_positives": 550,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "j",
+    "mean_absorption_fraction": 0.9387755102040817,
+    "full_absorption_rate": 0.6020408163265306,
+    "num_full_absorption": 59,
+    "num_probe_true_positives": 98,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "k",
+    "mean_absorption_fraction": 0.7662932959562542,
+    "full_absorption_rate": 0.5952380952380952,
+    "num_full_absorption": 50,
+    "num_probe_true_positives": 84,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "l",
+    "mean_absorption_fraction": 0.8096054587204613,
+    "full_absorption_rate": 0.5529411764705883,
+    "num_full_absorption": 141,
+    "num_probe_true_positives": 255,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "m",
+    "mean_absorption_fraction": 0.8937651993175808,
+    "full_absorption_rate": 0.6633165829145728,
+    "num_full_absorption": 264,
+    "num_probe_true_positives": 398,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "n",
+    "mean_absorption_fraction": 0.7830257148198244,
+    "full_absorption_rate": 0.6767676767676768,
+    "num_full_absorption": 134,
+    "num_probe_true_positives": 198,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "o",
+    "mean_absorption_fraction": 0.6113691050075764,
+    "full_absorption_rate": 0.34782608695652173,
+    "num_full_absorption": 120,
+    "num_probe_true_positives": 345,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "p",
+    "mean_absorption_fraction": 0.8473991079576328,
+    "full_absorption_rate": 0.7255892255892256,
+    "num_full_absorption": 431,
+    "num_probe_true_positives": 594,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "q",
+    "mean_absorption_fraction": 0.8627796438052704,
+    "full_absorption_rate": 0.7837837837837838,
+    "num_full_absorption": 29,
+    "num_probe_true_positives": 37,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "r",
+    "mean_absorption_fraction": 0.7752563223717357,
+    "full_absorption_rate": 0.5859872611464968,
+    "num_full_absorption": 276,
+    "num_probe_true_positives": 471,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "s",
+    "mean_absorption_fraction": 0.8714145435441001,
+    "full_absorption_rate": 0.5661157024793388,
+    "num_full_absorption": 411,
+    "num_probe_true_positives": 726,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "t",
+    "mean_absorption_fraction": 0.8433049723616844,
+    "full_absorption_rate": 0.6631853785900783,
+    "num_full_absorption": 254,
+    "num_probe_true_positives": 383,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "u",
+    "mean_absorption_fraction": 0.5159574468085106,
+    "full_absorption_rate": 0.35638297872340424,
+    "num_full_absorption": 67,
+    "num_probe_true_positives": 188,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "v",
+    "mean_absorption_fraction": 0.7711051423420481,
+    "full_absorption_rate": 0.5966386554621849,
+    "num_full_absorption": 71,
+    "num_probe_true_positives": 119,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "w",
+    "mean_absorption_fraction": 0.8279460182455485,
+    "full_absorption_rate": 0.7175141242937854,
+    "num_full_absorption": 127,
+    "num_probe_true_positives": 177,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "x",
+    "mean_absorption_fraction": 0.8326182533402502,
+    "full_absorption_rate": 0.47619047619047616,
+    "num_full_absorption": 10,
+    "num_probe_true_positives": 21,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "y",
+    "mean_absorption_fraction": 0.5665556607281389,
+    "full_absorption_rate": 0.5909090909090909,
+    "num_full_absorption": 26,
+    "num_probe_true_positives": 44,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "z",
+    "mean_absorption_fraction": 0.7644907304536918,
+    "full_absorption_rate": 0.5833333333333334,
+    "num_full_absorption": 14,
+    "num_probe_true_positives": 24,
+    "num_split_features": 2
+   }
+  ]
+ },
+ "65536/GatedSAE": {
+  "metrics": {
+   "mean_absorption_fraction_score": 0.8508126447461005,
+   "mean_full_absorption_score": 0.6415509580666547,
+   "mean_num_split_features": 1.6923076923076923
+  },
+  "config": {
+   "model_name": "pythia-160m-deduped",
+   "random_seed": 42,
+   "f1_jump_threshold": 0.03,
+   "max_k_value": 10,
+   "prompt_template": "{word} has the first letter:",
+   "prompt_token_pos": -6,
+   "llm_batch_size": 256,
+   "llm_dtype": "float32",
+   "k_sparse_probe_l1_decay": 0.01,
+   "k_sparse_probe_batch_size": 4096,
+   "k_sparse_probe_num_epochs": 50
+  },
+  "n_details": 26,
+  "details": [
+   {
+    "first_letter": "a",
+    "mean_absorption_fraction": 0.8271432205283372,
+    "full_absorption_rate": 0.6662216288384513,
+    "num_full_absorption": 499,
+    "num_probe_true_positives": 749,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "b",
+    "mean_absorption_fraction": 0.9029112263133022,
+    "full_absorption_rate": 0.6960227272727273,
+    "num_full_absorption": 245,
+    "num_probe_true_positives": 352,
+    "num_split_features": 3
+   },
+   {
+    "first_letter": "c",
+    "mean_absorption_fraction": 0.9649883554692285,
+    "full_absorption_rate": 0.5896032831737346,
+    "num_full_absorption": 431,
+    "num_probe_true_positives": 731,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "d",
+    "mean_absorption_fraction": 0.9538730180431,
+    "full_absorption_rate": 0.7852028639618138,
+    "num_full_absorption": 329,
+    "num_probe_true_positives": 419,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "e",
+    "mean_absorption_fraction": 0.9038079161327706,
+    "full_absorption_rate": 0.7122969837587007,
+    "num_full_absorption": 307,
+    "num_probe_true_positives": 431,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "f",
+    "mean_absorption_fraction": 0.9403604891624543,
+    "full_absorption_rate": 0.819672131147541,
+    "num_full_absorption": 250,
+    "num_probe_true_positives": 305,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "g",
+    "mean_absorption_fraction": 0.921997131034468,
+    "full_absorption_rate": 0.7838983050847458,
+    "num_full_absorption": 185,
+    "num_probe_true_positives": 236,
+    "num_split_features": 3
+   },
+   {
+    "first_letter": "h",
+    "mean_absorption_fraction": 0.9187515290563463,
+    "full_absorption_rate": 0.7677902621722846,
+    "num_full_absorption": 205,
+    "num_probe_true_positives": 267,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "i",
+    "mean_absorption_fraction": 0.7350047337722443,
+    "full_absorption_rate": 0.5418181818181819,
+    "num_full_absorption": 298,
+    "num_probe_true_positives": 550,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "j",
+    "mean_absorption_fraction": 0.9412284245640312,
+    "full_absorption_rate": 0.8469387755102041,
+    "num_full_absorption": 83,
+    "num_probe_true_positives": 98,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "k",
+    "mean_absorption_fraction": 0.8211723278979962,
+    "full_absorption_rate": 0.4880952380952381,
+    "num_full_absorption": 41,
+    "num_probe_true_positives": 84,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "l",
+    "mean_absorption_fraction": 0.9213426606816874,
+    "full_absorption_rate": 0.7803921568627451,
+    "num_full_absorption": 199,
+    "num_probe_true_positives": 255,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "m",
+    "mean_absorption_fraction": 0.9443330021437943,
+    "full_absorption_rate": 0.7788944723618091,
+    "num_full_absorption": 310,
+    "num_probe_true_positives": 398,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "n",
+    "mean_absorption_fraction": 0.9228616125056346,
+    "full_absorption_rate": 0.7474747474747475,
+    "num_full_absorption": 148,
+    "num_probe_true_positives": 198,
+    "num_split_features": 3
+   },
+   {
+    "first_letter": "o",
+    "mean_absorption_fraction": 0.7318325454708354,
+    "full_absorption_rate": 0.5014492753623189,
+    "num_full_absorption": 173,
+    "num_probe_true_positives": 345,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "p",
+    "mean_absorption_fraction": 0.9255375732625175,
+    "full_absorption_rate": 0.30303030303030304,
+    "num_full_absorption": 180,
+    "num_probe_true_positives": 594,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "q",
+    "mean_absorption_fraction": 0.839258597341669,
+    "full_absorption_rate": 0.7297297297297297,
+    "num_full_absorption": 27,
+    "num_probe_true_positives": 37,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "r",
+    "mean_absorption_fraction": 0.9278131634819533,
+    "full_absorption_rate": 0.6178343949044586,
+    "num_full_absorption": 291,
+    "num_probe_true_positives": 471,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "s",
+    "mean_absorption_fraction": 0.9169877903702224,
+    "full_absorption_rate": 0.650137741046832,
+    "num_full_absorption": 472,
+    "num_probe_true_positives": 726,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "t",
+    "mean_absorption_fraction": 0.9182667433446466,
+    "full_absorption_rate": 0.8198433420365535,
+    "num_full_absorption": 314,
+    "num_probe_true_positives": 383,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "u",
+    "mean_absorption_fraction": 0.5443450861877136,
+    "full_absorption_rate": 0.5053191489361702,
+    "num_full_absorption": 95,
+    "num_probe_true_positives": 188,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "v",
+    "mean_absorption_fraction": 0.8941450022997234,
+    "full_absorption_rate": 0.7647058823529411,
+    "num_full_absorption": 91,
+    "num_probe_true_positives": 119,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "w",
+    "mean_absorption_fraction": 0.9220428666989089,
+    "full_absorption_rate": 0.8813559322033898,
+    "num_full_absorption": 156,
+    "num_probe_true_positives": 177,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "x",
+    "mean_absorption_fraction": 0.6036959327065264,
+    "full_absorption_rate": 0.19047619047619047,
+    "num_full_absorption": 4,
+    "num_probe_true_positives": 21,
+    "num_split_features": 1
+   },
+   {
+    "first_letter": "y",
+    "mean_absorption_fraction": 0.7619785743126944,
+    "full_absorption_rate": 0.5454545454545454,
+    "num_full_absorption": 24,
+    "num_probe_true_positives": 44,
+    "num_split_features": 2
+   },
+   {
+    "first_letter": "z",
+    "mean_absorption_fraction": 0.5154492406158065,
+    "full_absorption_rate": 0.16666666666666666,
+    "num_full_absorption": 4,
+    "num_probe_true_positives": 24,
+    "num_split_features": 1
+   }
+  ]
+ }
+}

@@ -1,0 +1,20 @@
+<root>/experiments/confirmatory_p2_saebench.py:101: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/Context.cpp:916.)
+  return torch.sparse_coo_tensor(np.vstack([coo.row, coo.col]), torch.from_numpy(coo.data).float(), coo.shape).coalesce()
+  SEM5 gemma 65536/BatchTopK beta=0.00 raw   L0 38.0 FVE 0.811 | fixed abs 0.729 full 0.512 F1 0.367 restore nan | red full 0.512 F1 0.367 | 16s
+  SEM5 gemma 65536/BatchTopK beta=0.00 refit L0 38.0 FVE 0.818 | fixed abs 0.725 full 0.519 F1 0.367 restore nan | red full 0.477 F1 0.415 | 43s
+  SEM5 gemma 65536/BatchTopK beta=0.50 raw   L0 38.0 FVE -0.714 | fixed abs 0.746 full 0.669 F1 0.333 restore 0.042 | red full 0.714 F1 0.313 | 36s
+  SEM5 gemma 65536/BatchTopK beta=0.50 refit L0 33.5 FVE 0.775 | fixed abs 0.720 full 0.523 F1 0.321 restore 0.032 | red full 0.450 F1 0.429 | 71s
+  SEM5 gemma 65536/BatchTopK beta=1.00 raw   L0 38.0 FVE -1.226 | fixed abs 0.758 full 0.680 F1 0.303 restore 0.055 | red full 0.605 F1 0.403 | 34s
+  SEM5 gemma 65536/BatchTopK beta=1.00 refit L0 31.7 FVE 0.741 | fixed abs 0.697 full 0.548 F1 0.290 restore 0.046 | red full 0.482 F1 0.339 | 69s
+  SEM5 gemma 65536/JumpRelu beta=0.00 raw   L0 38.5 FVE 0.805 | fixed abs 0.734 full 0.475 F1 0.382 restore nan | red full 0.475 F1 0.382 | 16s
+  SEM5 gemma 65536/JumpRelu beta=0.00 refit L0 38.5 FVE 0.812 | fixed abs 0.735 full 0.483 F1 0.382 restore nan | red full 0.332 F1 0.615 | 42s
+  SEM5 gemma 65536/JumpRelu beta=0.50 raw   L0 38.5 FVE -0.324 | fixed abs 0.688 full 0.548 F1 0.423 restore 0.107 | red full 0.521 F1 0.455 | 37s
+  SEM5 gemma 65536/JumpRelu beta=0.50 refit L0 34.3 FVE 0.777 | fixed abs 0.723 full 0.441 F1 0.420 restore 0.087 | red full 0.301 F1 0.581 | 72s
+  SEM5 gemma 65536/JumpRelu beta=1.00 raw   L0 38.5 FVE -0.750 | fixed abs 0.700 full 0.556 F1 0.387 restore 0.120 | red full 0.540 F1 0.423 | 34s
+  SEM5 gemma 65536/JumpRelu beta=1.00 refit L0 32.5 FVE 0.751 | fixed abs 0.695 full 0.449 F1 0.386 restore 0.090 | red full 0.272 F1 0.574 | 70s
+  SEM5 gemma 65536/MatryoshkaBatchTopK beta=0.00 raw   L0 39.2 FVE 0.798 | fixed abs 0.356 full 0.212 F1 0.637 restore nan | red full 0.212 F1 0.637 | 13s
+  SEM5 gemma 65536/MatryoshkaBatchTopK beta=0.00 refit L0 39.2 FVE 0.806 | fixed abs 0.355 full 0.214 F1 0.637 restore nan | red full 0.170 F1 0.657 | 37s
+  SEM5 gemma 65536/MatryoshkaBatchTopK beta=0.50 raw   L0 39.2 FVE 0.657 | fixed abs 0.347 full 0.212 F1 0.582 restore 0.079 | red full 0.283 F1 0.538 | 34s
+  SEM5 gemma 65536/MatryoshkaBatchTopK beta=0.50 refit L0 38.2 FVE 0.789 | fixed abs 0.347 full 0.201 F1 0.593 restore 0.082 | red full 0.235 F1 0.589 | 68s
+  SEM5 gemma 65536/MatryoshkaBatchTopK beta=1.00 raw   L0 39.2 FVE 0.568 | fixed abs 0.360 full 0.215 F1 0.571 restore 0.079 | red full 0.304 F1 0.490 | 34s
+  SEM5 gemma 65536/MatryoshkaBatchTopK beta=1.00 refit L0 36.8 FVE 0.760 | fixed abs 0.343 full 0.223 F1 0.584 restore 0.078 | red full 0.303 F1 0.569 | 67s

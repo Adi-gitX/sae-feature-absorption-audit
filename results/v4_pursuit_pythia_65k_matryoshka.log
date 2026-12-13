@@ -1,0 +1,5 @@
+<root>/experiments/confirmatory_p2_saebench.py:101: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/Context.cpp:916.)
+  return torch.sparse_coo_tensor(np.vstack([coo.row, coo.col]), torch.from_numpy(coo.data).float(), coo.shape).coalesce()
+  pythia 65536/MatryoshkaBatchTopK baseline   lam=None L0 38.2 (base 39.1) FVE 0.959 | fixed abs 0.079 full 0.089 restore nan | red abs 0.078 full 0.087 jac 0.95 | 45s
+  pythia 65536/MatryoshkaBatchTopK semi_fista lam=1.78 L0 38.2 (base 39.1) FVE 0.955 | fixed abs 0.088 full 0.083 restore 0.000 | red abs 0.089 full 0.084 jac 0.98 | 792s
+  pythia 65536/MatryoshkaBatchTopK mp_zero    lam=None L0 38.2 (base 39.1) FVE 0.918 | fixed abs 0.176 full 0.246 restore 0.000 | red abs 0.174 full 0.246 jac 0.95 | 596s

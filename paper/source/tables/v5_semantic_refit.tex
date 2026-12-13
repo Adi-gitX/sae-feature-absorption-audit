@@ -1,0 +1,20 @@
+\begin{tabular}{@{}lll|rrr|rr|rr|r@{}}
+\toprule
+ & & & \multicolumn{3}{c|}{full absorption\,\%} & \multicolumn{2}{c|}{$R_{\text{main}}$\,\%} & \multicolumn{2}{c|}{FVE} & \\
+SAE & $m$ & read-out & $\beta=0$ & $0.5$ & $1$ & $0.5$ & $1$ & $0.5$ & $1$ & $L_0$ ($\beta=1$) \\
+\midrule
+Pythia BatchTopK & 65k & raw & 5.9 & 10.0 & 12.9 & 27.9 & 27.9 & 0.136 & $-$0.542 & 38.1 \\
+Pythia BatchTopK & 65k & refit & 6.0 & 10.5 & 12.7 & 25.0 & 26.1 & 0.846 & 0.822 & 31.9 \\
+Pythia JumpReLU & 65k & raw & 6.0 & 9.1 & 10.8 & 15.1 & 15.1 & 0.380 & $-$0.068 & 37.8 \\
+Pythia JumpReLU & 65k & refit & 5.7 & 7.5 & 9.1 & 14.6 & 15.9 & 0.836 & 0.817 & 32.8 \\
+Pythia Matryoshka & 65k & raw & 3.0 & 3.6 & 6.0 & 0.0 & 4.8 & 0.773 & 0.679 & 37.7 \\
+Pythia Matryoshka & 65k & refit & 3.0 & 3.5 & 5.6 & 0.0 & 4.8 & 0.851 & 0.830 & 35.4 \\
+\midrule
+Gemma BatchTopK & 65k & raw & 51.2 & 66.9 & 68.0 & 4.2 & 5.5 & $-$0.714 & $-$1.226 & 38.0 \\
+Gemma BatchTopK & 65k & refit & 51.9 & 52.3 & 54.8 & 3.2 & 4.6 & 0.775 & 0.741 & 31.7 \\
+Gemma JumpReLU & 65k & raw & 47.5 & 54.8 & 55.6 & 10.7 & 12.0 & $-$0.324 & $-$0.750 & 38.5 \\
+Gemma JumpReLU & 65k & refit & 48.3 & 44.1 & 44.9 & 8.7 & 9.0 & 0.777 & 0.751 & 32.5 \\
+Gemma Matryoshka & 65k & raw & 21.2 & 21.2 & 21.5 & 7.9 & 7.9 & 0.657 & 0.568 & 39.2 \\
+Gemma Matryoshka & 65k & refit & 21.4 & 20.1 & 22.3 & 8.2 & 7.8 & 0.789 & 0.760 & 36.8 \\
+\bottomrule
+\end{tabular}

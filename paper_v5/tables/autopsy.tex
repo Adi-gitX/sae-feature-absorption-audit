@@ -1,0 +1,22 @@
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Quantity (Pythia-160M L8, $m{=}2048$, 5 seeds each) & BatchTopK & CoDI \\
+\midrule
+absorption prompts (total) & 39{,}715 & 39{,}715 \\
+full-absorption prompts & 2{,}485 & 2{,}480 \\
+full-absorption rate & 6.26\% & 6.24\% \\
+$|\cos(w_{\text{main}},w_{\text{abs}})|$ on full events (mean) & 0.0480 & 0.0099 \\
+$\cos(w_{\text{abs}},p)$ on full events (mean) & 0.114 & 0.096 \\
+$\cos(w_{\text{main}},p)$ on full events (mean) & 0.491 & 0.489 \\
+$x\cdot p$ on full events (mean) & 0.327 & 0.297 \\
+$x\cdot p$ on non-absorbed prompts (mean) & 0.872 & 0.872 \\
+main pre-activation / threshold on full events (median) & 0.460 & 0.559 \\
+main latent positive but sub-threshold on full events & 78.2\% & 86.8\% \\
+C1: absorber subtraction restores main latent & 0.24\% & 0.36\% \\
+C2: probe-only calibrated encoder fires & 76.5\% & 74.7\% \\
+tied encoder ($e\propto w_{\text{main}}$) fires & 18.2\% & 3.7\% \\
+$P(\text{full}\mid\text{silent})$ observed & 0.514 & 0.479 \\
+$P(\text{full}\mid\text{silent})$ permuted-cosine null & 0.426 & 0.459 \\
+C3: chance-explained fraction & 82.8\% & 95.8\% \\
+\bottomrule
+\end{tabular}

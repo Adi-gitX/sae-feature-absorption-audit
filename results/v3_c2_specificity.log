@@ -1,0 +1,29 @@
+pythia 4096/BatchTopK nfull 564 | FPR main 0.0474 cal 0.0125 fprm 0.0474 | C2 cal 0.720 (P2 0.720) FPRm 0.993 wrong 0.117 | F1 main 0.585 fprm 0.634 | 1s
+pythia 4096/TopK nfull 654 | FPR main 0.0323 cal 0.0062 fprm 0.0323 | C2 cal 0.535 (P2 0.535) FPRm 0.917 wrong 0.090 | F1 main 0.642 fprm 0.702 | 1s
+pythia 4096/JumpRelu nfull 509 | FPR main 0.0470 cal 0.0114 fprm 0.0470 | C2 cal 0.684 (P2 0.684) FPRm 0.994 wrong 0.124 | F1 main 0.588 fprm 0.632 | 1s
+pythia 4096/MatryoshkaBatchTopK nfull 724 | FPR main 0.0632 cal 0.0140 fprm 0.0632 | C2 cal 0.816 (P2 0.816) FPRm 0.936 wrong 0.124 | F1 main 0.542 fprm 0.594 | 1s
+pythia 4096/Standard nfull 447 | FPR main 0.0599 cal 0.0071 fprm 0.0599 | C2 cal 0.588 (P2 0.588) FPRm 1.000 wrong 0.145 | F1 main 0.539 fprm 0.595 | 1s
+pythia 4096/GatedSAE nfull 752 | FPR main 0.0344 cal 0.0074 fprm 0.0344 | C2 cal 0.598 (P2 0.598) FPRm 0.981 wrong 0.093 | F1 main 0.621 fprm 0.694 | 1s
+pythia 16384/BatchTopK nfull 2150 | FPR main 0.0201 cal 0.0065 fprm 0.0201 | C2 cal 0.683 (P2 0.683) FPRm 0.878 wrong 0.039 | F1 main 0.594 fprm 0.777 | 3s
+pythia 16384/TopK nfull 2882 | FPR main 0.0109 cal 0.0026 fprm 0.0109 | C2 cal 0.602 (P2 0.602) FPRm 0.812 wrong 0.014 | F1 main 0.592 fprm 0.826 | 3s
+pythia 16384/JumpRelu nfull 1265 | FPR main 0.0254 cal 0.0058 fprm 0.0254 | C2 cal 0.643 (P2 0.643) FPRm 0.898 wrong 0.055 | F1 main 0.638 fprm 0.754 | 3s
+pythia 16384/MatryoshkaBatchTopK nfull 876 | FPR main 0.0598 cal 0.0119 fprm 0.0598 | C2 cal 0.774 (P2 0.774) FPRm 0.938 wrong 0.102 | F1 main 0.546 fprm 0.609 | 3s
+pythia 16384/Standard nfull 2000 | FPR main 0.0164 cal 0.0024 fprm 0.0164 | C2 cal 0.606 (P2 0.606) FPRm 0.941 wrong 0.018 | F1 main 0.605 fprm 0.806 | 3s
+pythia 16384/GatedSAE nfull 3909 | FPR main 0.0061 cal 0.0022 fprm 0.0061 | C2 cal 0.625 (P2 0.625) FPRm 0.798 wrong 0.007 | F1 main 0.494 fprm 0.856 | 4s
+pythia 65536/BatchTopK nfull 3533 | FPR main 0.0620 cal 0.0044 fprm 0.0620 | C2 cal 0.707 (P2 0.707) FPRm 0.898 wrong 0.058 | F1 main 0.452 fprm 0.758 | 12s
+pythia 65536/TopK nfull 4584 | FPR main 0.0708 cal 0.0027 fprm 0.0708 | C2 cal 0.570 (P2 0.570) FPRm 0.894 wrong 0.061 | F1 main 0.354 fprm 0.735 | 13s
+pythia 65536/JumpRelu nfull 2770 | FPR main 0.0136 cal 0.0041 fprm 0.0136 | C2 cal 0.700 (P2 0.700) FPRm 0.837 wrong 0.019 | F1 main 0.560 fprm 0.803 | 12s
+pythia 65536/MatryoshkaBatchTopK nfull 689 | FPR main 0.0494 cal 0.0056 fprm 0.0494 | C2 cal 0.524 (P2 0.524) FPRm 0.980 wrong 0.118 | F1 main 0.584 fprm 0.636 | 11s
+pythia 65536/Standard nfull 4728 | FPR main 0.0228 cal 0.0008 fprm 0.0228 | C2 cal 0.608 (P2 0.608) FPRm 0.869 wrong 0.040 | F1 main 0.304 fprm 0.798 | 11s
+pythia 65536/GatedSAE nfull 5214 | FPR main 0.0672 cal 0.0011 fprm 0.0672 | C2 cal 0.468 (P2 0.468) FPRm 0.880 wrong 0.099 | F1 main 0.192 fprm 0.717 | 14s
+gemma 16384/BatchTopK nfull 1323 | FPR main 0.0075 cal 0.0004 fprm 0.0075 | C2 cal 0.615 (P2 0.615) FPRm 0.979 wrong 0.010 | F1 main 0.533 fprm 0.833 | 2s
+gemma 16384/TopK nfull 1229 | FPR main 0.0078 cal 0.0003 fprm 0.0078 | C2 cal 0.685 (P2 0.685) FPRm 0.992 wrong 0.022 | F1 main 0.526 fprm 0.850 | 2s
+gemma 16384/JumpRelu nfull 1053 | FPR main 0.0082 cal 0.0004 fprm 0.0082 | C2 cal 0.771 (P2 0.771) FPRm 0.991 wrong 0.022 | F1 main 0.594 fprm 0.846 | 2s
+gemma 16384/MatryoshkaBatchTopK nfull 131 | FPR main 0.0239 cal 0.0006 fprm 0.0239 | C2 cal 0.664 (P2 0.664) FPRm 1.000 wrong 0.038 | F1 main 0.665 fprm 0.698 | 2s
+gemma 65536/BatchTopK nfull 1863 | FPR main 0.0035 cal 0.0003 fprm 0.0035 | C2 cal 0.700 (P2 0.700) FPRm 0.975 wrong 0.006 | F1 main 0.417 fprm 0.889 | 8s
+gemma 65536/TopK nfull 1987 | FPR main 0.0026 cal 0.0002 fprm 0.0026 | C2 cal 0.628 (P2 0.628) FPRm 0.963 wrong 0.006 | F1 main 0.337 fprm 0.903 | 8s
+gemma 65536/JumpRelu nfull 1762 | FPR main 0.0048 cal 0.0004 fprm 0.0048 | C2 cal 0.779 (P2 0.779) FPRm 0.995 wrong 0.016 | F1 main 0.418 fprm 0.884 | 7s
+gemma 65536/MatryoshkaBatchTopK nfull 119 | FPR main 0.0272 cal 0.0006 fprm 0.0272 | C2 cal 0.538 (P2 0.538) FPRm 1.000 wrong 0.042 | F1 main 0.652 fprm 0.696 | 8s
+pythia {'C2_fprm_recall_full': (0.9136, [0.8855, 0.9405], 0.7976, 1.0), 'wrong_recall_full': (0.0735, [0.0531, 0.0933], 0.0074, 0.1454), 'fpr_main': (0.0394, [0.0297, 0.049], 0.0061, 0.0708), 'fpr_probe_fprm': (0.0394, [0.0297, 0.049], 0.0061, 0.0708), 'f1_main': (0.5241, [0.4644, 0.5734], 0.1917, 0.6423), 'f1_probe_fprm': (0.7181, [0.6806, 0.7563], 0.5943, 0.8556), 'C2_cal_recall_full': (0.6362, [0.5964, 0.6761], 0.4678, 0.8163), 'fpr_probe_cal': (0.006, [0.0043, 0.0079], 0.0008, 0.014)}
+gemma {'C2_fprm_recall_full': (0.9869, [0.9779, 0.9948], 0.9628, 1.0), 'wrong_recall_full': (0.0203, [0.0118, 0.0293], 0.0059, 0.042), 'fpr_main': (0.0107, [0.0052, 0.0171], 0.0026, 0.0272), 'fpr_probe_fprm': (0.0107, [0.0052, 0.0171], 0.0026, 0.0272), 'f1_main': (0.5177, [0.4405, 0.5934], 0.3374, 0.6647), 'f1_probe_fprm': (0.8249, [0.7689, 0.874], 0.6956, 0.9033), 'C2_cal_recall_full': (0.6726, [0.6205, 0.7241], 0.5378, 0.7792), 'fpr_probe_cal': (0.0004, [0.0003, 0.0005], 0.0002, 0.0006)}
+all {'C2_fprm_recall_full': (0.9362, [0.9123, 0.9589], 0.7976, 1.0), 'wrong_recall_full': (0.0571, [0.0409, 0.0744], 0.0059, 0.1454), 'fpr_main': (0.0305, [0.0221, 0.0395], 0.0026, 0.0708), 'fpr_probe_fprm': (0.0305, [0.0221, 0.0395], 0.0026, 0.0708), 'f1_main': (0.5221, [0.4753, 0.5652], 0.1917, 0.6647), 'f1_probe_fprm': (0.7509, [0.7144, 0.787], 0.5943, 0.9033), 'C2_cal_recall_full': (0.6474, [0.6143, 0.6793], 0.4678, 0.8163), 'fpr_probe_cal': (0.0043, [0.0028, 0.006], 0.0002, 0.014)}

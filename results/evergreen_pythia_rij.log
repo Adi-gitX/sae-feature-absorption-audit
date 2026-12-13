@@ -1,0 +1,41 @@
+<root>/.venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:3037: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<root>/.venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:3038: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<root>/experiments/evergreen_self_blinding.py:236: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  spearman_all_subsample400k=float(stats.spearmanr(re_[sub], rx_[sub]).statistic),
+BatchTopK 0 abs 0.0198 (phase4 0.019805605079210607 ) {'partial': 0.12735631506614112, 'full': 0.060722113526598724, 'af=1(not full)': 0.11488597032924493} EMA pearson nan
+CoDI 0 abs 0.013 (phase4 0.013045638242840512 ) {'partial': 0.1119642177493208, 'full': 0.10491842090842986, 'af=1(not full)': 0.17443999648094177} EMA pearson 0.943
+<root>/.venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:3037: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<root>/.venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:3038: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<root>/experiments/evergreen_self_blinding.py:236: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  spearman_all_subsample400k=float(stats.spearmanr(re_[sub], rx_[sub]).statistic),
+BatchTopK 1 abs 0.0301 (phase4 0.030076278791503878 ) {'partial': 0.09342655311856005, 'full': 0.06423818577176836, 'af=1(not full)': 0.16070821452885867} EMA pearson nan
+CoDI 1 abs 0.0296 (phase4 0.02960561379380453 ) {'partial': 0.19025928316114005, 'full': 0.10390549015573924, 'af=1(not full)': 0.2842417433857918} EMA pearson 0.959
+<root>/.venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:3037: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<root>/.venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:3038: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<root>/experiments/evergreen_self_blinding.py:236: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  spearman_all_subsample400k=float(stats.spearmanr(re_[sub], rx_[sub]).statistic),
+BatchTopK 2 abs 0.0269 (phase4 0.026862133724459926 ) {'partial': 0.13886952759431942, 'full': 0.07572598675601296, 'af=1(not full)': 0.17262728698551655} EMA pearson nan
+CoDI 2 abs 0.0591 (phase4 0.059062077047879184 ) {'partial': 0.18925001557916402, 'full': 0.10490264404885406, 'af=1(not full)': 0.2586899053837572} EMA pearson 0.947
+<root>/.venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:3037: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<root>/.venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:3038: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<root>/experiments/evergreen_self_blinding.py:236: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  spearman_all_subsample400k=float(stats.spearmanr(re_[sub], rx_[sub]).statistic),
+BatchTopK 3 abs 0.0726 (phase4 0.07260602305533402 ) {'partial': 0.16910757749502983, 'full': 0.08459711213550576, 'af=1(not full)': 0.1833095060583825} EMA pearson nan
+CoDI 3 abs 0.0228 (phase4 0.022778814076686523 ) {'partial': 0.13499998735884824, 'full': 0.0961149784969166, 'af=1(not full)': 0.23121830075979233} EMA pearson 0.95
+<root>/.venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:3037: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[:, None]
+<root>/.venv/lib/python3.13/site-packages/numpy/lib/_function_base_impl.py:3038: RuntimeWarning: invalid value encountered in divide
+  c /= stddev[None, :]
+<root>/experiments/evergreen_self_blinding.py:236: ConstantInputWarning: An input array is constant; the correlation coefficient is not defined.
+  spearman_all_subsample400k=float(stats.spearmanr(re_[sub], rx_[sub]).statistic),
+BatchTopK 4 abs 0.0835 (phase4 0.08348100782829003 ) {'partial': 0.14060671395703178, 'full': 0.08742919735151292, 'af=1(not full)': 0.16517528215129124} EMA pearson nan
+CoDI 4 abs 0.0395 (phase4 0.03948115397405544 ) {'partial': 0.13357149883556893, 'full': 0.10560556943528354, 'af=1(not full)': 0.20055762473493816} EMA pearson 0.951
+B3 done 880

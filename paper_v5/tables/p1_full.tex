@@ -1,0 +1,17 @@
+\begin{tabular}{@{}llrrrrrr@{}}
+\toprule
+Firing rule & Planted & $n_{\text{full}}$ & C1\,\% & C2\,\% & C3\,\% & recovery\,\% (seed mean [95\% CI]) & GT agreement\,\% \\
+\midrule
+threshold & clean & 0 & \multicolumn{5}{l}{no full-absorption prompts (not evaluable)} \\
+ & C1 & 40{,}062 & 100.0 & 0.0 & 0.0 & 100.0 [100.0, 100.0] & 100.0 \\
+ & C2 & 6{,}974 & 0.0 & 100.0 & 0.0 & 100.0 [100.0, 100.0] & 100.0 \\
+ & C2-clean & 0 & \multicolumn{5}{l}{no full-absorption prompts (not evaluable)} \\
+ & C3 & 567 & 0.2 & 0.2 & 99.6 & 99.7 [99.2, 100.0] & 99.6 \\
+\midrule
+TopK ($k{=}10$) & clean & 0 & \multicolumn{5}{l}{no full-absorption prompts (not evaluable)} \\
+ & C1 & 40{,}062 & 100.0 & 0.0 & 0.0 & 100.0 [100.0, 100.0] & 100.0 \\
+ & C2 & 4{,}850 & 0.5 & 99.5 & 0.0 & 99.5 [99.3, 99.6] & 100.0 \\
+ & C2-clean & 0 & \multicolumn{5}{l}{no full-absorption prompts (not evaluable)} \\
+ & C3 & 1{,}057 & 4.0 & 0.3 & 95.7 & 96.4 [94.0, 98.3] & 95.6 \\
+\bottomrule
+\end{tabular}

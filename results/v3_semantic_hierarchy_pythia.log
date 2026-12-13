@@ -1,0 +1,16 @@
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:   1%|          | 1/148 [00:00<00:25,  5.83it/s]Loading weights:  70%|███████   | 104/148 [00:00<00:00, 449.36it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 417.00it/s]
+pythia probe mean F1 0.945 min 0.792 | AUROC mean 0.9977 min 0.9823 | n_ab 1508
+<root>/experiments/confirmatory_p2_saebench.py:101: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/Context.cpp:916.)
+  return torch.sparse_coo_tensor(np.vstack([coo.row, coo.col]), torch.from_numpy(coo.data).float(), coo.shape).coalesce()
+pythia 4096/BatchTopK abs 0.270 full 0.018 nfull 25 | C1/C2/C3 [0.04, 0.6, 0.36] | rest_full 0.000 probe 0.640 chance 0.399 | FPRm-C2 1.000 wrong 0.000 FPR 0.0778 | 10s
+pythia 4096/JumpRelu abs 0.103 full 0.009 nfull 14 | C1/C2/C3 [0.714, 0.214, 0.071] | rest_full 0.000 probe 0.929 chance 0.283 | FPRm-C2 1.000 wrong 0.429 FPR 0.1302 | 8s
+pythia 4096/Standard abs 0.129 full 0.025 nfull 42 | C1/C2/C3 [0.0, 0.976, 0.024] | rest_full 0.000 probe 0.976 chance 0.109 | FPRm-C2 1.000 wrong 0.095 FPR 0.1740 | 9s
+pythia 4096/MatryoshkaBatchTopK abs 0.155 full 0.015 nfull 21 | C1/C2/C3 [0.333, 0.619, 0.048] | rest_full 0.000 probe 0.952 chance 0.430 | FPRm-C2 1.000 wrong 0.429 FPR 0.0720 | 9s
+pythia 16384/BatchTopK abs 0.297 full 0.057 nfull 87 | C1/C2/C3 [0.057, 0.609, 0.333] | rest_full 0.000 probe 0.632 chance 0.216 | FPRm-C2 1.000 wrong 0.080 FPR 0.0579 | 16s
+pythia 16384/JumpRelu abs 0.265 full 0.033 nfull 47 | C1/C2/C3 [0.085, 0.851, 0.064] | rest_full 0.000 probe 0.936 chance 0.434 | FPRm-C2 1.000 wrong 0.043 FPR 0.0618 | 15s
+pythia 16384/Standard abs 0.320 full 0.067 nfull 92 | C1/C2/C3 [0.033, 0.935, 0.033] | rest_full 0.000 probe 0.967 chance 0.082 | FPRm-C2 1.000 wrong 0.098 FPR 0.0679 | 19s
+pythia 16384/MatryoshkaBatchTopK abs 0.313 full 0.033 nfull 47 | C1/C2/C3 [0.255, 0.404, 0.34] | rest_full 0.000 probe 0.574 chance 0.327 | FPRm-C2 1.000 wrong 0.043 FPR 0.0756 | 12s
+pythia 65536/BatchTopK abs 0.369 full 0.059 nfull 86 | C1/C2/C3 [0.035, 0.57, 0.395] | rest_full 0.000 probe 0.605 chance 0.303 | FPRm-C2 1.000 wrong 0.023 FPR 0.0521 | 26s
+pythia 65536/JumpRelu abs 0.322 full 0.060 nfull 86 | C1/C2/C3 [0.0, 0.977, 0.023] | rest_full 0.000 probe 0.977 chance 0.200 | FPRm-C2 1.000 wrong 0.093 FPR 0.0482 | 35s
+pythia 65536/Standard abs 0.630 full 0.136 nfull 199 | C1/C2/C3 [0.01, 0.573, 0.417] | rest_full 0.000 probe 0.578 chance 0.122 | FPRm-C2 1.000 wrong 0.060 FPR 0.0433 | 41s
+pythia 65536/MatryoshkaBatchTopK abs 0.238 full 0.030 nfull 42 | C1/C2/C3 [0.095, 0.548, 0.357] | rest_full 0.000 probe 0.643 chance 0.490 | FPRm-C2 1.000 wrong 0.167 FPR 0.0587 | 23s

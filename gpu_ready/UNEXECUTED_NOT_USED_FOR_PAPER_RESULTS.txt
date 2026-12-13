@@ -1,0 +1,1 @@
+train_channel2_sae_colab.ipynb is an UNEXECUTED optional GPU extension. It has never been run and none of the paper's reported results come from it.
