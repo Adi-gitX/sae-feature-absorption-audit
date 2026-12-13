@@ -27,7 +27,7 @@ The causal claims are scoped to what the interventions establish: C1 tests *infe
 ## Quickstart
 
 ```bash
-git clone https://github.com/Adi-gitX/<this-repo>.git && cd <this-repo>
+git clone https://github.com/Adi-gitX/sae-feature-absorption-audit.git && cd sae-feature-absorption-audit
 bash RUN_ALL.sh paper   # a few minutes on CPU: ledger -> macros/tables -> figures -> PDF -> number audit (ends with PASS)
 bash RUN_ALL.sh full    # re-runs every experiment from public checkpoints first (CPU only, many CPU-hours, tens of GB of downloads)
 ```
@@ -65,7 +65,7 @@ bash RUN_ALL.sh full    # re-runs every experiment from public checkpoints first
   title  = {What Does Feature Absorption Measure? A Causal Audit of 32 Language-Model SAEs},
   author = {Kammati, Adithya},
   year   = {2026},
-  note   = {Preprint. Code and data: https://github.com/Adi-gitX/<this-repo>}
+  note   = {Preprint. Code and data: https://github.com/Adi-gitX/sae-feature-absorption-audit}
 }
 ```
 
