@@ -6,4 +6,20 @@ authors:
     given-names: Adithya
 license: MIT
 date-released: 2026-12-13
+doi: "10.5281/zenodo.25189335"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25189335"
+    description: "Zenodo preprint record"
+url: "https://doi.org/10.5281/zenodo.25189335"
 repository-code: "https://github.com/Adi-gitX/sae-feature-absorption-audit"
+preferred-citation:
+  type: article
+  title: "What Does Feature Absorption Measure? A Causal Audit of 32 Language-Model SAEs"
+  authors:
+    - family-names: Kammati
+      given-names: Adithya
+  year: 2026
+  doi: "10.5281/zenodo.25189335"
+  publisher:
+    name: Zenodo

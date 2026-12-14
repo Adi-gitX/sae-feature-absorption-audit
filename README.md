@@ -1,7 +1,9 @@
 # What Does Feature Absorption Measure? A Causal Audit of 32 Language-Model SAEs
 
 **Author:** Adithya Kammati (Newton School of Technology, Rishihood University, India) · [@Adi-gitX](https://github.com/Adi-gitX)
-**Status:** preprint, frozen 13 Dec 2026. Paper: [`paper/main.pdf`](paper/main.pdf) (LaTeX source in [`paper/source/`](paper/source/)).
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25189335.svg)](https://doi.org/10.5281/zenodo.25189335)
+
+**Status:** preprint, frozen 13 Dec 2026; archived on Zenodo, [doi:10.5281/zenodo.25189335](https://doi.org/10.5281/zenodo.25189335). Paper: [`paper/main.pdf`](paper/main.pdf) (LaTeX source in [`paper/source/`](paper/source/)).
 
 ## Abstract
 
@@ -62,10 +64,13 @@ bash RUN_ALL.sh full    # re-runs every experiment from public checkpoints first
 
 ```bibtex
 @misc{kammati2026absorption,
-  title  = {What Does Feature Absorption Measure? A Causal Audit of 32 Language-Model SAEs},
-  author = {Kammati, Adithya},
-  year   = {2026},
-  note   = {Preprint. Code and data: https://github.com/Adi-gitX/sae-feature-absorption-audit}
+  title     = {What Does Feature Absorption Measure? A Causal Audit of 32 Language-Model SAEs},
+  author    = {Kammati, Adithya},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25189335},
+  url       = {https://doi.org/10.5281/zenodo.25189335},
+  note      = {Preprint. Code and data: https://github.com/Adi-gitX/sae-feature-absorption-audit}
 }
 ```
 
