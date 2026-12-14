@@ -1,7 +1,7 @@
 """Gemma-2-2B L12 first-letter probing data for P2 (same SAEBench-faithful construction as phase4/prepare.py:
 template '{word} has the first letter:', token position -6, 10 ICL examples, 80/20 vocab split, GT logistic probe,
 absorption prompts = test words with probe score > 0, ICL examples drawn from the full vocab).
-Pre-registered computational reduction for CPU: after the seeded 80/20 split, 8,000 train words and 3,000 test words
+Pre-specified computational reduction for CPU: after the seeded 80/20 split, 8,000 train words and 3,000 test words
 are used (SAEBench uses all). Also caches 64 x 128-token pile-10k windows (BOS dropped) for L0 / FVU validation.
 Right padding (exact for a causal LM at the read position)."""
 import sys, os, json, time, random
@@ -9,7 +9,11 @@ HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.join(HERE, "..
 sys.path.insert(0, os.path.join(ROOT, "phase4"))
 import numpy as np, torch
 from lm_gemma import load, resid, LAYER, MODEL
-from saebench_port import get_alpha_tokens_with_ids, create_icl_prompt, train_multi_probe, LETTERS
+try:
+    from saebench_port import get_alpha_tokens_with_ids, create_icl_prompt, train_multi_probe, LETTERS
+except ImportError:  # the SAEBench adapter is not included (README.md, "SAEBench adapter")
+    from saebench_constants import ADAPTER_MISSING
+    raise SystemExit(ADAPTER_MISSING)
 torch.set_num_threads(int(os.environ.get("THREADS", 8)))
 C = os.path.join(ROOT, "confirm_cache", "gemma")
 os.makedirs(C, exist_ok=True)

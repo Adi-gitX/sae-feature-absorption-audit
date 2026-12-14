@@ -43,7 +43,7 @@ def test_fast_sae_nonpair_modes_identical(mode):
 
 
 def test_absorption_fraction_rules():
-    from absorption import word_absorption
+    word_absorption = pytest.importorskip("absorption", reason="SAEBench adapter not included (README.md, 'SAEBench adapter')").word_absorption
     cos = torch.tensor([0.9, 0.5, 0.05, 0.3])
     main = [0]
     # main latent fires and explains the probe projection -> no absorption

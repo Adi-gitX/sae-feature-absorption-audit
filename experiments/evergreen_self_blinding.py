@@ -125,9 +125,13 @@ def b1_analyze(runs):
 def pythia():
     sys.path.insert(0, os.path.join(ROOT, "phase4"))
     from fast_sae import FastSAE
-    from absorption import encode_raw, evaluate_absorption
-    import absorption as AB
-    from saebench_port import LETTERS, MIN_GT_PROBE_F1
+    try:
+        from absorption import encode_raw, evaluate_absorption
+        import absorption as AB
+    except ImportError:  # the SAEBench adapter is not included (README.md, "SAEBench adapter")
+        from saebench_constants import ADAPTER_MISSING
+        raise RuntimeError(ADAPTER_MISSING) from None
+    from saebench_constants import LETTERS, MIN_GT_PROBE_F1
     from scipy import stats
     torch.set_num_threads(8)
     C = os.path.join(ROOT, "phase4_cache"); CK = os.path.join(ROOT, "evergreen_ckpt")
@@ -270,10 +274,15 @@ def pythia():
 
 
 def split_features(sae, scale, P, seed=42):
-    """Same k-sparse split-feature selection as phase4/absorption.evaluate_absorption (same seed, same code)."""
+    """Same k-sparse split-feature selection as the dense absorption evaluation of the SAEBench adapter (same seed, same code)."""
     sys.path.insert(0, os.path.join(ROOT, "phase4"))
-    from absorption import encode_raw
-    from saebench_port import LETTERS, train_multi_probe, F1_JUMP_THRESHOLD, MAX_K, KSP_L1, KSP_BATCH, KSP_EPOCHS
+    try:
+        from absorption import encode_raw
+        from saebench_port import train_multi_probe
+    except ImportError:  # the SAEBench adapter is not included (README.md, "SAEBench adapter")
+        from saebench_constants import ADAPTER_MISSING
+        raise RuntimeError(ADAPTER_MISSING) from None
+    from saebench_constants import LETTERS, F1_JUMP_THRESHOLD, MAX_K, KSP_L1, KSP_BATCH, KSP_EPOCHS
     from sklearn import metrics
     from sklearn.linear_model import LogisticRegression
     torch.manual_seed(seed)

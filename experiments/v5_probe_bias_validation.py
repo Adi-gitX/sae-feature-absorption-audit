@@ -22,7 +22,7 @@ MODEL = sys.argv[1] if len(sys.argv) > 1 else "pythia"
 p2 = cw.setup(MODEL)
 import torch
 from experiments.confirm_channels import diagnose_letter, channel_table
-from saebench_port import LETTERS, MIN_GT_PROBE_F1
+from saebench_constants import LETTERS, MIN_GT_PROBE_F1
 from v3_c2_specificity import batch_fire, fpr_matched_tau, prf
 
 SEED = int(os.environ.get("SPLIT_SEED", 0))   # seeds 1, 2: split-seed sensitivity of the held-out selection

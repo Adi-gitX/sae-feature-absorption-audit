@@ -1,11 +1,11 @@
-"""V4-3: multi-layer replication of the causal three-channel decomposition on Gemma-2-2B with the open Gemma Scope
+"""V4-3: multi-layer replication of the intervention-based three-channel decomposition on Gemma-2-2B with the open Gemma Scope
 residual SAEs (google/gemma-scope-2b-pt-res, JumpReLU, CC-BY-4.0), layers 5 / 12 / 20, widths 16k and 65k, the
 release's L0 closest to the ~40 used for the SAEBench checkpoints. Layer 12 Gemma Scope is the within-family anchor
 (and cross-checks the SAEBench-checkpoint L12 numbers with a different SAE family).
 
 Data: v4_cache/gemma_L{5,12,20} from scripts/v4_gemma_multilayer_prepare.py (identical prompts at all layers).
 Per SAE, EXACTLY the P2 + V3-1 machinery: SAEBench k-sparse probing split latents (exact port, full 8,000 / 3,000
-prompts, batch 4096 as in P2), SAEBench absorption / full absorption, pre-registered causal diagnostic
+prompts, batch 4096 as in P2), SAEBench absorption / full absorption, pre-specified intervention-based diagnostic
 (C1 absorber subtraction, C2 calibrated probe-only encoder, C3 permuted-cosine chance null), V3-1 strict
 FPR-matched C2 recall and wrong-letter control, L0 / FVE on 64 x 127 pile-10k tokens (sink tokens excluded as V4-1).
 Run: python experiments/v4_multilayer.py [layer ...]   then   python experiments/v4_multilayer.py analyze"""

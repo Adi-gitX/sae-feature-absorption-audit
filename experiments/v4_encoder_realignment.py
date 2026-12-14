@@ -5,7 +5,7 @@ encoder row e_j carries a large component orthogonal to its own (intact) decoder
 Intervention (no probes, no hierarchy labels, no gradient steps; decoder W_dec, b_dec and encoder bias frozen):
     v_j(beta) = normalize((1 - beta) * unit(e_j) + beta * unit(w_j))                 for every latent j,
 beta in {0, .25, .5, .75, 1} (beta = 0: original SAE; beta = 1: decoder-tied encoder direction).
-Scale. VARIANT=norm keeps ||e_j|| (e_j(beta) = v_j ||e_j||, the literal pre-registered form). A pilot on Pythia 16k
+Scale. VARIANT=norm keeps ||e_j|| (e_j(beta) = v_j ||e_j||, the literal pre-specified form). A pilot on Pythia 16k
 BatchTopK (results/v4_scratch/pilot_normpreserving_pythia16k_btk.log) showed that this is not a usable encoder: the
 decoder directions carry O(100x) larger generic-text variance than the learned encoder directions, so a handful of
 latents dominate the global L0 budget (FVE -456 at beta = .25, -11,988 at beta = 1; main latents never fire). The
@@ -274,7 +274,7 @@ def geometry(sae, mains):
 
 
 def run_letter(model, p2, P, Xe, R, w, a):
-    from saebench_port import LETTERS, MIN_GT_PROBE_F1
+    from saebench_constants import LETTERS, MIN_GT_PROBE_F1
     t0 = time.time(); key = f"{2 ** w}/{a}"
     sae0 = p2.load_sae(w, a)
     Xcal, Xfve, Xstat, Xfve_raw, n_sink = split_generic(Xe)
@@ -332,7 +332,7 @@ def run_letter(model, p2, P, Xe, R, w, a):
 
 def run_semantic(model, p2, D, Xe, Rs, w, a):
     import v3_semantic_hierarchy as sh
-    from saebench_port import MIN_GT_PROBE_F1
+    from saebench_constants import MIN_GT_PROBE_F1
     t0 = time.time(); key = f"{2 ** w}/{a}"
     sae0 = p2.load_sae(w, a)
     Xcal, Xfve, Xstat, Xfve_raw, n_sink = split_generic(Xe)

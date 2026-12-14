@@ -233,7 +233,7 @@ import experiments.confirm_channels as CC
 from scipy.stats import norm
 prot = dict(AF_COS=CC.AF_COS, FULL_COS=CC.FULL_COS, PROP=CC.PROP, MAXABS=CC.MAXABS, TOPK_FEATS=CC.TOPK_FEATS, N_PERM=CC.N_PERM)
 try:
-    import saebench_port as SP
+    import saebench_constants as SP
     prot.update(F1_JUMP_THRESHOLD=SP.F1_JUMP_THRESHOLD, MAX_K=SP.MAX_K, MIN_GT_PROBE_F1=SP.MIN_GT_PROBE_F1)
 except Exception as e:
     prot["saebench_port_import_error"] = str(e)

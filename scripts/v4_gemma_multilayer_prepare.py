@@ -13,7 +13,11 @@ sys.path.insert(0, os.path.join(ROOT, "phase4"))
 os.environ.setdefault("HF_HOME", os.path.join(ROOT, "phase4_cache", "hf"))
 import numpy as np, torch
 from transformers import AutoTokenizer, AutoModelForCausalLM
-from saebench_port import get_alpha_tokens_with_ids, create_icl_prompt, train_multi_probe, LETTERS
+try:
+    from saebench_port import get_alpha_tokens_with_ids, create_icl_prompt, train_multi_probe, LETTERS
+except ImportError:  # the SAEBench adapter is not included (README.md, "SAEBench adapter")
+    from saebench_constants import ADAPTER_MISSING
+    raise SystemExit(ADAPTER_MISSING)
 torch.set_num_threads(int(os.environ.get("THREADS", 4)))
 MODEL = "unsloth/gemma-2-2b"
 LAYERS = [5, 12, 20]

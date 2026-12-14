@@ -46,7 +46,7 @@ CK = {"pythia": [(16, a) for a in ("BatchTopK", "JumpRelu", "MatryoshkaBatchTopK
 
 
 def run(model, p2, D, Xe, Rs, w, a, sh):
-    from saebench_port import MIN_GT_PROBE_F1
+    from saebench_constants import MIN_GT_PROBE_F1
     t0 = time.time(); key = f"{2 ** w}/{a}"
     sae0 = p2.load_sae(w, a)
     Xcal, Xfve, Xstat, Xfve_raw, n_sink = RA.split_generic(Xe)

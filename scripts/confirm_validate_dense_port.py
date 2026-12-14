@@ -1,11 +1,15 @@
-"""Validation: SAEBench absorption via the original dense port (phase4/absorption.evaluate_absorption) vs the sparse
+"""Validation: SAEBench absorption via the dense port of the SAEBench adapter (absorption.evaluate_absorption; not included, see README.md) vs the sparse
 k-sparse-probing path of experiments/confirmatory_p2_saebench.py, on the official 4k BatchTopK and TopK checkpoints."""
 import sys, os, json
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.join(HERE, "..")
 sys.path.insert(0, ROOT); sys.path.insert(0, os.path.join(ROOT, "phase4"))
 import torch
 import experiments.confirmatory_p2_saebench as Q
-import absorption as AB
+try:
+    import absorption as AB
+except ImportError:  # the SAEBench adapter is not included (README.md, "SAEBench adapter")
+    from saebench_constants import ADAPTER_MISSING
+    raise SystemExit(ADAPTER_MISSING)
 torch.set_num_threads(3)
 P = torch.load(os.path.join(ROOT, "phase4_cache/probe_data.pt"))
 out = {}

@@ -1,4 +1,4 @@
-"""Shared causal three-channel diagnostic for SAEBench-style 'full absorption' prompts. The SAME code is used on the
+"""Shared intervention-based three-channel diagnostic for SAEBench-style 'full absorption' prompts. The SAME code is used on the
 planted synthetic positive control (P1) and on the official SAEBench checkpoints (P2).
 
 An SAE is wrapped as LinSAE: gating pre-activation  pre = (x - b_dec) @ E + c   (linear in x), a firing rule
@@ -18,7 +18,7 @@ probe-projection latent), the diagnostic computes:
      the main latent's firing threshold on this prompt; pre/threshold ratio and rank.
   Channel 3 (chance-cosine artifact): permuted-cosine null P(full | silent) over N_PERM permutations of cos(w_j, p)
      across latents (activations and main ids fixed).
-Pre-registered per-prompt label (hierarchical): C1 if (a) or (b) restores; else C2 if the probe-only encoder fires;
+Pre-specified per-prompt label (hierarchical): C1 if (a) or (b) restores; else C2 if the probe-only encoder fires;
 else C3."""
 import numpy as np
 import torch

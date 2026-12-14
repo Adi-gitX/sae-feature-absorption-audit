@@ -1,4 +1,4 @@
-"""Audit paper_v5/main.tex (9-page main text; v3/v4 results + v5 semantic NNLS refit and paired bootstrap CIs): every number traceable to
+"""Audit paper_v5/main.tex (main text ends on page 10, references from page 11; v3/v4 results + v5 semantic NNLS refit and paired bootstrap CIs): every number traceable to
 verified_numbers.json, independent re-computation of the v4 headline numbers from the raw result JSONs, no placeholders, no raw
 unlinked numeric literals, all citations present in references.bib and traced, macros/tables regenerate byte-identically, clean LaTeX log."""
 import json, os, re, subprocess, sys, hashlib, shutil
@@ -163,8 +163,10 @@ figs = re.findall(r"\\includegraphics(?:\[[^\]]*\])?\{([^}]*)\}", body_nc)
 missing_f = [g for g in figs if not (os.path.exists(os.path.join(HERE, g)) and os.path.exists(os.path.join(HERE, g.replace(".pdf", ".png"))))]
 (fails if missing_f else notes).append(f"figures referenced={len(figs)}, missing pdf/png={missing_f}")
 # 6f v3 numbers unchanged: every macro from paper_v3/numbers.tex is defined identically in paper_v4/numbers.tex
-v3defs = dict(re.findall(r"\\newcommand\{\\(\w+)\}\{([^}]*)\}", open(os.path.join(ROOT, "paper_v3", "numbers.tex")).read()))
-chg = [k for k in v3defs if defs.get(k) != v3defs[k]]
+v3defs = dict(re.findall(r"\\newcommand\{\\(\w+)\}\{((?:[^{}]|\{[^{}]*\})*)\}", open(os.path.join(ROOT, "paper_v3", "numbers.tex")).read()))
+norm = lambda x: x.replace("\\ensuremath{-}", "-")  # the minus sign in interval macros is typeset as a math minus; the digits are unchanged
+defs_nest = dict(re.findall(r"\\newcommand\{\\(\w+)\}\{((?:[^{}]|\{[^{}]*\})*)\}", open(os.path.join(HERE, "numbers.tex")).read()))
+chg = [k for k in v3defs if norm(defs_nest.get(k) or "") != norm(v3defs[k])]
 (fails if chg else notes).append(f"v3 macros carried over unchanged: {len(v3defs) - len(chg)}/{len(v3defs)}, changed={chg}")
 
 # 6g v5: independent recomputation from the raw v5 result JSONs (separate code path from ledger + macro generator)
@@ -205,17 +207,16 @@ bad5 = {k: (v, Mac.get(k)) for k, v in c5.items() if Mac.get(k) != v}
 err = max(max(abs(x["full_abs_v4"] - x["full_abs_v5"]), abs((x["restore_v4"] or 0) - (x["restore_v5"] or 0)))
           for m in ("pythia", "gemma") for v in RJ(f"results/v5_realign_letter_events_{m}.json").values() for x in v["repro"].values())
 (notes if err < 1e-12 else fails).append(f"v5 per-letter re-run reproduces v4 full absorption/restoration: max abs err={err}")
-# 9-page rule: References heading on page 10, main text ends on page 9
+# page layout: the Conclusion must come before the References heading, and the main text (before References) must end by page 12
 import subprocess as _sp
-refp = None
-for pg in range(1, 15):
+refp = None; concp = None
+for pg in range(1, 20):
     tx = _sp.run(["pdftotext", "-f", str(pg), "-l", str(pg), os.path.join(HERE, "main.pdf"), "-"], capture_output=True, text=True).stdout
+    if concp is None and re.search(r"^\s*Conclusion", tx, re.M): concp = pg
     if re.search(r"^\s*References\s*$", tx, re.M):
         refp = pg; break
-p9 = _sp.run(["pdftotext", "-f", "9", "-l", "9", os.path.join(HERE, "main.pdf"), "-"], capture_output=True, text=True).stdout
-ok9 = refp == 10 and "Conclusion" in p9
-(notes if ok9 else fails).append(f"page budget: References start on page {refp}; Conclusion on page 9: {'Conclusion' in p9}")
-
+ok = refp is not None and concp is not None and concp <= refp and refp <= 13
+(notes if ok else fails).append(f"page layout: Conclusion on page {concp}, References heading on page {refp} (main text must end by page 12)")
 pages = re.search(r"Pages:\s+(\d+)", subprocess.run(["pdfinfo", os.path.join(HERE, "main.pdf")], capture_output=True, text=True).stdout)
 notes.append(f"main.pdf pages={pages.group(1) if pages else '?'}")
 

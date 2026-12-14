@@ -1,4 +1,4 @@
-"""V3-3: the causal three-channel decomposition on a NON-first-letter, semantic parent->child hierarchy.
+"""V3-3: the intervention-based three-channel decomposition on a NON-first-letter, semantic parent->child hierarchy.
 
 Hierarchy: 13 WordNet-verified parent categories (animal, country, occupation, food, body_part, vehicle, clothing,
 plant, sport, emotion, city, building, material), 658 child words, each a single token (with leading space) in BOTH
@@ -8,12 +8,12 @@ templates. Words are split 70/30 per category (seed 0), so probes / k-sparse pro
 
 Pipeline (identical machinery to the first-letter study, parent = category instead of letter):
   1. residual activations (Pythia-160M resid_post L8; Gemma-2-2B resid_post L12, unsloth mirror) at the word token;
-  2. 13-way one-vs-rest L2-regularised (weight decay) linear GT probes (saebench_port.train_multi_probe), test-word
+  2. 13-way one-vs-rest L2-regularised (weight decay) linear GT probes (SAEBench's train_multi_probe, via the SAEBench adapter), test-word
      F1 / AUROC reported;
   3. "absorption prompts" = test prompts whose true-category probe score > 0 (SAEBench convention);
   4. per official SAEBench checkpoint: SAEBench k-sparse probing (exact port, L1 batch 512 instead of 4096 so the
      number of optimizer steps per epoch matches the first-letter run on this 10x smaller dataset) -> split latents;
-     SAEBench absorption / full absorption; the pre-registered causal diagnostic (experiments/confirm_channels.py)
+     SAEBench absorption / full absorption; the pre-specified intervention-based diagnostic (experiments/confirm_channels.py)
      -> C1 (absorber-subtraction restoration), C2 (calibrated probe-only encoder recall) and C3 (permuted-cosine
      null chance share); plus the V3-1 strict FPR-matched C2 test and wrong-category control.
 Run: python experiments/v3_semantic_hierarchy.py [pythia|gemma|analyze]."""
@@ -72,7 +72,11 @@ def build_data(model, ROOT):
     te = np.array([w in test_words for w in words]); tr = ~te
     K = len(cats)
     torch.manual_seed(42)
-    from saebench_port import train_multi_probe
+    try:
+        from saebench_port import train_multi_probe
+    except ImportError:  # the SAEBench adapter is not included (README.md, "SAEBench adapter")
+        from saebench_constants import ADAPTER_MISSING
+        raise RuntimeError(ADAPTER_MISSING) from None
     probe = train_multi_probe(X[tr], torch.nn.functional.one_hot(y[tr], K), num_probes=K, batch_size=64, num_epochs=50,
                               lr=1e-2, weight_decay=1e-4)
     with torch.no_grad():
@@ -92,7 +96,7 @@ def build_data(model, ROOT):
 
 def train_l1_probe_sparse(A_tr, ytr, m, K, seed=42):
     from experiments.confirmatory_p2_saebench import to_torch
-    from saebench_port import KSP_L1, KSP_EPOCHS
+    from saebench_constants import KSP_L1, KSP_EPOCHS
     torch.manual_seed(seed)
     Y = torch.nn.functional.one_hot(ytr, K).float()
     lin = torch.nn.Linear(m, K)
@@ -113,7 +117,7 @@ def train_l1_probe_sparse(A_tr, ytr, m, K, seed=42):
 
 
 def split_features(A_tr, A_te, ytr, yte, m, cats):
-    from saebench_port import F1_JUMP_THRESHOLD, MAX_K
+    from saebench_constants import F1_JUMP_THRESHOLD, MAX_K
     Wl1 = train_l1_probe_sparse(A_tr, ytr, m, len(cats))
     ytr_np, yte_np = ytr.numpy(), yte.numpy()
     split, f1k1 = {}, {}
@@ -136,7 +140,7 @@ def split_features(A_tr, A_te, ytr, yte, m, cats):
 def run_ckpt(p2, D, w, a):
     from experiments.confirm_channels import diagnose_letter, channel_table
     from v3_c2_specificity import batch_fire, fpr_matched_tau
-    from saebench_port import MIN_GT_PROBE_F1
+    from saebench_constants import MIN_GT_PROBE_F1
     t0 = time.time()
     cats = D["cats"]
     sae = p2.load_sae(w, a)

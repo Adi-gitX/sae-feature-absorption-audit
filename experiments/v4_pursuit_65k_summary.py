@@ -1,6 +1,6 @@
 """V4-2: frozen summary of the 65k frozen-decoder pursuit rows (baseline / semi_fista / mp_zero, plus fista_zero where run)
 on Pythia-160M L8 and Gemma-2-2B L12 official SAEBench checkpoints. Sources: results/v3_pursuit_{pythia,gemma}.json
-(V3-2 workers, finished after the paper_v3 freeze) and results/v4_pursuit_pythia_65k_matryoshka.json (V4-2 completion
+(V3-2 workers, finished after an earlier snapshot of the results) and results/v4_pursuit_pythia_65k_matryoshka.json (V4-2 completion
 run of the same code, MODES=baseline,semi_fista,mp_zero). Output: results/v4_pursuit_65k.json."""
 import os, json
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")

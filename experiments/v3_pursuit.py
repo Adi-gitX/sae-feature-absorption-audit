@@ -130,7 +130,7 @@ def recon(F, X, sae):
 def absorption_eval(A_ab, P, split, letters, sae, base_full_mask=None):
     """A_ab csr [n_ab, m]. Returns metric dict and full mask."""
     from experiments.confirm_channels import word_absorption
-    from saebench_port import LETTERS
+    from saebench_constants import LETTERS
     yab = P["yte"][P["ab_idx"]].numpy()
     per, full_mask = {}, np.zeros(A_ab.shape[0], bool)
     main_fire = np.zeros(A_ab.shape[0], bool)
@@ -162,7 +162,7 @@ def absorption_eval(A_ab, P, split, letters, sae, base_full_mask=None):
 
 
 def run_ckpt(model, p2, P, Xe, R, w, a):
-    from saebench_port import LETTERS, MIN_GT_PROBE_F1
+    from saebench_constants import LETTERS, MIN_GT_PROBE_F1
     t0 = time.time()
     key = f"{2 ** w}/{a}"
     sae = p2.load_sae(w, a)

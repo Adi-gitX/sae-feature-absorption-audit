@@ -100,11 +100,12 @@ for a, blk, ttl in [(a0, P2, "(a) Pythia-160M L8: 18 official SAEBench SAEs"), (
         rr = sorted([r for r in blk["rows"].values() if r["arch"] == ar], key=lambda r: r["width"])
         if not rr:
             continue
-        x = [r["width"] for r in rr]; y = [r["full_absorption"] for r in rr]
-        lo = [r["full_absorption"] - r["full_absorption_ci_letters"][0] for r in rr]; hi = [r["full_absorption_ci_letters"][1] - r["full_absorption"] for r in rr]
+        x = [r["width"] for r in rr]; y = [100 * r["full_absorption"] for r in rr]
+        lo = [100 * (r["full_absorption"] - r["full_absorption_ci_letters"][0]) for r in rr]; hi = [100 * (r["full_absorption_ci_letters"][1] - r["full_absorption"]) for r in rr]
         a.errorbar(x, y, yerr=[lo, hi], color=ARCH_C[ar], marker="o", ms=3, lw=1.3 if ar != "MatryoshkaBatchTopK" else 2.0, capsize=1.5, elinewidth=0.6, label=ARCH_L[ar])
-    a.set_xscale("log", base=2); a.set_xticks([4096, 16384, 65536]); a.set_xticklabels(["4k", "16k", "65k"])
-    a.set_xlabel("dictionary width"); a.set_ylabel("SAEBench full-absorption rate"); a.set_ylim(0, 0.85)
+    _w = sorted({r["width"] for r in blk["rows"].values()}); a.set_xscale("log", base=2); a.set_xticks(_w); a.set_xticklabels([{4096: "4k", 16384: "16k", 65536: "65k"}[w] for w in _w])
+    a.set_xlim(_w[0] / 1.25, _w[-1] * 1.25); a.minorticks_off()
+    a.set_xlabel("dictionary width"); a.set_ylabel("SAEBench full-absorption rate (%)"); a.set_ylim(0, 85)
     a.set_title(ttl, loc="left")
 a0.legend(frameon=False, ncol=2, loc="upper left", handlelength=1.4, columnspacing=0.8)
 # (c) stacked decomposition, Pythia then Gemma
@@ -122,12 +123,12 @@ for tag, blk in [("P", P2), ("G", G2)]:
     x += 1.2
 bot = np.zeros(len(bars))
 for c in (1, 2, 3):
-    h = np.array([r[f"abs_rate_C{c}"] for _, r in bars])
+    h = 100 * np.array([r[f"abs_rate_C{c}"] for _, r in bars])
     a2.bar(xs, h, 0.8, bottom=bot, color=CH_C[c], edgecolor="black", linewidth=0.3, label=CH_L[c]); bot += h
-ce = np.array([r["chance_explained_capped"] * r["full_absorption"] for _, r in bars])
+ce = 100 * np.array([r["chance_explained_capped"] * r["full_absorption"] for _, r in bars])
 a2.scatter(xs, ce, marker="D", s=9, color=OI["yellow"], edgecolor="black", linewidth=0.4, zorder=5, label="permuted-cosine null (chance-expected events)")
-a2.set_xticks(xs); a2.set_xticklabels(labels, fontsize=5.2)
-a2.set_ylabel("full-absorption rate, by channel"); a2.set_ylim(0, 1.0)
+a2.set_xticks(xs); a2.set_xticklabels(labels, fontsize=6.0)
+a2.set_ylabel("full-absorption rate by channel (%)"); a2.set_ylim(0, 100)
 # architecture group labels
 grp = {}
 for (xx, r), tagblk in zip(bars, [("P" if i < (P2["n_checkpoints"]) else "G") for i in range(len(bars))]):
@@ -139,7 +140,7 @@ a2.text(np.mean(pp), 0.97, "Pythia-160M (L8)", ha="center", va="top", fontsize=7
 if gg:
     a2.text(np.mean(gg), 0.97, "Gemma-2-2B (L12)", ha="center", va="top", fontsize=7.5, transform=a2.get_xaxis_transform(), weight="bold")
 a2.legend(frameon=False, ncol=2, loc="upper left", bbox_to_anchor=(0.0, 0.92))
-a2.set_title("(c) Causal three-channel decomposition of every full-absorption event", loc="left")
+a2.set_title("(c) Intervention-based three-channel decomposition of every full-absorption event", loc="left")
 save(fig, "fig3_p2_scale_architecture")
 
 # ---------------------------------------------------------------- Fig 4: CoDI paradox + split stratification
@@ -253,27 +254,27 @@ save(fig, "fig5_v3_specificity_semantic_pursuit")
 # ---------------------------------------------------------------- Figure 6 (v4): multi-layer replication + encoder-decoder re-alignment
 from matplotlib.ticker import FixedLocator, NullLocator
 mlv = V["v4_multilayer"]["rows"]; plv = V["v4_multilayer"]["pooled"]
-fig = plt.figure(figsize=(6.75, 2.75), constrained_layout=True)
-gs = fig.add_gridspec(1, 3, width_ratios=[1.12, 1.0, 1.0])
+fig = plt.figure(figsize=(6.75, 3.75), constrained_layout=True)
+gs = fig.add_gridspec(1, 3, width_ratios=[1.0, 1.0, 1.0])
 axA = fig.add_subplot(gs[0]); axB1 = fig.add_subplot(gs[1]); axB2 = fig.add_subplot(gs[2])
 LAY = ["5", "12", "20"]; xl = np.arange(3); bw = 0.36
 for off, w, col, lab in [(-bw / 2, "16384", "#9ecae1", "full absorption, 16k"), (bw / 2, "65536", OI["blue"], "full absorption, 65k")]:
     vals = [100 * mlv[f"L{L}/{w}/JumpRelu"]["full_absorption"] for L in LAY]
     axA.bar(xl + off, vals, bw, color=col, label=lab, edgecolor="k", linewidth=0.3, zorder=2)
     for xi, v_ in zip(xl + off, vals):
-        axA.text(xi, v_ + 1.5, f"{v_:.0f}", ha="center", va="bottom", fontsize=5.4, color="k", zorder=4)
+        axA.text(xi, v_ + 1.5, f"{v_:.0f}", ha="center", va="bottom", fontsize=6.4, color="k", zorder=4)
     axA.scatter(xl + off, [100 * mlv[f"L{L}/{w}/JumpRelu"]["C2_fprm_recall_full"] for L in LAY], marker="D", s=13, color=OI["orange"], edgecolor="k",
                 linewidth=0.3, zorder=5, label="parent probe recall (FPR-matched)" if w == "16384" else None)
     axA.scatter(xl + off, [100 * mlv[f"L{L}/{w}/JumpRelu"]["wrong_recall_full"] for L in LAY], marker="x", s=14, color=OI["black"], linewidth=0.8,
                 zorder=5, label="wrong-letter probe recall" if w == "16384" else None)
     axA.scatter(xl + off, [100 * mlv[f"L{L}/{w}/JumpRelu"]["rest_full"] for L in LAY], marker="v", s=12, color=OI["verm"], edgecolor="k", linewidth=0.3,
                 zorder=6, label="absorber subtraction restores ($R_{\\mathrm{abs}}$)" if w == "16384" else None)
-axA.set_xticks(xl); axA.set_xticklabels(["layer 5", "layer 12", "layer 20"]); axA.set_xlabel("Gemma-2-2B, Gemma Scope SAEs", fontsize=6.6); axA.set_ylim(0, 182); axA.set_yticks([0, 25, 50, 75, 100])
-axA.set_ylabel("% of prompts (bars) / % of full events (markers)", fontsize=6.6)
-axA.legend(loc="upper left", frameon=False, fontsize=5.2, ncol=1, handlelength=1.2, borderaxespad=0.1)
-axA.text(0.02, 0.715, f"pooled over {plv['n_full_total']:,} events: $R_{{\\mathrm{{abs}}}}$ {100 * plv['rest_full']:.2f}%,\nparent probe {100 * plv['C2_fprm_recall_full']:.1f}%, wrong letter {100 * plv['wrong_recall_full']:.2f}%",
-         transform=axA.transAxes, ha="left", va="top", fontsize=5.1)
-axA.set_title("A  Multi-layer replication", loc="left")
+axA.set_xticks(xl); axA.set_xticklabels(["L5", "L12", "L20"], fontsize=7.0); axA.set_xlabel("Gemma-2-2B layer (Gemma Scope)", fontsize=7.2); axA.set_ylim(0, 182); axA.set_yticks([0, 25, 50, 75, 100])
+axA.set_ylabel("% of prompts (bars); % of events (markers)", fontsize=7.2)
+axA.legend(loc="upper left", frameon=False, fontsize=6.3, ncol=1, handlelength=1.2, borderaxespad=0.1)
+axA.text(0.02, 0.70, f"pooled over {plv['n_full_total']:,} events:\n$R_{{\\mathrm{{abs}}}}$ {100 * plv['rest_full']:.2f}%; parent probe {100 * plv['C2_fprm_recall_full']:.1f}%;\nwrong letter {100 * plv['wrong_recall_full']:.2f}%",
+         transform=axA.transAxes, ha="left", va="top", fontsize=6.3)
+axA.set_title("(a) Multi-layer replication", loc="left")
 
 RR = V["v4_realign"]["rows"]; P4 = V["v4_pursuit"]["rows"]
 CKS = [("pythia", "65536/BatchTopK", "Py BTK"), ("pythia", "65536/JumpRelu", "Py JR"), ("gemma", "65536/BatchTopK", "Gm BTK"), ("gemma", "65536/JumpRelu", "Gm JR")]
@@ -298,13 +299,13 @@ for key, lab, col in METH:
 axB1.set_xscale("symlog", linthresh=10, linscale=1.0); axB1.set_xlim(-250, 3)
 axB1.xaxis.set_major_locator(FixedLocator([-100, -10, -3, 0])); axB1.set_xticklabels(["$-$100", "$-$10", "$-$3", "0"])
 axB1.xaxis.set_minor_locator(NullLocator())
-axB1.set_yscale("log"); axB1.set_ylim(0.08, 100); axB1.set_yticks([0.1, 1, 10, 100]); axB1.set_yticklabels(["0.1", "1", "10", "100"])
+axB1.set_yscale("log"); axB1.set_ylim(0.004, 1500); axB1.set_yticks([0.1, 1, 10, 100]); axB1.set_yticklabels(["0.1", "1", "10", "100"])
 axB1.set_xlabel("$\\Delta$FVE vs. original SAE (pts, symlog)"); axB1.set_ylabel("$R_{\\mathrm{main}}$: parent latent restored (%)")
-axB1.legend(loc="lower left", frameon=False, fontsize=5.0, handletextpad=0.3, borderaxespad=0.1, bbox_to_anchor=(0.0, 0.07))
+axB1.legend(loc="lower left", frameon=False, fontsize=6.2, handletextpad=0.3, borderaxespad=0.1)
 rs = V["v4_realign"]["summary"]["vs_pursuit65"]
-axB1.text(0.03, 0.99, f"65k BatchTopK/JumpReLU; $L_0$ matched or lower\nNNLS refit: {rs['ratio_semi']['min']:.0f}$\\times$–{rs['ratio_semi']['max']:.0f}$\\times$ semi-FISTA $R_{{\\mathrm{{main}}}}$; arrows: NNLS rescue",
-          transform=axB1.transAxes, va="top", ha="left", fontsize=5.0)
-axB1.set_title("B1  Restoration vs. FVE", loc="left")
+axB1.text(0.03, 0.99, f"65k BatchTopK/JumpReLU,\n$L_0$ matched or lower;\nNNLS refit: {rs['ratio_semi']['min']:.1f}$\\times$–{rs['ratio_semi']['max']:.0f}$\\times$ semi-\nFISTA $R_{{\\mathrm{{main}}}}$; arrows: rescue",
+          transform=axB1.transAxes, va="top", ha="left", fontsize=6.2)
+axB1.set_title("(b) Restoration vs. FVE", loc="left")
 
 xb = np.arange(len(CKS)); bw2 = 0.2
 for j, (key, lab, col) in enumerate([METH[0], METH[1], METH[3], METH[4]]):
@@ -313,11 +314,11 @@ for j, (key, lab, col) in enumerate([METH[0], METH[1], METH[3], METH[4]]):
 axB2.axhline(0, color="k", lw=0.6)
 for i, (m, ck, _) in enumerate(CKS):
     d1 = 100 * RR[f"{m}/{ck}/refit/0.5"]["d_fixed_f1_vs_orig"]
-    axB2.text(xb[i] + 1.0 * bw2, 1.0, f"F1\n{d1:+.1f}", ha="center", va="bottom", fontsize=4.8, color=OI["green"])
-axB2.set_xticks(xb); axB2.set_xticklabels([c[2].replace(" ", "\n") for c in CKS], fontsize=6.4)
-axB2.set_ylabel("$\\Delta$ full absorption (pts)"); axB2.set_ylim(-22, 44)
-axB2.legend(loc="upper right", frameon=False, fontsize=5.0, handlelength=1.0, borderaxespad=0.1)
-axB2.set_title("B2  65k: full absorption", loc="left")
+    axB2.text(xb[i] + 1.0 * bw2, 1.0, f"F1\n{d1:+.1f}", ha="center", va="bottom", fontsize=6.0, color=OI["green"])
+axB2.set_xticks(xb); axB2.set_xticklabels([c[2].replace(" ", "\n") for c in CKS], fontsize=7.0)
+axB2.set_ylabel("$\\Delta$ full absorption (pts)"); axB2.set_ylim(-22, 62)
+axB2.legend(loc="upper right", frameon=False, fontsize=6.2, handlelength=1.0, borderaxespad=0.1)
+axB2.set_title("(c) 65k change", loc="left")
 save(fig, "fig6_v4_multilayer_realignment")
 
 
@@ -326,28 +327,28 @@ from matplotlib.patches import FancyBboxPatch, FancyArrowPatch
 p2p, p2g, mlp = V["p2_pythia"], V["p2_gemma"], V["v4_multilayer"]["pooled"]
 bsp = V["v5_bootstrap"]["realign_letter_pooled"]
 RR4 = V["v4_realign"]["rows"]
-fig = plt.figure(figsize=(6.75, 3.05))
-ax = fig.add_axes([0.01, 0.585, 0.98, 0.37]); ax.set_xlim(0, 1); ax.set_ylim(0, 1); ax.axis("off")
-ax.text(0.0, 1.03, "(a) Three causal channels of a silent parent latent, and which remedy can reach each one", fontsize=7.6, fontweight="bold", va="bottom")
-def box(x, y, w, h, txt, ec, fc="white", fs=6.4, bold=False):
+fig = plt.figure(figsize=(6.75, 3.95))
+ax = fig.add_axes([0.01, 0.55, 0.98, 0.40]); ax.set_xlim(0, 1); ax.set_ylim(0, 1); ax.axis("off")
+ax.text(0.0, 1.03, "(a) Three channels of a silent parent latent, and which remedy can reach each one", fontsize=8.4, fontweight="bold", va="bottom")
+def box(x, y, w, h, txt, ec, fc="white", fs=7.2, bold=False):
     ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0.006,rounding_size=0.02", fc=fc, ec=ec, lw=0.9))
     ax.text(x + w / 2, y + h / 2, txt, ha="center", va="center", fontsize=fs, fontweight="bold" if bold else "normal", linespacing=1.2)
 def arrow(x0, y0, x1, y1, c="#555555"):
     ax.add_patch(FancyArrowPatch((x0, y0), (x1, y1), arrowstyle="-|>", mutation_scale=7, lw=0.7, color=c))
-box(0.0, 0.27, 0.20, 0.46, "SAEBench full-absorption\nevent: all parent (main)\nlatents silent; an absorber\ncarries the probe direction", OI["grey"], fc="#F2F2F2", fs=6.0)
-ys = [0.70, 0.37, 0.04]; hh = 0.26
-chan = [("C1  absorber crowding (inference time)\nre-encoding $x - f_{j^*}w_{j^*}$ lets the parent fire", CH_C[1]),
-        ("C2  encoder recall failure\nparent probe present; a probe-only encoder fires", CH_C[2]),
-        ("C3  residual\nweak or below-threshold parent evidence", CH_C[3])]
-rem = [("decoder penalties (CoDI) and absorber surgery\nact here only (Prop. 3a)", CH_C[1]),
-       ("re-alignment + NNLS refit: partial, bounded\ngain (Prop. 3c); pursuit cannot (3b)", CH_C[2]),
-       ("no post-hoc fix; report the chance floor\n(Prop. 1)", CH_C[3])]
+box(0.0, 0.22, 0.20, 0.56, "SAEBench\nfull-absorption event:\nall parent (main)\nlatents silent; an\nabsorber carries the\nprobe direction", OI["grey"], fc="#F2F2F2", fs=7.0)
+ys = [0.69, 0.35, 0.01]; hh = 0.30
+chan = [("C1  absorber crowding\n(inference time): re-encoding\n$x - f_{j^*}w_{j^*}$ lets the parent fire", CH_C[1]),
+        ("C2  encoder recall failure\nparent probe present;\na probe-only encoder fires", CH_C[2]),
+        ("C3  residual\nweak or below-threshold\nparent evidence", CH_C[3])]
+rem = [("decoder penalties (CoDI) and\nabsorber surgery act here only\n(Prop. 3a)", CH_C[1]),
+       ("re-alignment + NNLS refit:\npartial, bounded gain (Prop. 3c);\npursuit cannot (3b)", CH_C[2]),
+       ("no post-hoc fix;\nreport the chance floor\n(Prop. 1)", CH_C[3])]
 for y, (t, c), (t2, c2) in zip(ys, chan, rem):
-    box(0.27, y, 0.31, hh, t, c, fs=6.1)
-    box(0.645, y, 0.355, hh, t2, c2, fc="#FAFAFA", fs=6.1)
-    arrow(0.20, 0.50, 0.27, y + hh / 2); arrow(0.58, y + hh / 2, 0.645, y + hh / 2)
+    box(0.255, y, 0.325, hh, t, c, fs=7.0)
+    box(0.66, y, 0.34, hh, t2, c2, fc="#FAFAFA", fs=7.0)
+    arrow(0.205, 0.50, 0.255, y + hh / 2); arrow(0.58, y + hh / 2, 0.66, y + hh / 2)
 # (b) channel shares
-ax = fig.add_axes([0.175, 0.125, 0.27, 0.34])
+ax = fig.add_axes([0.215, 0.13, 0.19, 0.30])
 rows = [("Pythia-160M SAEBench\n(18 SAEs)", p2p["pooled_share_C1"], p2p["pooled_share_C2"], p2p["pooled_share_C3"]),
         ("Gemma-2-2B SAEBench\n(8 SAEs)", p2g["pooled_share_C1"], p2g["pooled_share_C2"], p2g["pooled_share_C3"]),
         ("Gemma Scope L5/12/20\n(6 SAEs)", mlp["share_C1"], mlp["share_C2"], mlp["share_C3"])]
@@ -356,13 +357,13 @@ for i, (lab, c1_, c2_, c3_) in enumerate(rows):
     for v, ch in ((c1_, 1), (c2_, 2), (c3_, 3)):
         ax.barh(y, 100 * v, left=left, color=CH_C[ch], height=0.6, label=("C%d" % ch) if i == 0 else None)
         left += 100 * v
-    ax.text(101.5, y, "C1\n%.1f%%" % (100 * c1_), va="center", fontsize=5.9, color=CH_C[1], clip_on=False, linespacing=1.0)
-ax.set_yticks(range(len(rows))); ax.set_yticklabels([r[0] for r in rows][::-1], fontsize=6.2)
-ax.set_xlim(0, 100); ax.set_xticks([0, 25, 50, 75, 100]); ax.set_xlabel("share of full-absorption events (%)", fontsize=6.8)
-fig.text(0.01, 0.535, "(b) Real LMs: C1 is negligible, C2 dominates", fontsize=7.6, fontweight="bold")
-ax.legend(ncol=3, fontsize=6.0, frameon=False, loc="lower left", bbox_to_anchor=(0.0, 0.98), handlelength=1.0, columnspacing=0.8, borderaxespad=0.1)
+    ax.text(101.5, y, "C1\n%.1f%%" % (100 * c1_), va="center", fontsize=7.0, color=CH_C[1], clip_on=False, linespacing=1.0)
+ax.set_yticks(range(len(rows))); ax.set_yticklabels([r[0] for r in rows][::-1], fontsize=7.2)
+ax.set_xlim(0, 100); ax.set_xticks([0, 25, 50, 75, 100]); ax.set_xlabel("share of full-absorption events (%)", fontsize=7.2)
+fig.text(0.01, 0.50, "(b) Real LMs: C1 is negligible, C2 dominates", fontsize=8.4, fontweight="bold")
+ax.legend(ncol=3, fontsize=7.0, frameon=False, loc="lower left", bbox_to_anchor=(0.0, 0.98), handlelength=1.0, columnspacing=0.8, borderaxespad=0.1)
 # (c) restoration by remedy
-ax = fig.add_axes([0.70, 0.125, 0.285, 0.34])
+ax = fig.add_axes([0.725, 0.13, 0.255, 0.30])
 rest_abs = [r_["rest_full"] for r_ in list(p2p["rows"].values()) + list(p2g["rows"].values())] + [r_["rest_full"] for r_ in V["v4_multilayer"]["rows"].values()]
 mpv, semv = [], []
 for r_ in V["v4_pursuit"]["rows"].values():
@@ -380,9 +381,9 @@ for i, (lab, vals, bq, c) in enumerate(items):
     ax.scatter(vals, [y] * len(vals), s=8, color=c, zorder=3, lw=0)
     if bq:
         ax.errorbar(100 * bq["point"], y + 0.32, xerr=[[100 * (bq["point"] - bq["ci95"][0])], [100 * (bq["ci95"][1] - bq["point"])]], fmt="D", ms=3, color="black", elinewidth=0.8, capsize=1.5)
-ax.set_yticks(range(len(items))); ax.set_yticklabels([it[0] for it in items][::-1], fontsize=6.2)
+ax.set_yticks(range(len(items))); ax.set_yticklabels([it[0] for it in items][::-1], fontsize=7.2)
 ax.set_xlim(-1, 45); ax.set_ylim(-0.6, len(items) - 0.3)
-ax.set_xlabel("parent latent restored on events (%)", fontsize=6.8)
-fig.text(0.515, 0.535, "(c) Only re-alignment restores the parent latent", fontsize=7.6, fontweight="bold")
-ax.text(1.0, 1.02, "dots: SAEs (n); diamond: pooled, 95% CI", transform=ax.transAxes, fontsize=5.9, va="bottom", ha="right", color="#333333")
+ax.set_xlabel("parent latent restored (%)", fontsize=7.2)
+fig.text(0.515, 0.50, "(c) Only re-alignment restores the parent latent", fontsize=8.4, fontweight="bold")
+ax.text(1.0, 1.02, "dots: SAEs (n); diamond: pooled, 95% CI", transform=ax.transAxes, fontsize=7.0, va="bottom", ha="right", color="#333333")
 save(fig, "fig0_visual_abstract")

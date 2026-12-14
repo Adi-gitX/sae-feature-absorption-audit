@@ -9,7 +9,7 @@
   and Klindt]{barinpacela2026stop}
 V.~Barin-Pacela, S.~Joshi, I.~Camacho, S.~Lacoste-Julien, and D.~Klindt.
 \newblock Stop probing, start coding: Why linear probes and sparse autoencoders
-  fail at compositional generalisation.
+  fail at compositional generalization.
 \newblock In \emph{Proceedings of the 42nd Conference on Uncertainty in
   Artificial Intelligence (UAI), PMLR 337}, pages 364--412, 2026.
 \newblock arXiv:2603.28744.
@@ -43,7 +43,8 @@ B.~Bussmann, P.~Leask, and N.~Nanda.
   Nanda]{bussmann2025matryoshka}
 B.~Bussmann, N.~Nabeshima, A.~Karvonen, and N.~Nanda.
 \newblock Learning multi-level features with {Matryoshka} sparse autoencoders.
-\newblock \emph{arXiv preprint arXiv:2503.17547}, 2025.
+\newblock In \emph{International Conference on Machine Learning (ICML)}, 2025.
+\newblock arXiv:2503.17547.
 
 \bibitem[Cao et~al.(2026)Cao, Nhat, Alharbi, et~al.]{cao2026treesae}
 T.~M. Cao, H.~X. Nhat, R.~Alharbi, et~al.
@@ -104,7 +105,7 @@ H.~Cunningham, A.~Ewart, L.~Riggs, R.~Huben, and L.~Sharkey.
 
 \bibitem[Dorrell(2026)]{dorrell2026optimality}
 W.~Dorrell.
-\newblock How optimality structures sparse dictionaries: A theory for
+\newblock How optimality structures sparse dictionaries: Theory for
   interpreting {SAE} representations.
 \newblock \emph{arXiv preprint arXiv:2606.02385}, 2026.
 
@@ -167,16 +168,18 @@ P.~Leask, B.~Bussmann, M.~Pearce, J.~Bloom, C.~Tigges, N.~Al~Moubayed,
 \bibitem[Levinson(2026)]{levinson2026metasae}
 M.~Levinson.
 \newblock {MetaSAEs}: Joint training with a decomposability penalty produces
-  more atomic {SAE} latents.
+  more atomic sparse autoencoder latents.
 \newblock \emph{arXiv preprint arXiv:2604.03436}, 2026.
 
 \bibitem[Lieberum et~al.(2024)Lieberum, Rajamanoharan, Conmy, Smith, Sonnerat,
   Varma, Kram{\'a}r, Dragan, Shah, and Nanda]{lieberum2024gemmascope}
 T.~Lieberum, S.~Rajamanoharan, A.~Conmy, L.~Smith, N.~Sonnerat, V.~Varma,
   J.~Kram{\'a}r, A.~Dragan, R.~Shah, and N.~Nanda.
-\newblock Gemma scope: Open sparse autoencoders everywhere all at once on
+\newblock {Gemma Scope}: Open sparse autoencoders everywhere all at once on
   {Gemma} 2.
-\newblock \emph{arXiv preprint arXiv:2408.05147}, 2024.
+\newblock In \emph{Proceedings of the 7th BlackboxNLP Workshop: Analyzing and
+  Interpreting Neural Networks for NLP}, pages 278--300, 2024.
+\newblock arXiv:2408.05147.
 
 \bibitem[Luo et~al.(2026)Luo, Zhan, Jiang, et~al.]{luo2026hsae}
 Y.~Luo, Y.~Zhan, J.~Jiang, et~al.
@@ -205,18 +208,22 @@ C.~O'Neill, A.~Gumran, and D.~Klindt.
   autoencoders.
 \newblock \emph{arXiv preprint arXiv:2411.13117}, 2024.
 
-\bibitem[Paulo and Belrose(2025)]{paulo2025same}
+\bibitem[Paulo and Belrose(2026)]{paulo2025same}
 G.~Paulo and N.~Belrose.
 \newblock Sparse autoencoders trained on the same data learn different
   features.
-\newblock \emph{arXiv preprint arXiv:2501.16615}, 2025.
+\newblock In \emph{International Conference on Learning Representations
+  (ICLR)}, 2026.
+\newblock arXiv:2501.16615.
 
 \bibitem[Rajamanoharan et~al.(2024{\natexlab{a}})Rajamanoharan, Conmy, Smith,
   Lieberum, Varma, Kram{\'a}r, Shah, and Nanda]{rajamanoharan2024gated}
 S.~Rajamanoharan, A.~Conmy, L.~Smith, T.~Lieberum, V.~Varma, J.~Kram{\'a}r,
   R.~Shah, and N.~Nanda.
-\newblock Improving dictionary learning with gated sparse autoencoders.
-\newblock \emph{arXiv preprint arXiv:2404.16014}, 2024{\natexlab{a}}.
+\newblock Improving sparse decomposition of language model activations with
+  gated sparse autoencoders.
+\newblock In \emph{Advances in Neural Information Processing Systems 37
+  (NeurIPS 2024)}, 2024{\natexlab{a}}.
 
 \bibitem[Rajamanoharan et~al.(2024{\natexlab{b}})Rajamanoharan, Lieberum,
   Sonnerat, Conmy, Varma, Kram{\'a}r, and Nanda]{rajamanoharan2024jumprelu}

@@ -4,7 +4,11 @@ import sys, os, json, random, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import torch
 from lm import load, BOS
-from saebench_port import get_alpha_tokens_with_ids, create_icl_prompt, train_multi_probe, LETTERS
+try:
+    from saebench_port import get_alpha_tokens_with_ids, create_icl_prompt, train_multi_probe, LETTERS
+except ImportError:  # the SAEBench adapter is not included (README.md, "SAEBench adapter")
+    from saebench_constants import ADAPTER_MISSING
+    raise SystemExit(ADAPTER_MISSING)
 from sklearn import metrics
 name, layers, th = sys.argv[1], json.loads(sys.argv[2]), int(sys.argv[3])
 torch.set_num_threads(th)

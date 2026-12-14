@@ -8,9 +8,13 @@ D = json.load(open(os.path.join(ROOT, "results/evergreen_autopsy.json")))
 def one(d):
     torch.set_num_threads(1)
     from fast_sae import FastSAE
-    import absorption as AB
-    from absorption import encode_raw
-    from saebench_port import LETTERS
+    try:
+        import absorption as AB
+        from absorption import encode_raw
+    except ImportError:  # the SAEBench adapter is not included (README.md, "SAEBench adapter")
+        from saebench_constants import ADAPTER_MISSING
+        raise RuntimeError(ADAPTER_MISSING) from None
+    from saebench_constants import LETTERS
     meth, seed = d["method"], d["seed"]
     C = os.path.join(ROOT, "phase4_cache"); CK = os.path.join(ROOT, "evergreen_ckpt")
     s = json.load(open(f"{C}/meta.json"))["scale"]; P = torch.load(f"{C}/probe_data.pt")

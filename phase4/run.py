@@ -8,7 +8,11 @@ import torch
 import multiprocessing as mp
 import lm
 from fast_sae import FastSAE
-from absorption import evaluate_absorption
+try:
+    from absorption import evaluate_absorption
+except ImportError:  # the SAEBench adapter is not included (README.md, "SAEBench adapter")
+    from saebench_constants import ADAPTER_MISSING
+    raise SystemExit(ADAPTER_MISSING)
 
 C = os.path.join(HERE, "..", "phase4_cache")
 R = os.path.join(HERE, "..", "results")

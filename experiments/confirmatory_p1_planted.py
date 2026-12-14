@@ -1,4 +1,4 @@
-"""P1: planted three-channel positive control for the causal absorption diagnostic (experiments/confirm_channels.py).
+"""P1: planted three-channel positive control for the intervention-based absorption diagnostic (experiments/confirm_channels.py).
 
 Synthetic world (per seed): d = 768 (as Pythia-160M), N = 64 ground-truth features (8 families = parent + 3
 children, 32 context features), oracle SAE with m = 2N = 128 latents (64 GT latents + 64 spare latents whose
@@ -14,13 +14,13 @@ Planted conditions (child c1 of every family is the planted absorber; c2, c3 are
   C2         encoder recall failure, aligned decoy absorber: same w_c1 / e_c1 as C1 (absorber present and
              probe-aligned) but e_p = unit(d_p + u), u _|_ all GT dirs, x contains s*u, s ~ N(0, 0.6)
              (probe-orthogonal interference not attributable to any active latent)
-  C2clean    as C2 but clean child decoders (w_c = d_c), as in the pre-registration
+  C2clean    as C2 but clean child decoders (w_c = d_c), as in the pre-specification
   C3         chance-cosine artifact: clean decoders/encoders, parent magnitude weak (U(0.05, 0.25)) on 40% of
              prompts (no absorber; the feature is barely present)
 Ground-truth per-prompt cause (GT intervention in feature space, independent of the diagnostic):
   GT1 = parent fires after removing the c1 child component a_c d_c1 from x;  GT2 = fires after removing s*u;
   GT3 = neither (fires only if the parent magnitude is restored to 1).
-Pre-registered pass criterion: on every planted condition, >= 85% of SAEBench-full prompts receive the planted
+Pre-specified pass criterion: on every planted condition, >= 85% of SAEBench-full prompts receive the planted
 channel and every off-diagonal cross-talk cell is <= 10%."""
 import sys, os, json, time
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))

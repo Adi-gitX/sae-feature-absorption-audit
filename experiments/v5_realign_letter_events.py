@@ -40,7 +40,7 @@ BETAS = [0.0, 0.5, 1.0]
 
 
 def run(model, p2, P, Xe, R, w, a, V4):
-    from saebench_port import LETTERS, MIN_GT_PROBE_F1
+    from saebench_constants import LETTERS, MIN_GT_PROBE_F1
     t0 = time.time(); key = f"{2 ** w}/{a}"
     sae0 = p2.load_sae(w, a)
     Xcal, Xfve, Xstat, Xfve_raw, n_sink = RA.split_generic(Xe)

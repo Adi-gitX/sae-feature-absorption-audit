@@ -1,6 +1,6 @@
 """Analysis of P2 (results/confirmatory_p2_saebench[_gemma].json): per-checkpoint table, agreement with the official
 SAEBench full-absorption numbers, Spearman trends across width per architecture, pooled trend with a
-within-architecture permutation test, and the pre-registered predictions. Writes results/confirmatory_p2_summary.json."""
+within-architecture permutation test, and the pre-specified predictions. Writes results/confirmatory_p2_summary.json."""
 import json, os, sys, itertools
 import numpy as np
 from scipy import stats
@@ -68,7 +68,7 @@ def strat_perm(k, n_perm=20000, seed=0):
 
 
 out["pooled_trend"] = {k: strat_perm(k) for k in TREND}
-# pre-registered predictions
+# pre-specified predictions
 pr = {}
 pr["P2a_restoration_rises_with_width_rho_ge_0p7_each_arch"] = {
     m: {ar: per_arch[ar][m]["spearman"] >= 0.7 for ar in archs} for m in ["rest_full", "rest_orth"]}

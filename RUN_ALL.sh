@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Reproduce "What Does Feature Absorption Measure? A Causal Audit of 32 Language-Model SAEs".
+# Reproduce "What Does Feature Absorption Measure? An Inference-Time Intervention Audit of 32 Language-Model SAEs".
 #   bash RUN_ALL.sh paper   (default) regenerate ledger, macros, tables, figures, PDF and the number audit from the shipped raw results
 #   bash RUN_ALL.sh full    first re-run every experiment (downloads public checkpoints; CPU only, many CPU-hours), then do "paper"
 # The optional GPU notebook gpu_ready/train_channel2_sae_colab.ipynb is UNEXECUTED and is NOT part of this pipeline.

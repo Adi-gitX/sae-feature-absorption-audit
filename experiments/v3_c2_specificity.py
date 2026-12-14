@@ -62,7 +62,7 @@ def batch_fire(sae, X, U, bs=1024):
 
 def run_ckpt(p2, cw, P, R, key):
     from experiments.confirm_channels import word_absorption
-    from saebench_port import LETTERS, MIN_GT_PROBE_F1
+    from saebench_constants import LETTERS, MIN_GT_PROBE_F1
     t0 = time.time()
     w, a = p2_parse(key)
     sae = p2.load_sae(w, a)

@@ -21,7 +21,7 @@ Written 2026-12-12 (IST) after data preparation and the validation-only lambda c
 
 ## Metrics
 * Primary: SAEBench first-letter absorption, `mean_absorption_fraction` averaged over letters whose GT probe F1 > 0.6
-  (port of sae_bench/evals/absorption, defaults unchanged; reference sources in audit/saebench_ref/). Also reported:
+  (port of sae_bench/evals/absorption, defaults unchanged; this port, the SAEBench adapter, is not included in the public repository, see README.md). Also reported:
   SAEBench full-absorption rate (Chanin et al. 2024 style), mean number of split features.
 * FVU, L0, dead-latent fraction (no firing on 100k held-out tokens), CE loss recovered
   = (CE_zero - CE_SAE)/(CE_zero - CE_clean), patching all non-BOS positions at block 8; zero ablation replaces them by 0.

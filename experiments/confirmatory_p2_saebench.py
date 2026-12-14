@@ -1,11 +1,11 @@
-"""P2: zero-training causal three-channel decomposition of SAEBench first-letter absorption on OFFICIAL SAEBench
+"""P2: zero-training intervention-based three-channel decomposition of SAEBench first-letter absorption on OFFICIAL SAEBench
 checkpoints (Pythia-160M-deduped, resid_post layer 8, widths 2^12 / 2^14 / 2^16, six architectures at matched
 L0 ~ 40-55). Reuses the cached SAEBench-faithful first-letter probing data (phase4_cache/probe_data.pt: 34,635 train /
 8,659 test ICL prompts, 8,229 absorption prompts, ground-truth logistic probe) and the cached raw L8 activations
 (phase4_cache/eval_acts.npy) for L0/FVU. No SAE is trained.
 
 Per checkpoint: k-sparse probing split features (exact port of SAEBench's procedure, run on sparse activations so
-65k-wide SAEs fit in RAM), SAEBench absorption fraction & full-absorption rate, then the causal diagnostic of
+65k-wide SAEs fit in RAM), SAEBench absorption fraction & full-absorption rate, then the intervention-based diagnostic of
 experiments/confirm_channels.py on every full-absorption prompt."""
 import sys, os, json, time, glob
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.join(HERE, "..")
@@ -18,7 +18,7 @@ from math import exp, log
 from sklearn import metrics
 from sklearn.linear_model import LogisticRegression
 from experiments.confirm_channels import LinSAE, diagnose_letter, channel_table
-from saebench_port import LETTERS, F1_JUMP_THRESHOLD, MAX_K, MIN_GT_PROBE_F1, KSP_L1, KSP_BATCH, KSP_EPOCHS
+from saebench_constants import LETTERS, F1_JUMP_THRESHOLD, MAX_K, MIN_GT_PROBE_F1, KSP_L1, KSP_BATCH, KSP_EPOCHS
 
 TAG = os.environ.get("MODEL_TAG", "pythia")
 SNAP = os.path.join(ROOT, "phase4_cache/hf/hub")
@@ -102,7 +102,7 @@ def to_torch(csr):
 
 
 def train_l1_probe_sparse(A_tr, ytr, m, seed=42):
-    """saebench_port.train_multi_probe(num_probes=26, batch 4096, 50 epochs, lr 1e-2 -> 1e-5 exponential,
+    """Same settings as SAEBench's train_multi_probe (num_probes=26, batch 4096, 50 epochs, lr 1e-2 -> 1e-5 exponential,
     wd 1e-6, BCE with pos_weight, + KSP_L1 * mean_probe(sum|w|)), on sparse activations."""
     torch.manual_seed(seed)
     Y = torch.nn.functional.one_hot(ytr, 26).float()
