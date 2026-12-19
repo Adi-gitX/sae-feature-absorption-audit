@@ -88,7 +88,15 @@ EXTERNAL = {"biderman2023pythia": "2304.01373", "cunningham2023sparse": "2309.08
             # v3 additions, verified against the arXiv API (export.arxiv.org, 2026-12-13): title/authors/venue as in references.bib
             "oneill2024amortisation": "2411.13117", "barinpacela2026stop": "2603.28744",
             # v4 addition, verified against the arXiv API (export.arxiv.org, 2026-12-13): Lieberum et al., Gemma Scope
-            "lieberum2024gemmascope": "2408.05147"}
+            "lieberum2024gemmascope": "2408.05147",
+            # December revision additions, checked against the publisher, proceedings or original post:
+            # Chanin et al., toy models of feature absorption (LessWrong, 2024); Smith, inference-time optimisation (GDM progress update #1, 2024);
+            # Pati et al., orthogonal matching pursuit (Asilomar 1993, doi:10.1109/ACSSC.1993.342465); Kantamneni et al. (ICML 2025, PMLR 267);
+            # Engels et al. (TMLR 2025); Makelov et al. (ICLR 2025); Wright and Sharkey, feature suppression (Alignment Forum, 2024)
+            "chanin2024toy": "lesswrong.com/posts/kcg58WhRxFA9hv9vN", "smith2024ito": "lesswrong.com/posts/C5KAZQib3bzzpeyrg",
+            "pati1993omp": "10.1109/ACSSC.1993.342465", "kantamneni2025useful": "PMLR 267",
+            "engels2024darkmatter": "2410.14670", "makelov2025principled": "2405.08366",
+            "wright2024suppression": "alignmentforum.org/posts/3JuSjTZyMzaSeTxKk"}
 untraced = []
 for k in sorted(keys):
     e = entries.get(k, "")

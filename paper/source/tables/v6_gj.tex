@@ -1,0 +1,15 @@
+\begin{tabular}{@{}llrrrrrrrr@{}}
+\toprule
+ & & & & \multicolumn{3}{c}{$\beta=0.5$} & \multicolumn{3}{c}{$\beta=1$} \\ \cmidrule(lr){5-7}\cmidrule(lr){8-10}
+SAE & $m$ & events & $g{>}0$ & restored & AUROC & med.\ $g_{\max}$ r/p & restored & AUROC & med.\ $g_{\max}$ r/p \\
+\midrule
+Pythia BatchTopK & 16k & 2271 & 99.6 & 19.5 & 0.79 & 2.56/1.70 & 22.9 & 0.82 & 2.57/1.65 \\
+Pythia JumpReLU & 16k & 1318 & 99.4 & 15.2 & 0.85 & 2.53/1.51 & 17.1 & 0.90 & 2.63/1.49 \\
+Pythia BatchTopK & 65k & 3645 & 99.6 & 14.2 & 0.79 & 2.89/1.98 & 19.1 & 0.81 & 2.88/1.92 \\
+Pythia JumpReLU & 65k & 2883 & 99.4 & 21.0 & 0.78 & 2.66/1.73 & 23.0 & 0.81 & 2.70/1.69 \\
+Gemma BatchTopK & 16k & 1344 & 97.3 & 22.6 & 0.80 & 19.30/14.82 & 32.7 & 0.79 & 18.48/14.21 \\
+Gemma JumpReLU & 16k & 1068 & 96.3 & 31.2 & 0.76 & 20.24/16.31 & 41.2 & 0.76 & 19.85/15.47 \\
+Gemma BatchTopK & 65k & 1888 & 97.7 & 16.6 & 0.83 & 20.09/14.38 & 27.6 & 0.81 & 19.22/13.82 \\
+Gemma JumpReLU & 65k & 1787 & 99.9 & 25.6 & 0.77 & 20.72/16.41 & 33.5 & 0.80 & 20.63/15.94 \\
+\bottomrule
+\end{tabular}

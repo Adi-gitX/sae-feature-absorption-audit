@@ -1,4 +1,4 @@
-\begin{thebibliography}{34}
+\begin{thebibliography}{41}
 \providecommand{\natexlab}[1]{#1}
 \providecommand{\url}[1]{\texttt{#1}}
 \expandafter\ifx\csname urlstyle\endcsname\relax
@@ -63,6 +63,13 @@ D.~Chanin and A.~Garriga-Alonso.
   synthetic data.
 \newblock \emph{arXiv preprint arXiv:2602.14687}, 2026.
 
+\bibitem[Chanin et~al.(2024)Chanin, Bhatnagar, Dulka, and Bloom]{chanin2024toy}
+D.~Chanin, H.~Bhatnagar, T.~Dulka, and J.~Bloom.
+\newblock Toy models of feature absorption in {SAEs}.
+\newblock LessWrong post,
+  \url{https://www.lesswrong.com/posts/kcg58WhRxFA9hv9vN/toy-models-of-feature-absorption-in-saes},
+  2024.
+
 \bibitem[Chanin et~al.(2025{\natexlab{a}})Chanin, Dulka, and
   Garriga-Alonso]{chanin2025hedging}
 D.~Chanin, T.~Dulka, and A.~Garriga-Alonso.
@@ -109,6 +116,12 @@ W.~Dorrell.
   interpreting {SAE} representations.
 \newblock \emph{arXiv preprint arXiv:2606.02385}, 2026.
 
+\bibitem[Engels et~al.(2025)Engels, Riggs, and Tegmark]{engels2024darkmatter}
+J.~Engels, L.~Riggs, and M.~Tegmark.
+\newblock Decomposing the dark matter of sparse autoencoders.
+\newblock \emph{Transactions on Machine Learning Research}, 2025.
+\newblock arXiv:2410.14670.
+
 \bibitem[Gao et~al.(2025)Gao, Dupr{\'e}~la Tour, Tillman, Goh, Troll, Radford,
   Sutskever, Leike, and Wu]{gao2024scaling}
 L.~Gao, T.~Dupr{\'e}~la Tour, H.~Tillman, G.~Goh, R.~Troll, A.~Radford,
@@ -137,6 +150,13 @@ H.~Jin, X.~Wang, S.~Ren, et~al.
   splitting and absorption in sparse autoencoders.
 \newblock In \emph{International Conference on Machine Learning (ICML)}, 2026.
 \newblock arXiv:2606.30609.
+
+\bibitem[Kantamneni et~al.(2025)Kantamneni, Engels, Rajamanoharan, Tegmark, and
+  Nanda]{kantamneni2025useful}
+S.~Kantamneni, J.~Engels, S.~Rajamanoharan, M.~Tegmark, and N.~Nanda.
+\newblock Are sparse autoencoders useful? {A} case study in sparse probing.
+\newblock In \emph{International Conference on Machine Learning (ICML), PMLR
+  267}, pages 29018--29049, 2025.
 
 \bibitem[Karvonen et~al.(2025)Karvonen, Rager, Lin, Tigges, Bloom, Chanin, Lau,
   Farrell, McDougall, Ayonrinde, Till, Wearden, Conmy, Marks, and
@@ -187,6 +207,14 @@ Y.~Luo, Y.~Zhan, J.~Jiang, et~al.
   hierarchical sparse autoencoders.
 \newblock \emph{arXiv preprint arXiv:2602.11881}, 2026.
 
+\bibitem[Makelov et~al.(2025)Makelov, Lange, and Nanda]{makelov2025principled}
+A.~Makelov, G.~Lange, and N.~Nanda.
+\newblock Towards principled evaluations of sparse autoencoders for
+  interpretability and control.
+\newblock In \emph{International Conference on Learning Representations
+  (ICLR)}, 2025.
+\newblock arXiv:2405.08366.
+
 \bibitem[Muchane et~al.(2025)Muchane, Richardson, Park, and
   Veitch]{muchane2025hierarchical}
 M.~Muchane, S.~Richardson, K.~Park, and V.~Veitch.
@@ -207,6 +235,14 @@ C.~O'Neill, A.~Gumran, and D.~Klindt.
 \newblock Compute optimal inference and provable amortisation gap in sparse
   autoencoders.
 \newblock \emph{arXiv preprint arXiv:2411.13117}, 2024.
+
+\bibitem[Pati et~al.(1993)Pati, Rezaiifar, and Krishnaprasad]{pati1993omp}
+Y.~C. Pati, R.~Rezaiifar, and P.~S. Krishnaprasad.
+\newblock Orthogonal matching pursuit: Recursive function approximation with
+  applications to wavelet decomposition.
+\newblock In \emph{Proceedings of the 27th Asilomar Conference on Signals,
+  Systems and Computers}, pages 40--44, 1993.
+\newblock \doi{10.1109/ACSSC.1993.342465}.
 
 \bibitem[Paulo and Belrose(2026)]{paulo2025same}
 G.~Paulo and N.~Belrose.
@@ -233,6 +269,15 @@ S.~Rajamanoharan, T.~Lieberum, N.~Sonnerat, A.~Conmy, V.~Varma, J.~Kram{\'a}r,
   sparse autoencoders.
 \newblock \emph{arXiv preprint arXiv:2407.14435}, 2024{\natexlab{b}}.
 
+\bibitem[Smith(2024)]{smith2024ito}
+L.~Smith.
+\newblock Replacing {SAE} encoders with inference-time optimisation.
+\newblock In: N.~Nanda, A.~Conmy, L.~Smith, S.~Rajamanoharan, T.~Lieberum,
+  J.~Kram{\'a}r and V.~Varma, Progress Update \#1 from the {GDM} Mech Interp
+  Team,
+  \url{https://www.lesswrong.com/posts/C5KAZQib3bzzpeyrg/progress-update-1-from-the-gdm-mech-interp-team-full-update},
+  2024.
+
 \bibitem[Sun et~al.(2026)Sun, Wang, and Hu]{sun2026loca}
 W.~Sun, D.~Wang, and L.~Hu.
 \newblock The price of amortized inference in sparse autoencoders.
@@ -255,6 +300,13 @@ A.~Templeton, T.~Conerly, J.~Marcus, J.~Lindsey, T.~Bricken, B.~Chen,
   {Claude 3 Sonnet}.
 \newblock Transformer Circuits Thread,
   \url{https://transformer-circuits.pub/2024/scaling-monosemanticity/}, 2024.
+
+\bibitem[Wright and Sharkey(2024)]{wright2024suppression}
+B.~Wright and L.~Sharkey.
+\newblock Addressing feature suppression in {SAEs}.
+\newblock AI Alignment Forum post,
+  \url{https://www.alignmentforum.org/posts/3JuSjTZyMzaSeTxKk/addressing-feature-suppression-in-saes},
+  2024.
 
 \bibitem[Zhang et~al.(2026)Zhang, He, Yuan, Hu, and Jiao]{zhang2026hipace}
 J.~Zhang, P.~He, Y.~Yuan, H.~Hu, and S.~Jiao.

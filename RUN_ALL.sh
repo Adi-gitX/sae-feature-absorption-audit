@@ -49,10 +49,19 @@ if [ "$MODE" = "full" ]; then
   for m in pythia gemma; do $PY experiments/v5_probe_bias_validation.py $m; done
   for s in 1 2; do SPLIT_SEED=$s $PY experiments/v5_probe_bias_validation.py gemma; done
   $PY experiments/v5_nnls_baseline_fairness.py
+
+  # Analyses added in the December revision: probe recall on non-event prompts, non-negative OMP at the encoder's L0, g_j on re-alignment events
+  $PY experiments/v6_nonabsorbed_recall.py
+  for m in pythia gemma; do $PY experiments/v6_omp_pursuit.py $m; done
+  for m in pythia gemma; do $PY experiments/v6_gj_events.py $m; done
 fi
 
 # Paper: ledger -> macros/tables -> figures -> PDF -> audit
 $PY paper_v5/build_verified_ledger.py
 (cd paper_v5 && ../$PY make_tex_numbers.py && ../$PY make_figures.py)
+# Macros and tables of the December revision (numbers_v3.tex, tables/v6_omp.tex, tables/v6_gj.tex) from results/v6_*.json
+$PY paper/make_numbers_v6.py
 (cd paper_v5 && pdflatex -interaction=nonstopmode main.tex >/dev/null && bibtex main >/dev/null && pdflatex -interaction=nonstopmode main.tex >/dev/null && pdflatex -interaction=nonstopmode main.tex >/dev/null)
 $PY paper_v5/audit_paper_numbers.py
+# Check that the December-revision macros and tables regenerate byte-identically
+$PY paper/make_numbers_v6.py --check

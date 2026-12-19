@@ -1,4 +1,4 @@
-"""Publication figures for paper_v5. Reads ONLY paper_v5/verified_numbers.json."""
+"""Publication figures. Reads ONLY verified_numbers.json."""
 import json, os, warnings
 import numpy as np
 import matplotlib
@@ -302,8 +302,8 @@ axB1.xaxis.set_minor_locator(NullLocator())
 axB1.set_yscale("log"); axB1.set_ylim(0.004, 1500); axB1.set_yticks([0.1, 1, 10, 100]); axB1.set_yticklabels(["0.1", "1", "10", "100"])
 axB1.set_xlabel("$\\Delta$FVE vs. original SAE (pts, symlog)"); axB1.set_ylabel("$R_{\\mathrm{main}}$: parent latent restored (%)")
 axB1.legend(loc="lower left", frameon=False, fontsize=6.2, handletextpad=0.3, borderaxespad=0.1)
-rs = V["v4_realign"]["summary"]["vs_pursuit65"]
-axB1.text(0.03, 0.99, f"65k BatchTopK/JumpReLU,\n$L_0$ matched or lower;\nNNLS refit: {rs['ratio_semi']['min']:.1f}$\\times$–{rs['ratio_semi']['max']:.0f}$\\times$ semi-\nFISTA $R_{{\\mathrm{{main}}}}$; arrows: rescue",
+_rf = [pt(m, ck, k)[1] for m, ck, _ in CKS for k in ("r05", "r10")]; _sf = [pt(m, ck, "semi")[1] for m, ck, _ in CKS]
+axB1.text(0.03, 0.99, f"65k BatchTopK/JumpReLU,\n$L_0$ matched or lower;\n$R_{{\\mathrm{{main}}}}$: NNLS refit {min(_rf):.1f}–{max(_rf):.1f}%,\nsemi-FISTA {min(_sf):.1f}–{max(_sf):.1f}%; arrows: rescue",
           transform=axB1.transAxes, va="top", ha="left", fontsize=6.2)
 axB1.set_title("(b) Restoration vs. FVE", loc="left")
 
@@ -337,11 +337,11 @@ def arrow(x0, y0, x1, y1, c="#555555"):
     ax.add_patch(FancyArrowPatch((x0, y0), (x1, y1), arrowstyle="-|>", mutation_scale=7, lw=0.7, color=c))
 box(0.0, 0.22, 0.20, 0.56, "SAEBench\nfull-absorption event:\nall parent (main)\nlatents silent; an\nabsorber carries the\nprobe direction", OI["grey"], fc="#F2F2F2", fs=7.0)
 ys = [0.69, 0.35, 0.01]; hh = 0.30
-chan = [("C1  absorber crowding\n(inference time): re-encoding\n$x - f_{j^*}w_{j^*}$ lets the parent fire", CH_C[1]),
+chan = [("C1  absorber crowding\nre-encoding\n$x - f_{j^*}w_{j^*}$ lets the parent fire", CH_C[1]),
         ("C2  encoder recall failure\nparent probe present;\na probe-only encoder fires", CH_C[2]),
         ("C3  residual\nweak or below-threshold\nparent evidence", CH_C[3])]
 rem = [("decoder penalties (CoDI) and\nabsorber surgery act here only\n(Prop. 3a)", CH_C[1]),
-       ("re-alignment + NNLS refit:\npartial, bounded gain (Prop. 3c);\npursuit cannot (3b)", CH_C[2]),
+       ("re-alignment + NNLS refit:\npartial, bounded gain (Prop. 3c);\npursuit restores few (3b)", CH_C[2]),
        ("no post-hoc fix;\nreport the chance floor\n(Prop. 1)", CH_C[3])]
 for y, (t, c), (t2, c2) in zip(ys, chan, rem):
     box(0.255, y, 0.325, hh, t, c, fs=7.0)
@@ -384,6 +384,6 @@ for i, (lab, vals, bq, c) in enumerate(items):
 ax.set_yticks(range(len(items))); ax.set_yticklabels([it[0] for it in items][::-1], fontsize=7.2)
 ax.set_xlim(-1, 45); ax.set_ylim(-0.6, len(items) - 0.3)
 ax.set_xlabel("parent latent restored (%)", fontsize=7.2)
-fig.text(0.515, 0.50, "(c) Only re-alignment restores the parent latent", fontsize=8.4, fontweight="bold")
+fig.text(0.515, 0.50, "(c) Re-alignment restores the parent latent most often", fontsize=8.4, fontweight="bold")
 ax.text(1.0, 1.02, "dots: SAEs (n); diamond: pooled, 95% CI", transform=ax.transAxes, fontsize=7.0, va="bottom", ha="right", color="#333333")
 save(fig, "fig0_visual_abstract")

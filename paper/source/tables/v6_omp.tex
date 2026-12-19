@@ -1,0 +1,23 @@
+\begin{tabular}{@{}llrrrrrrr@{}}
+\toprule
+SAE & $m$ & $L_0$ & FVE (enc.) & FVE (OMP) & $\Delta$FVE & full abs.\ (enc.) & full abs.\ (OMP) & $R_{\text{main}}$\,\% \\
+\midrule
+Pythia BatchTopK & 4k & 38.0 & 0.949 & 0.956 & +0.7 & 0.072 & 0.126 & 2.7 \\
+Pythia JumpReLU & 4k & 38.4 & 0.948 & 0.955 & +0.7 & 0.066 & 0.112 & 2.6 \\
+Pythia ReLU & 4k & 43.8 & 0.925 & 0.954 & +2.9 & 0.057 & 0.171 & 2.2 \\
+Pythia Matryoshka & 4k & 37.4 & 0.944 & 0.951 & +0.6 & 0.086 & 0.140 & 1.5 \\
+Pythia BatchTopK & 16k & 39.0 & 0.957 & 0.966 & +0.9 & 0.260 & 0.419 & 1.3 \\
+Pythia JumpReLU & 16k & 39.7 & 0.954 & 0.964 & +0.9 & 0.166 & 0.270 & 2.8 \\
+Pythia ReLU & 16k & 54.5 & 0.937 & 0.971 & +3.4 & 0.233 & 0.497 & 1.5 \\
+Pythia Matryoshka & 16k & 37.7 & 0.953 & 0.961 & +0.8 & 0.106 & 0.220 & 0.8 \\
+Pythia BatchTopK & 65k & 39.1 & 0.961 & 0.971 & +1.0 & 0.441 & 0.638 & 1.6 \\
+Pythia JumpReLU & 65k & 38.7 & 0.957 & 0.967 & +0.9 & 0.331 & 0.524 & 0.8 \\
+Pythia Matryoshka & 65k & 38.2 & 0.959 & 0.969 & +1.0 & 0.089 & 0.220 & 0.1 \\
+Gemma BatchTopK & 16k & 39.3 & 0.776 & 0.793 & +1.8 & 0.368 & 0.465 & 3.6 \\
+Gemma JumpReLU & 16k & 40.6 & 0.769 & 0.787 & +1.8 & 0.333 & 0.417 & 5.0 \\
+Gemma Matryoshka & 16k & 40.1 & 0.756 & 0.773 & +1.7 & 0.067 & 0.110 & 6.9 \\
+Gemma BatchTopK & 65k & 38.9 & 0.810 & 0.831 & +2.0 & 0.571 & 0.664 & 3.5 \\
+Gemma JumpReLU & 65k & 39.5 & 0.804 & 0.825 & +2.1 & 0.584 & 0.668 & 4.4 \\
+Gemma Matryoshka & 65k & 39.9 & 0.797 & 0.816 & +2.0 & 0.061 & 0.126 & 10.1 \\
+\bottomrule
+\end{tabular}
